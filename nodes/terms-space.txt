@@ -1,0 +1,27 @@
+fzspec|Identifying redshift from line pairs|
+fzpec|Combining redshift factors|
+fztime|Cosmological time dilation|
+fzconformal|Conformal time|
+fzcom|Radial comoving distance|
+fztrans|Transverse comoving distance|
+fzda|Angular diameter distance|
+fzdl|Two redshift factors in luminosity distance|
+fzdual|Distance duality|
+fzcrit|Critical density in SI units|
+fzfluid|Cosmic fluid continuity equation|
+fzeq|Matter–radiation equality|
+fzpowerlaw|Power-law expansion|
+fzq|Deceleration parameter|
+fzrs|Photon–baryon sound speed|
+fzcl|CMB angular multipoles|
+fzvariance|Cosmic variance|
+fzbao|Radial and transverse BAO|
+fzlens|Convergence and shear|
+fzsheet|Mass-sheet degeneracy|
+fzisco|Innermost stable circular orbit|
+fzchirp|Chirp mass|
+fzsn|Supernova distance residuals|
+fzcorr|Survey masks and pair counts|
+fzsom|Best-matching units in a SOM|
+fzneighbor|SOM neighbourhood updates|
+fzvirgo|Projected cluster velocities|

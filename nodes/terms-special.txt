@@ -1,0 +1,2 @@
+chybrid|Quantum propagator|传播振幅=transition amplitude,会聚=caustic
+ctherm|Imaginary time and the heat kernel|热核=heat kernel,虚时间=imaginary time,欧氏时间=Euclidean time

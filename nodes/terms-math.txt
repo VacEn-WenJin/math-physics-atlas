@@ -1,0 +1,209 @@
+mlimit|Limits and Continuity|极限值=limit,数列=sequence,容差=tolerance,连续性=continuity
+mcalc|Derivatives and Local Linearization|导数=derivative,瞬时速度=instantaneous velocity,链式法则=chain rule,斜率=slope
+mint|Definite Integrals and the Fundamental Theorem of Calculus|原函数=antiderivative,定积分=definite integral,积分变量=integration variable
+mpartial|Partial Derivatives and Total Differentials|偏导数=partial derivative,全微分=total differential,自变量=independent variable,梯度=gradient
+muniform|Pointwise and Uniform Convergence|逐点收敛=pointwise convergence,一致收敛=uniform convergence,上确界=supremum
+mdct|Dominated Convergence and Interchanging Limits with Integrals|主导函数=dominating function,可测函数=measurable function,几乎处处=almost everywhere,可积函数=integrable function
+mdiffseq|Interchanging Limits and Differentiation|函数列=sequence of functions,导数列=sequence of derivatives,逐项求导=termwise differentiation,紧区间=compact interval
+mtaylor|Taylor's Theorem and the Remainder|泰勒多项式=Taylor polynomial,展开点=center of expansion,绝对误差=absolute error,弧度=radian
+masym|Asymptotic Expansions and Scaling|渐近展开=asymptotic expansion,小参数=small parameter,余项=remainder,无量纲化=nondimensionalization
+mdelta|The Dirac Delta and Weak Limits|分布=distribution,测试函数=test function,冲量=impulse,点源=point source
+mvar|Functionals and the Calculus of Variations|泛函=functional,一阶变分=first variation,试探函数=trial function,分部积分=integration by parts,驻值=stationary value
+mhessian|Multivariable Extrema and the Hessian|二次型=quadratic form,正定=positive definite,鞍点=saddle point,本征值=eigenvalue
+mlinear|Linear Maps and Superposition|向量=vector,数乘=scalar multiplication,仿射映射=affine map,矩阵=matrix
+mbasis|Bases, Coordinates and Similarity Transformations|线性无关=linear independence,换基=change of basis,列坐标=column coordinates,矩阵元素=matrix element
+mrank|Kernel, Image and Rank|输入空间=domain,核空间=kernel,像空间=image,实际秩=rank of the map
+mdual|Dual Spaces and Linear Functionals|线性泛函=linear functional,对偶空间=dual space,对偶基=dual basis,行向量=row vector
+mquot|Quotient Spaces and Identifiability|商空间=quotient space,子空间=subspace,逆问题=inverse problem,等价类=equivalence class
+minner|Inner Products, Orthogonality and Projections|复内积=complex inner product,共轭=complex conjugate,正交投影=orthogonal projection,残差=residual
+meigen|Eigenvalues and Invariant Directions|本征向量=eigenvector,特征方程=characteristic equation,重根=repeated root,本征空间=eigenspace
+mspectral|Hermitian Matrices and the Spectral Theorem|厄米矩阵=Hermitian matrix,正交归一基=orthonormal basis,简并=degeneracy,谱定理=spectral theorem
+mjordan|Jordan Chains and Non-Normal Dynamics|矩阵指数=matrix exponential,广义本征向量=generalized eigenvector,非正规矩阵=non-normal matrix
+msvd|Singular Values and Ill-Conditioned Inverse Problems|奇异值分解=singular value decomposition,奇异值=singular value,矩形矩阵=rectangular matrix,半正定=positive semidefinite
+mfit|Least Squares and Orthogonal Residuals|残差平方和=residual sum of squares,正规方程=normal equations,协方差=covariance,最小二乘=least squares
+mregular|Regularization and Bias|正则化=regularization,交叉验证=cross-validation,偏差=bias,先验=prior
+mtensor|Tensor Products and Composite Spaces|张量积=tensor product,双线性=bilinear,乘积态=product state,直和=direct sum
+mode|Ordinary Differential Equations and Initial Values|常微分方程=ordinary differential equation,初值问题=initial value problem,初态=initial state,一阶系统=first-order system
+mlip|Local Uniqueness and the Lipschitz Condition|利普希茨界=Lipschitz bound,局部唯一性=local uniqueness,全局存在=global existence,有限时间发散=finite-time blow-up
+mpicard|Picard Iteration and Fixed Points|不动点=fixed point,压缩映射=contraction mapping,迭代=iteration,积分方程=integral equation
+mflow|Flows and Sensitivity to Initial Conditions|自治方程=autonomous equation,演化映射=evolution map,利普希茨常数=Lipschitz constant,轨迹=trajectory
+mstab|Equilibria and Linear Stability|平衡点=equilibrium,雅可比矩阵=Jacobian matrix,渐近稳定=asymptotically stable,纯虚根=purely imaginary root
+mcycle|Limit Cycles and Bifurcations|极限环=limit cycle,周期轨道=periodic orbit,霍普夫分岔=Hopf bifurcation,振幅=amplitude
+mnum|Numerical Integration and Stability Regions|显式欧拉法=forward Euler method,截断误差=truncation error,步长=step size,放大倍数=amplification factor
+msymp|Symplectic Integration and Long-Time Trajectories|辛结构=symplectic structure,相平面=phase plane,行列式=determinant,辛积分=symplectic integration
+mpde|Partial Differential Equations and Boundary Data|偏微分方程=partial differential equation,边界值=boundary value,拉普拉斯方程=Laplace equation,热方程=heat equation,波动方程=wave equation
+mfd|Finite Differences and Grid Spacing|中心差分=central difference,网格宽度=grid spacing,时间步=time step,加权平均=weighted average
+mprob|Probability Spaces and Events|概率空间=probability space,样本空间=sample space,事件=event,概率测度=probability measure,互不相交=disjoint
+mrv|Random Variables and Mixed Distributions|随机变量=random variable,累积分布=cumulative distribution,点质量=point mass,概率密度=probability density
+mexp|Expectation and Variance|期望=expectation,方差=variance,二阶矩=second moment,均方根=root mean square
+mcov|Covariance and Error Propagation|误差传播=error propagation,协方差=covariance,相关系数=correlation coefficient,标定=calibration
+mcond|Conditional Probability and Independence|条件概率=conditional probability,交集=intersection,独立性=independence,互斥=mutually exclusive
+mbayes|Bayesian Updating and Base Rates|先验概率=prior probability,似然=likelihood,后验概率=posterior probability,基准率=base rate
+mcondexp|Conditional Expectation and Optimal Prediction|条件期望=conditional expectation,均方误差=mean squared error,平方可积=square-integrable,预测残差=prediction residual
+mprobconv|Modes of Stochastic Convergence|依概率收敛=convergence in probability,均方收敛=mean-square convergence,依分布收敛=convergence in distribution,样本轨迹=sample path
+mlln|Law of Large Numbers and Sampling Error|大数定律=law of large numbers,独立同分布=independent and identically distributed,样本均值=sample mean,标准误=standard error
+mclt|Central Limit Theorem|中心极限定理=central limit theorem,标准正态=standard normal,重尾=heavy tail,正态近似=normal approximation
+mpoisson|Poisson Counts and Exposure Time|泊松分布=Poisson distribution,曝光时间=exposure time,死时间=dead time,标准差=standard deviation
+mlike|Likelihood and Fisher Information|对数似然=log-likelihood,费舍尔信息=Fisher information,最大似然估计=maximum likelihood estimate
+mhilbert|Hilbert Spaces and Completeness|希尔伯特空间=Hilbert space,完备性=completeness,柯西序列=Cauchy sequence,正交级数=orthogonal series
+mbanach|Normed Spaces and Banach Spaces|范数=norm,巴拿赫空间=Banach space,三角不等式=triangle inequality,绝对齐次性=absolute homogeneity
+mbounded|Bounded Operators and Continuous Functionals|有界线性算子=bounded linear operator,算子范数=operator norm,单位球=unit ball,连续泛函=continuous functional
+mhahn|Hahn–Banach Extension Theorem|赋范空间=normed space,线性子空间=linear subspace,保范延拓=norm-preserving extension
+mriesz|Riesz Representation Theorem|代表元=representing vector,正交补=orthogonal complement,连续线性泛函=continuous linear functional
+mdomain|Dense Domains and Unbounded Operators|稠密=dense,动量算符=momentum operator,图范数=graph norm,定义域=domain
+mweak|Weak Derivatives and Sobolev Spaces|弱导数=weak derivative,索伯列夫空间=Sobolev space,紧支撑=compact support,弱解=weak solution
+madjoint|Self-Adjointness and Boundary Conditions|伴随算符=adjoint operator,自伴=self-adjoint,对称算符=symmetric operator,边界项=boundary term
+mcompact|Compact Operators and Finite-Rank Approximations|紧算符=compact operator,有限秩=finite rank,收敛子列=convergent subsequence,积分核=integral kernel
+mcspec|Spectra of Compact Self-Adjoint Operators|紧自伴算符=compact self-adjoint operator,重数=multiplicity,聚点=accumulation point,完备展开=complete expansion
+mcontin|Continuous Spectra and Generalized Eigenstates|连续谱=continuous spectrum,自由粒子=free particle,动量空间=momentum space,平面波=plane wave
+msmeasure|Spectral Measures and Interval Probabilities|谱投影=spectral projection,谱测度=spectral measure,正交投影=orthogonal projection,分辨率=resolution
+mfourier|Fourier Transforms and Spectra|傅里叶变换=Fourier transform,反变换=inverse transform,卷积=convolution,频谱=spectrum
+mfft|Finite Sampling and Aliasing|采样频率=sampling frequency,混叠=aliasing,带限=band-limited,快速傅里叶变换=fast Fourier transform
+mgreen|Green's Functions and Inverse Operators|格林函数=Green's function,点源响应=point-source response,零模=zero mode,相容性=compatibility
+mcomplex|Complex Numbers, Phase and Euler's Formula|复数=complex number,复振幅=complex amplitude,辐角=argument,相位=phase
+mhol|Holomorphic Functions and Cauchy–Riemann Equations|复可微=complex-differentiable,差商=difference quotient,全纯=holomorphic,保角=conformal
+mharm|Harmonic Functions and Electrostatic Potential|调和函数=harmonic function,电势=electric potential,均值性质=mean value property,极值=extremum
+mcauchy|Cauchy's Integral Formula|闭曲线=closed curve,全纯函数=holomorphic function,柯西积分公式=Cauchy's integral formula
+mradius|Complex Taylor Series and Radius of Convergence|收敛半径=radius of convergence,幂级数=power series,不可去奇点=non-removable singularity
+mres|Laurent Series and Residues|孤立奇点=isolated singularity,简单极点=simple pole,留数=residue,洛朗级数=Laurent series
+mcorr|Poles and Correlation Length|关联长度=correlation length,关联函数=correlation function,实轴=real axis,极点=pole
+mbranch|Complex Logarithms and Branch Cuts|复对数=complex logarithm,支割=branch cut,单值函数=single-valued function,围道=contour
+mextend|Analytic Continuation and Uniqueness|解析延拓=analytic continuation,恒等定理=identity theorem,分支点=branch point,连通区域=connected domain
+msaddle|Saddle Points and Stationary Phase|鞍点法=method of steepest descent,驻点=stationary point,高斯积分=Gaussian integral,振荡相位=oscillatory phase
+mgroup|Groups and Symmetry Operations|结合律=associativity,单位元=identity element,逆元=inverse element,交换律=commutativity
+mhom|Group Homomorphisms, Kernels and Quotients|同态=homomorphism,正规子群=normal subgroup,商群=quotient group,置换群=permutation group
+mrep|Group Representations and Invariant Subspaces|不可约表示=irreducible representation,不变子空间=invariant subspace,平凡表示=trivial representation,群表示=group representation
+mschur|Schur's Lemma and Degeneracy|舒尔引理=Schur's lemma,对易=commute,本征空间=eigenspace,单位矩阵=identity matrix
+mchar|Characters and Tensor Products of Representations|特征标=character,有限群=finite group,共轭类=conjugacy class,张量积表示=tensor product representation
+mlie|Lie Groups, Generators and Lie Algebras|李群=Lie group,李代数=Lie algebra,生成元=generator,对易子=commutator,反厄米=anti-Hermitian
+mspin|Rotations and Angular Momentum Addition|总角动量=total angular momentum,磁量子数=magnetic quantum number,双覆盖=double cover,三重态=triplet
+mtop|Homotopy and the Fundamental Group|同伦类=homotopy class,基本群=fundamental group,不变量=invariant,闭合路径=closed path
+mman|Manifolds and Local Coordinates|光滑流形=smooth manifold,坐标图=coordinate chart,换坐标映射=transition map,奇性=singularity
+mtangent|Tangent and Cotangent Spaces|切向量=tangent vector,余切向量=covector,方向导数=directional derivative,切空间=tangent space
+mmetric|Metrics and Volume Elements|度规=metric,黎曼度规=Riemannian metric,洛伦兹度规=Lorentzian metric,体积元=volume element
+mform|Differential Forms and Wedge Products|微分形式=differential form,楔积=wedge product,有向面积=oriented area,一形式=one-form
+mpull|Pullbacks and Jacobian Determinants|拉回=pullback,雅可比行列式=Jacobian determinant,有向形式=oriented form
+mext|Exterior Derivatives and Conservation Identities|外微分=exterior derivative,反对称=antisymmetric,旋度=curl,散度=divergence
+mstokes|Generalized Stokes' Theorem|斯托克斯定理=Stokes' theorem,定向=orientation,散度定理=divergence theorem,边界=boundary
+mcohom|Closed Forms, Exact Forms and Cohomology|闭形式=closed form,恰当形式=exact form,星形区域=star-shaped domain,上同调=cohomology
+mconn|Connections and Parallel Transport|联络=connection,协变导数=covariant derivative,平行移动=parallel transport,基底=basis
+mcurv|Curvature and Geodesic Deviation|曲率张量=curvature tensor,测地线偏离=geodesic deviation,潮汐效应=tidal effect,高斯曲率=Gaussian curvature
+mflux|Gauge Potentials on Patches and Magnetic Flux|磁通=magnetic flux,过渡相位=transition phase,磁单极子=magnetic monopole,量子化条件=quantization condition
+mgauge|Non-Abelian Connections and Field Strength|矩阵值联络=matrix-valued connection,曲率二形式=curvature two-form,场强=field strength,规范场=gauge field
+darc|Arc-Length Parametrization and Regular Curves|正则曲线=regular curve,弧长参数=arc-length parameter,单位切向量=unit tangent vector
+dcurve|Curve Curvature and Normal Acceleration|曲率=curvature,法向加速度=normal acceleration,主法向=principal normal,叉乘=cross product
+dfrenet|Frenet Frame and Torsion|挠率=torsion,密切平面=osculating plane,螺线=helix,手性=chirality
+dsurf|First Fundamental Form and Local Isometry|第一基本形式=first fundamental form,局部等距=local isometry,参数曲面=parametric surface,面积元=area element
+dshape|Shape Operator and Second Fundamental Form|形算子=shape operator,第二基本形式=second fundamental form,主曲率=principal curvature,切平面=tangent plane
+dgauss|Gaussian and Mean Curvature|平均曲率=mean curvature,嵌入=embedding,法向=normal direction
+dgeocurv|Geodesic Curvature and Constraint Forces|测地曲率=geodesic curvature,测地线=geodesic,约束反力=constraint reaction
+dbonnet|Gauss–Bonnet Theorem and Spherical Excess|欧拉示性数=Euler characteristic,球面三角形=spherical triangle,角盈=spherical excess,大圆弧=great-circle arc
+dmeasure|Measures and Continuity of Set Sequences|测度=measure,可测集=measurable set,可数可加性=countable additivity,从上连续=continuity from above
+douter|Lebesgue Outer Measure and Countable Covers|外测度=outer measure,下确界=infimum,可数覆盖=countable cover,可数次可加性=countable subadditivity
+dcar|Carathéodory's Measurability Criterion|次可加性=subadditivity,完备测度=complete measure,可测准则=measurability criterion
+dnull|Null Sets, Completion and Almost-Everywhere Statements|零测集=null set,完备化=completion,波雷尔测度=Borel measure,勒贝格测度=Lebesgue measure
+dsimple|Simple Functions and the Lebesgue Integral|简单函数=simple function,指示函数=indicator function,勒贝格积分=Lebesgue integral,非负函数=nonnegative function
+dmct|Monotone Convergence Theorem|单调收敛定理=monotone convergence theorem,部分和=partial sum,逐点递增=pointwise increase
+dfatou|Fatou's Lemma and Escape of Mass|法图引理=Fatou's lemma,下极限=limit inferior,非负可测函数=nonnegative measurable function
+dlp|Lebesgue Spaces and Hölder's Inequality|赫尔德不等式=Hölder's inequality,勒贝格空间=Lebesgue space,有限测度=finite measure
+dfubini|Product Measures and the Order of Integration|乘积测度=product measure,托内利定理=Tonelli's theorem,富比尼定理=Fubini's theorem,累次积分=iterated integral
+dmotion|Material Coordinates and the Material Derivative|物质导数=material derivative,材料坐标=material coordinates,流线=streamline,路径线=pathline,对流项=advection term
+dgrad|Deformation Gradient and Volume Ratio|变形梯度=deformation gradient,线元=line element,面积向量=area vector,体积比=volume ratio
+dstrain|Polar Decomposition and Finite Strain|极分解=polar decomposition,格林应变=Green strain,刚体转动=rigid rotation,工程应变=engineering strain
+dsmall|Infinitesimal Strain and Rate of Deformation|位移梯度=displacement gradient,形变速率=rate of deformation,速度梯度=velocity gradient
+dtransport|Reynolds Transport Theorem and Mass Conservation|雷诺输运定理=Reynolds transport theorem,质量守恒=conservation of mass,移动边界=moving boundary
+dstress|Cauchy Stress and Traction Vectors|应力张量=stress tensor,牵引向量=traction vector,法向应力=normal stress,剪应力=shear stress
+dhooke|Isotropic Elasticity and Bulk Modulus|体积模量=bulk modulus,剪切模量=shear modulus,各向同性=isotropy,拉梅常数=Lamé constants
+dwaves|Longitudinal and Transverse Elastic Waves|纵波=longitudinal wave,横波=transverse wave,偏振=polarization,波矢=wave vector
+dbernoulli|Bernoulli Integral Along a Streamline|静压=static pressure,欧拉方程=Euler equations,无旋=irrotational,无黏=inviscid
+dvisc|Newtonian Fluids and Parallel-Plate Flow|牛顿流体=Newtonian fluid,动力黏度=dynamic viscosity,无滑移=no slip,压降=pressure drop
+dboundary|Reynolds Number and Viscous Boundary Layers|雷诺数=Reynolds number,边界层=boundary layer,层流=laminar flow,运动黏度=kinematic viscosity
+udiv|Divisibility, Divisors and Harmonics|整除=divisibility,谐波=harmonic,倍数=multiple
+ucommon|Common Divisors, Multiples and Periods|最大公约数=greatest common divisor,最小公倍数=least common multiple,共同周期=common period,基频=fundamental frequency
+uirrat|Irrational Numbers and Incommensurate Frequencies|无理数=irrational number,既约分数=reduced fraction,准周期=quasiperiodicity
+ugraph|Adjacency Matrices and Edge Direction|邻接矩阵=adjacency matrix,有向图=directed graph,无向图=undirected graph,游走=walk,顶点=vertex
+udag|Partial Orders and Topological Sorting|偏序=partial order,有向环=directed cycle,可达关系=reachability,拓扑排序=topological sorting
+ubfs|Shortest Paths and Breadth-First Search|最短路径=shortest path,广度优先搜索=breadth-first search,邻点=neighbor,路径权重=path weight
+utree|Trees, Cycles and Independent Loops|生成树=spanning tree,连通图=connected graph,简单路径=simple path,回路=cycle
+ulap|Graph Laplacians and Network Vibrations|图拉普拉斯=graph Laplacian,连通分量=connected component,零本征值=zero eigenvalue
+ubinom|Permutations, Combinations and Binomial Coefficients|组合数=binomial coefficient,不放回=without replacement,排列=permutation
+uinclusion|Inclusion–Exclusion and Overlapping Counts|容斥原理=inclusion–exclusion principle,重复计数=double counting,并集=union
+ustars|Stars and Bars for Occupation Numbers|隔板法=stars and bars,占据数=occupation number,不可分辨粒子=indistinguishable particles
+ugen|Generating Functions and State-Count Convolution|生成函数=generating function,态数=state count,配分函数=partition function
+uconvex|Convex Sets and Convex Functions|凸集=convex set,凸函数=convex function,可行点=feasible point,全局极小=global minimum
+ugrad|Gradient Descent and Step Size|梯度下降=gradient descent,负梯度=negative gradient,学习率=learning rate,步长=step size
+ulagrange|Equality Constraints and Lagrange Multipliers|拉格朗日乘子=Lagrange multiplier,约束梯度=constraint gradient,可行方向=feasible direction
+ukkt|Inequality Constraints and Complementary Slackness|互补松弛=complementary slackness,严格可行点=strictly feasible point,不等式约束=inequality constraint
+ubisect|Bisection and Error Bounds|二分法=bisection method,介值定理=intermediate value theorem,偶重根=root of even multiplicity
+unewton|Newton's Method and Local Convergence|牛顿法=Newton's method,单根=simple root,切线=tangent line,局部收敛=local convergence
+uinterp|Piecewise Linear Interpolation and Extrapolation|线性插值=linear interpolation,外推=extrapolation,采样点=sample point
+uquad|Composite Trapezoidal Rule and Quadrature Error|复合梯形公式=composite trapezoidal rule,数值求积=numerical quadrature,误差估计=error estimate
+umarkov|Markov Chains and Transition Matrices|马尔可夫性=Markov property,转移矩阵=transition matrix,初始分布=initial distribution,齐次=homogeneous
+ustation|Stationary Distributions and Detailed Balance|平稳分布=stationary distribution,详细平衡=detailed balance,不可约=irreducible,非周期=aperiodic
+umaster|Master Equations and Rate Balance|主方程=master equation,弛豫时间=relaxation time,时间常数=time constant
+uproc|Poisson Processes and Waiting Times|泊松过程=Poisson process,等待时间=waiting time,无记忆性=memorylessness
+ubrown|Brownian Motion and the Diffusion Limit|布朗运动=Brownian motion,扩散系数=diffusion coefficient,时间窗=time window,增量=increment
+uclass|Classification of Second-Order Equations|主部=principal part,椭圆型=elliptic,抛物型=parabolic,双曲型=hyperbolic,判别式=discriminant
+uelliptic|Elliptic Boundary Problems and Uniqueness|法向导数=normal derivative,最大值原理=maximum principle,相容条件=compatibility condition
+uparabolic|Parabolic Evolution and Smoothing|平滑效应=smoothing effect,波数=wavenumber,反演=inversion
+uhyper|Hyperbolic Equations and Characteristics|特征线=characteristic curve,初位移=initial displacement,初速度=initial velocity,传播速度=propagation speed
+fmseq|Cauchy Criterion and Completeness of the Real Numbers|柯西列=Cauchy sequence,尾项误差=tail error,几何级数=geometric series
+fmmean|Mean Value Theorem and Measurement Error|中值定理=mean value theorem,割线=secant line,误差上界=error bound
+fmrem|Integral Remainder and Truncation Order|积分余项=integral remainder,分部积分=integration by parts,截断阶数=truncation order
+fmsmall|Relative Error of the Small-Angle Approximation|小角近似=small-angle approximation,相对误差=relative error,恢复力矩=restoring torque
+fmdirect|Directional Derivative and Steepest Ascent|方向导数=directional derivative,单位向量=unit vector,最大斜率=maximum slope
+fmmixed|Conditions for Interchanging Mixed Partials|混合偏导=mixed partial derivative,二阶差分=second difference,相界=phase boundary
+fmdiscr|Completing the Square for Quadratic Forms|配方=completing the square,耦合=coupling,高阶项=higher-order term
+fmconstraint|Second-Order Test on a Constraint Surface|约束极值=constrained extremum,切向量=tangent vector,二阶变化=second variation
+fmcs|Cauchy–Schwarz Inequality|内积不等式=inner product inequality,线性相关=linearly dependent,等号成立=equality holds
+fmgs|Gram–Schmidt Orthogonalization|归一化=normalization,正交化=orthogonalization,独立向量=independent vectors
+fmqr|Thin QR Factorization and Back Substitution|满列秩=full column rank,上三角=upper triangular,回代=back substitution,对角元=diagonal entry
+fmcond|Conditioning and the Cost of Normal Equations|条件数=condition number,正规方程矩阵=normal matrix,有效数字=significant digits
+fmproj|Idempotence of Projection Matrices|幂等=idempotent,投影矩阵=projection matrix,斜投影=oblique projection
+fmwls|Weighted Fits for Unequal Uncertainties|逆方差加权=inverse variance weighting,独立测量=independent measurements,总权重=total weight
+fmcenter|Centering in Linear Regression|中心化=centering,自变量=independent variable,截距=intercept
+fmresid|Residuals and Degrees of Freedom|自由度=degrees of freedom,同方差=homoscedastic,无偏估计=unbiased estimate
+fminc|Incidence Matrices and Potential Differences|关联矩阵=incidence matrix,节点电势=node potential,势差=potential difference
+fmcycle|Cycle Constraints and Conserved Flows|净流入=net inflow,环流=circulation,守恒流=conserved flow
+fmground|Weighted Networks and Reference Potentials|电导=conductance,参考电势=reference potential,接地=grounding
+fmwalk|Adjacency Spectra and Closed Walks|闭游走=closed walk,简单无向图=simple undirected graph,自环=self-loop
+fmlocal|Local Errors and Global Order of Convergence|局部误差=local error,全局误差=global error,收敛阶=order of convergence
+fmheun|Two Slopes in the Improved Euler Method|改进欧拉法=improved Euler method,平均斜率=average slope,终点=endpoint
+fmimplicit|Backward Euler and Stiff Decay|后向欧拉=backward Euler,刚性=stiffness,数值爆炸=numerical blow-up
+fmrich|Step Halving and Richardson Extrapolation|步长减半=step halving,舍入误差=roundoff error,网格收敛=grid convergence
+fmstencil|Leading Error of Central Differences|主误差项=leading error term,四阶导数=fourth derivative,网格误差=grid error
+fmamp|Von Neumann Stability Analysis|冯·诺依曼稳定性检验=von Neumann stability analysis,周期网格=periodic grid,放大因子=amplification factor
+fmcfl|Domains of Dependence and the CFL Condition|平流方程=advection equation,迎风格式=upwind scheme,凸组合=convex combination
+fmenergy|Energy Estimates and Uniqueness for Diffusion|能量法=energy method,零边界条件=homogeneous boundary conditions,耗散=dissipation
+fmtower|Law of Total Expectation and Stratification|全期望公式=law of total expectation,分层抽样=stratified sampling,条件均值=conditional mean
+fmtvar|Total Variance and Between-Group Variation|全方差公式=law of total variance,组内残差=within-group residual,交叉项=cross term
+fmthin|Independent Thinning of a Poisson Process|独立稀释=independent thinning,二项分布=binomial distribution,探测效率=detection efficiency
+fmcheb|Chebyshev's Inequality and Conservative Error Bars|切比雪夫不等式=Chebyshev's inequality,非负随机变量=nonnegative random variable,误差条=error bar
+fmperiod|Communicating Classes and Periodicity|互通=communication,周期性=periodicity,相位信息=phase information
+fmabsorb|Absorption Probabilities and First-Step Analysis|吸收概率=absorption probability,吸收边界=absorbing boundary,离散边值问题=discrete boundary value problem
+fmhit|Recursion for Expected Hitting Times|首次到达时间=first hitting time,二阶差分=second difference,常数源=constant source
+fmmix|Second Eigenvalue of a Transition Matrix|本征值=eigenvalue,平衡点=equilibrium,收缩=contraction
+fmtails|Tail Integrals and Uniform Integrability|一致可积=uniformly integrable,尾部期望=tail expectation,概率空间=probability space
+fmdiffint|Differentiation Under the Integral Sign|支配收敛=dominated convergence,参数导数=parameter derivative,差商=difference quotient
+fmlayer|Layer-Cake Representation and Nonnegative Means|层饼表示=layer-cake representation,尾概率=tail probability,尾曲线=survival curve
+fmae|Countable Unions of Null Sets|满测度集合=set of full measure,不可数集合=uncountable set,路径连续性=path continuity
+fmpar|Parallelogram Identity|平行四边形恒等式=parallelogram identity,一范数=one-norm,误差范数=error norm
+fmclosed|Nearest Points in Closed Subspaces|闭子空间=closed subspace,中点=midpoint,有限支撑=finite support
+fmweakconv|Weak and Norm Convergence|弱收敛=weak convergence,范数收敛=norm convergence,平方可和序列=square-summable sequence
+fmpoint|Point Evaluation and Window Averages|点值读数=point evaluation,窗口平均=window average,连续函数=continuous function
+fmpole|Removable Singularities and Pole Order|可去奇点=removable singularity,零点=zero,一阶极点=simple pole
+fmres2|Residues at Higher-Order Poles|高阶极点=higher-order pole,负一次幂=inverse power,围道积分=contour integral
+fmarc|Large-Arc Estimates and Contour Closure|弧段=arc,上半平面=upper half-plane,反三角不等式=reverse triangle inequality
+fmwinding|Winding Number and Phase Unwrapping|绕数=winding number,主辐角=principal argument,负实轴=negative real axis
+fmorient|Orientation and Boundary Traversal|外边界=outer boundary,逆时针=counterclockwise,顺时针=clockwise
+fmcurl|Curl as Local Circulation Density|轴向旋度=axial component of curl,刚体转动=rigid rotation,角速度=angular velocity
+fmjac|Surface Parametrization and Flux Elements|平行四边形=parallelogram,法向量=normal vector,通量积分=flux integral
+fmclosedflux|Surface Independence of Divergence-Free Flux|闭合面=closed surface,旋度场=curl field,光滑=smooth
+fmray|Rayleigh Quotient and the Lowest Frequency|瑞利商=Rayleigh quotient,试探向量=trial vector,最低本征值=lowest eigenvalue
+fmroot|Positive Definite Square Roots and Whitening|白化=whitening,正定平方根=positive definite square root,单位矩阵=identity matrix
+fmgen|Mass Weighting in Generalized Eigenproblems|质量矩阵=mass matrix,刚度矩阵=stiffness matrix,质量加权=mass weighting
+fmchol|Cholesky Factorization and Triangular Solves|下三角矩阵=lower triangular matrix,下三角因子=lower triangular factor,上三角系统=upper triangular system
+fmtrace|Trace and Determinant in Phase Portraits|相图=phase portrait,特征根=characteristic root,旋转衰减=spiral decay
+fmdamp|Critical Damping and Repeated Roots|临界阻尼=critical damping,特征根=characteristic root,独立解=independent solution
+fmexp|Matrix Exponential and Rotational Flow|基本解=fundamental solution,不对易=noncommuting,单位阵=identity matrix
+fmphase|Phase-Space Area and Divergence|相面积=phase-space area,面积倍率=area scaling factor,三角化=triangularization

@@ -4,7 +4,7 @@
 <header id="top">
 <button id="brand" data-act="home" aria-label="返回全图"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="1.5"><ellipse cx="20" cy="20" rx="18" ry="8" transform="rotate(-32 20 20)"/><ellipse cx="20" cy="20" rx="18" ry="8" transform="rotate(38 20 20)"/><circle cx="20" cy="20" r="3.5" fill="currentColor"/><circle cx="31" cy="9" r="2.7" fill="currentColor"/></g></svg><span>数理星图</span></button>
 <div class="finder"><i data-icon="search"></i><input type="search" autocomplete="off" id="search" placeholder="搜索知识点、公式或英文名" aria-label="搜索知识点、公式或英文名"><kbd>/</kbd><div id="hits" class="popover" hidden></div></div>
-<div class="navlinks"><button data-act="library" aria-label="资料库"><i data-icon="book"></i><span>资料库</span></button><button data-act="records" aria-label="学习记录"><i data-icon="bars"></i><span>学习记录</span><b id="recordN"></b></button><button data-act="help" class="iconbtn" aria-label="使用帮助"><i data-icon="help"></i></button></div>
+<div class="navlinks"><div id="langs"><button data-act="lang" data-id="zh">中文</button><button data-act="lang" data-id="en">EN</button></div><button data-act="library" aria-label="资料库"><i data-icon="book"></i><span>资料库</span></button><button data-act="records" aria-label="学习记录"><i data-icon="bars"></i><span>学习记录</span><b id="recordN"></b></button><button data-act="help" class="iconbtn" aria-label="使用帮助"><i data-icon="help"></i></button></div>
 </header>
 <main>
 <section id="stage" aria-label="可缩放数理知识网络">
@@ -12,6 +12,7 @@
 <div class="maphead">
 <div class="mapselect"><button class="tool" id="domainsBtn" data-act="domains" aria-expanded="false"></button><div id="domains" class="popover" hidden></div></div>
 <div class="modes"><button data-act="atlas" class="active" id="allMode">全图</button><button data-act="near" id="nearMode">局部关系</button></div>
+<div class="mapselect" id="custom"><button class="tool" data-act="settings" aria-label="调整布局"><svg width="16" height="16" viewBox="0 0 22 22" stroke="currentColor" fill="none" stroke-width="1.6"><path d="M2 5h6m4 0h8M2 11h10m4 0h4M2 17h3m4 0h11"/><circle cx="10" cy="5" r="2"/><circle cx="14" cy="11" r="2"/><circle cx="7" cy="17" r="2"/></svg><span>布局</span></button><div id="arrange" hidden class="popover"><h3>调整知识云</h3><div class="row"><span>内容相似</span><span class="end">前置关系</span></div><input aria-label="先修关系权重" id="morph" type="range" min="0" max="100" step="1" value="40"><div class="note" id="morphValue"></div><label class="row"><input type="checkbox" id="warp">拖动节点与邻域</label><div class="row"><span>作用半径</span><input type="range" id="radius" min="32" max="300" value="140" aria-label="作用半径"></div><div class="note" id="warpNote">开启后拖动圆点调整形状，拖动空白处仍可平移。</div><div class="actions"><button data-act="unwarp" class="action">撤销拖动</button><button data-act="resetLayout" class="action">还原布局</button></div></div></div>
 <button class="tool" data-act="undo" id="undo" aria-label="上一知识点"><i data-icon="left"></i></button>
 </div>
 <div class="helpmap" id="where"></div><div id="tip" hidden></div>
@@ -20,7 +21,7 @@
 <div class="zoombox"><button data-act="minus" aria-label="缩小"><i data-icon="minus"></i></button><button id="scale" data-act="fit" aria-label="全图比例">100%</button><button data-act="plus" aria-label="放大"><i data-icon="plus"></i></button><button data-act="fit" aria-label="适应视野"><i data-icon="fit"></i></button></div>
 </div>
 </section>
-<aside id="panel" aria-label="知识点详情"><div id="handle"><button data-act="sheet" aria-label="展开或收起详情"></button></div><div id="detail"></div></aside>
+<div id="divider" role="separator" tabindex="0" aria-label="调整精读宽度" aria-orientation="vertical"></div><aside id="panel" aria-label="知识点详情"><div id="handle"><button data-act="sheet" aria-label="展开或收起详情"></button></div><div id="detail"></div></aside>
 <button id="showpanel" data-act="showpanel" hidden><i data-icon="side"></i> 打开详情</button>
 </main>
 <dialog id="modal" aria-labelledby="mtitle"><div id="modalTop"><h2 id="mtitle"></h2><button data-act="dismiss" class="iconbtn" aria-label="关闭窗口"><i data-icon="x"></i></button></div><div id="modalBody"></div></dialog>

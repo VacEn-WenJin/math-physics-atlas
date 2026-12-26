@@ -1,40 +1,58 @@
 # 数理星图 · Math & Physics Atlas
 
-从一个想弄懂的物理问题出发，沿箭头补数学和物理基础，再回到原来的问题。也可以从分析力学开始顺读。
+[下载离线版 · Download the offline atlas](https://github.com/VacEn-WenJin/math-physics-atlas/raw/refs/heads/main/index.html)　|　[English guide](#english-guide)
 
-**[下载离线星图](https://github.com/VacEn-WenJin/math-physics-atlas/raw/refs/heads/main/index.html)**　下载后用浏览器打开 `index.html`。图谱、讲义、公式字体、天文图解和自测都在同一文件里。只在点开外部参考文献时需要网络。
+先选一个想弄懂的问题。沿箭头补上前置条件，或沿双向连线看同一数学结构怎样出现在不同物理系统里。下载并用浏览器打开 `index.html`，不需要登录、开发服务器或在线翻译。点外部文献链接时才会访问网络。
 
-![数理知识网络总览与宇宙学红移的可调谱线示例](preview.png)
+![从宇宙学红移进入双语知识网络](preview.png)
 
-## 从哪里开始
+## 怎样学习
 
-| 想探索的问题 | 在图谱中搜索 | 一条可尝试的路线 |
-| --- | --- | --- |
-| 如何描述有约束的运动？ | 广义坐标 | 虚位移 → 作用量 → 欧拉–拉格朗日方程 → 哈密顿力学 |
-| 红移能直接告诉我们距离吗？ | 宇宙学红移 | 尺度因子 → 红移 → 回望时间与距离 → 声视界与 BAO |
-| 两个能谱相同的材料为何有不同边界态？ | SSH | 本征值 → 紧束缚 → SSH 链 → 贝里相位 |
-| 为什么白矮星越重反而越小？ | 白矮星 | 全同粒子 → 费米面 → 简并压 → 静力平衡与质量极限 |
-| 一份探测数据能约束什么？ | 中微子振荡 | 复振幅 → 味混合 → 振荡概率 → 泊松似然 |
-| 数学如何连接不同物理？ | 图拉普拉斯 | 邻接矩阵 → 图拉普拉斯 → 简正模与扩散 |
+1. 从分析力学入门可以搜「广义坐标与约束」。也可以直接搜「宇宙学红移」或「Cosmological redshift」。两种语言均支持中英文检索。
+2. 点击圆点或标签，右侧直接展示导读、学科史、专题推导、数值算例、关联讲义、自测和参考资料。相邻概念会共享一个专题，每个节点有自己的解释和自测。拖动中间的分隔线可改变阅读宽度。手机上轻点或滑动详情顶端横条可以展开。
+3. 实线箭头从前置指向后续。虚线双箭头供比较和延伸阅读。切换「局部关系」只看直接相邻的节点。「查看关系」可跳到前置、后续和相似知识点。
+4. 「学习路径」列出按依赖排序的全部前置，共同基础只出现一次。选择「从这里开始」会保留目标，逐个提示尚未掌握的步骤。勾选只更改该节点。自测和勾选不会锁住其他内容。
+5. 在顶部切换「中文 / EN」。中文阅读时关键术语在本页首次出现的位置附英文，图上的短标签随语言切换。章节、公式和学习标记使用同一组编号。英译采用本地模型辅助、学科术语表和定向校读，未经过逐句的独立学术审稿。
+6. 学习记录由浏览器本地保存。移动文件、更换设备、清理缓存之前，请先在「学习记录」里导出进度。导入时可以合并，也可以恢复一份备份。旧版知识点 ID 保留，布置图形的偏好另存于浏览器。
 
-## 读图与学习
+## 可以从这些问题进入
 
-- 拖动平移，滚轮或双指缩放。点领域名称进入方向目录，展开一个方向会把相关节点移到视野内。点圆点或名称打开导读、前置、相关项、精读和自测。小屏幕可以拖动或点按详情上沿。
-- 实线箭头从前置指向后续，虚线双箭头连接能互相启发的概念。切换到「局部关系」只看直接相邻的节点。概览会降低远处连线的对比度，放大后逐步显示标签与方向。
-- 每个细分方向在 OKLCH 色轮上有一个基准色相。节点会按相连知识点的方向和关系类型偏色，跨领域连线在端点之间渐变。位置依据主题聚类和关系布局，颜色与距离都只辅助导航。侧栏「跨领域」列出相连领域，点开可以看实际联系。
-- 点击「学习路径」得到去重的前置顺序。选「从这里开始」会固定当前目标，逐步给出尚未掌握的第一项。选中节点可以直接跳读，前置不会锁住正文。
-- 每个节点有未学习、学习中和已掌握三种状态，还可以收藏。勾选只改变该节点。即使自己已经掌握目标，间接前置仍可逐个核对。「学习记录」里能看哪些未学节点的全部前置已经满足。
-- 按 `/` 搜索，方向键和回车选择。图上用 `+`、`-` 缩放，`0` 回全图。学习状态保存在浏览器本地，无登录和远程进度服务。文件位置、浏览器及隐私设置都可能影响保存。换设备或更新文件前，请从「学习记录」导出 JSON，再选择合并或恢复。
+| 问题 | 搜索词 | 对照阅读 |
+|---|---|---|
+| 支点加速时，摆为何偏向一侧？ | 移动约束 | 虚功、欧拉–拉格朗日方程、稳定点与小振动 |
+| 为什么同时测量角度和流量？ | 距离对偶 | 光度距离、角直径距离、红移与光子数守恒 |
+| 为什么两种材料能谱相同，边缘态却不同？ | SSH | 布洛赫态、复平面绕数、端点条件 |
+| 如何检验计算中的积分误差？ | 复合梯形 | 泰勒余项、网格加密、数值稳定性 |
+| 星团成员为什么会在另一张图上相邻？ | 自组织映射 | 特征尺度、原型匹配、邻域更新与观测误差 |
+| 白矮星为什么越重越小？ | 简并压 | 费米面、流体平衡、相对论极限 |
 
-## 覆盖范围
+## 布局和形变
 
-当前版本共 529 个知识点，91 个细分方向，820 条前置和 586 对双向关联。数学有 138 个节点、29 个方向，涵盖微积分、分析、测度、线性代数、几何、拓扑、统计、离散结构、最优化和数值方法等。物理从分析力学延伸到经典场、量子、粒子、凝聚态、天体和宇宙学。
+滚轮或双指缩放，拖动背景平移。按 `/` 搜索，方向键和回车选择。画布有焦点时用 `+`、`-` 和 `0` 缩放或复位。
 
-资料库内有 54 章讲义、354 个小节和 104 组天文问答。联读小节有时提供拓展主题需要的基础。每个节点另有自己的说明和自测。学习顺序是一种教学安排，可以依据个人背景跳读。实验数值和观测结论请按照相应数据版本理解。
+概览不预设学科中心或互斥边界。`layout.cjs` 从标题、别名、解释和自测提取加权词组，计算 TF–IDF 余弦相似度，结合共同前置、共享邻居、引用小节和已知关系构造稀疏图。归一化邻接算子的迭代给出初始方向，然后进行加权吸引、排斥和避碰。五组相邻的布局可以连续插值。二维投影只能保留部分邻近关系，距离不代表难度或因果关系。
 
-## 从源文件构建
+- 「布局」滑杆调整内容相似度和前置边的相对影响。开启「拖动节点与邻域」，拖动一个点会按高斯衰减带动附近节点。作用半径、撤销和还原均可使用。调整布局不更改学术连线。
+- 节点位置与学科配色分开计算。颜色沿 OKLCH 色轮按细分方向和邻接关系偏移，跨领域连线在端点颜色之间过渡。领域目录用来筛选和查找。
+- 设计借鉴 [StarGO 的近邻思想](https://arxiv.org/abs/1806.06341)、[StarGO Universal Kit Workflow 的网格训练](https://github.com/VacEn-WenJin/StarGO-Universal-Kit-Workflow/blob/main/src/sukw/field.py) 和 [ISAPC 星系团图的连续量着色](https://github.com/VacEn-WenJin/ISAPC/blob/main/create_virgo_cluster_map_with_vectors.py)。本图使用图嵌入，未训练固定神经元网格，也没有载入恒星目录数据。
 
-使用 Node.js 20 或更高版本。发布文件已生成，日常阅读无须安装依赖。
+## 内容与来源
+
+本版覆盖 853 个节点和 92 个方向，包括 1,290 条前置关系和 996 对双向关联。资料库含 54 章、354 小节，另有 104 组天文问答。158 个专题精读分别提供背景、推导、计算和来源。不同主题可共用同一篇论文。数值例中的示例参数须与观测拟合值区分。
+
+历史与专题附有论文和课程链接。校读和延伸资料见第 49、54 章。天文问答所标页码对应 Sparke 与 Gallagher 的 *Galaxies in the Universe: An Introduction* 第 2 版，及 J. Christensen-Dalsgaard 的 *Lecture Notes on Stellar Structure and Evolution* 第 6 版。图解按讲义内容绘制，英文图解使用对应的英文坐标和说明。公式用 [KaTeX](https://katex.org/) 排版，[许可说明](KATEX-LICENSE.txt)随附。Markdown 使用 [Marked](https://marked.js.org/) 解析。
+
+## English guide
+
+Explore 853 concepts through 1,290 prerequisite links and 996 reciprocal connections. Open the single-file edition locally, switch to **EN**, and search by a Chinese or English term. Start with *Generalized coordinates and constraints*, *Cosmological Redshift*, or *Best-matching units in a SOM*. The reading pane opens on selection. It includes context, derivations, numerical examples, lecture sections and self-checks. Each concept has a dedicated introduction and exercise. Closely related concepts share worked studies.
+
+Use **Study path** to find earlier prerequisites and keep a target while you work backwards. Use **Layout** to change the balance between content similarity and prerequisite links. With **Move neighbourhoods** enabled, drag a point to reshape its surroundings. The layout is a two-dimensional projection. It can distort distances. Inspect the links to see the actual relationships.
+
+Both languages share one local progress record. Export a backup before moving the file or switching browsers. Reading the atlas needs no network connection. The English text is machine-assisted with curated terminology and targeted corrections. For close textual or numerical questions, compare the Chinese version and the cited primary sources.
+
+## Rebuild and verify
+
+Use Node.js 20 or later. All translated text is included. No language model or API key is needed to build the project.
 
 ```sh
 npm ci --ignore-scripts
@@ -42,14 +60,7 @@ npm run build
 npm test
 ```
 
-构建会检查节点 ID、前置图是否有环、关联是否互通、网络连通性、讲义引用、公式排版和离线文件一致性。修改数据后重新构建并将 `index.html` 一起提交。
-
-- `nodes/` 保存节点、天文问答对应关系、数学细分和拓展文献。常规节点每行九列，以半角竖线分隔，依次为 ID、分组、标题、别名、前置、关联、联读小节、导读、自测。多个 ID 或小节号用半角逗号，自测以箭头 → 分隔问题与解答。改名时保留 ID，以便旧记录继续使用。
-- `textbook/` 保存 Markdown 讲义和绘图程序，`astronomy/` 保存问答与图解。`lessons.cjs` 负责章节索引和公式渲染。
-- `map.js` 负责布局、连续色彩与画布交互，`atlas.js` 负责学习路径、阅读和进度管理。`build.cjs` 汇合来源，补充跨域关系并生成离线文件。
-
-## 资料说明
-
-讲义与学习卡片由 AI 辅助编写，含推导、近似条件和自测，仍可能存在疏漏。历史与专业专题附有原论文和课程链接，集中校读与延伸书目见第 49、54 章。天文问答依据 Sparke 与 Gallagher 的 *Galaxies in the Universe: An Introduction* 第 2 版，以及 J. Christensen-Dalsgaard 的 *Lecture Notes on Stellar Structure and Evolution* 第 6 版整理。图解按讲义内容绘制，章节和页码指向相应版本，合读算例同时涉及两书。
-
-公式排版使用 [KaTeX](https://katex.org/)，许可说明见 [KATEX-LICENSE.txt](KATEX-LICENSE.txt)。Markdown 解析使用 [Marked](https://marked.js.org/)。
+- `nodes/` contains concepts, multilingual terminology, cross-references and worked studies. Standard concept records have nine pipe-separated fields in the order ID, group, title, aliases, prerequisites, related concepts, reading references, introduction, and question → answer. Keep stable IDs when editing.
+- `textbook/`, `astronomy/` and `english-plots.cjs` provide readings and diagrams. `lessons.cjs` renders the Markdown. `language.cjs` recombines the translations in `english.json` with the original mathematical expressions and citations. The markers in square brackets stand for protected content.
+- `layout.cjs` builds the similarity embedding. `map.js` handles drawing, zoom and deformation. `atlas.js`, `reader-v2.js` and `context.js` provide navigation, bilingual reading, history and calculators.
+- Build checks cover graph connectivity, prerequisites, symmetric edges, section references, mathematical rendering, translation markers, worked-study coverage and the reproducibility of `index.html`. The published repository excludes progress backups and model files.

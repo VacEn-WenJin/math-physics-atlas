@@ -16,10 +16,11 @@ let cnt=0;
 const format=s=>s.replace(/\$([^$\n]+?)\$/g,(_,m)=>{cnt++;return katex.renderToString(m,{throwOnError:true,strict:'ignore',output:'html',macros:{'\\ket':'\\lvert #1\\rangle','\\bra':'\\langle #1\\rvert','\\Tr':'\\operatorname{Tr}'}})});
 const cosGroups=['热宇宙','宇宙测距','宇宙结构','微波背景','时空膨胀','早期宇宙粒子'];
 const detail=new Map(lines('math-detail').map(l=>l.split('|')));
-for(let file of ['math','core','micro','solid','space','more','bridges','math-plus']){
+for(let file of ['math','core','micro','solid','space','more','bridges','math-plus','fine-math','fine-micro','fine-solid','fine-core','fine-space']){
  if(!exists('nodes/'+file+'.txt'))throw Error('缺少节点数据 '+file);
  for(let l of lines(file)){let fields=l.split('|').map(t=>t.trim());if(fields.length!==9)throw Error(file+': '+l);let [id,grp,name,alias,pre,rel,loc,text,qa]=fields, refs=arr(loc).map(k=>k.replace(/^0/,'')),g=detail.get(id)||names[grp]||grp;
  let d=file==='more'?(grp==='连续介质'?1:0):file.startsWith('math')?0:file==='core'?(+grp===40?2:1):file==='solid'?(+grp===39?2:3):file==='space'?(['恒星结构','致密天体'].includes(g)?6:5):file==='bridges'?(grp==='早期宇宙粒子'?5:4):(+grp<25||+grp===35?2:4);
+ if(file.startsWith('fine-'))d=file==='fine-math'?0:file==='fine-core'?1:file==='fine-solid'?(+grp===39?2:3):file==='fine-space'?(+grp===37||+grp===38?6:5):(+grp<25||+grp===35||+grp===39?2:4);
  if(['pnuc','palpha','pfusion','pshell','piso','pbeta','pdecay'].includes(id))g='核物理';
  if(!qa.includes('→'))throw Error('missing answer '+id);
  let qi=qa.indexOf('→'),q=[qa.slice(0,qi),qa.slice(qi+1)].map(format);
@@ -29,8 +30,37 @@ for(let [id,name,pre,rel,refs,msg,q,a] of [
 ['chybrid','量子传播核','posc,cprincipal','pstationary','40.4','固定两端的位置传播振幅由演化算符的矩阵元给出。对谐振子，二次势允许把相位精确写成经典作用量除以约化普朗克常数。只保留这项相位会漏掉归一化与会聚时的相位变化。','半周期后，一个局域波包会到哪里？','谐振子各能级的相位交替变号，演化等价于空间反演乘整体相位，位置分布成为镜像。'],
 ['ctherm','虚时间与热核','posc,spart','chybrid,sdiff','40.5,40.6,40.7','在能量本征基里把传播时间延拓为负虚数，振荡相位变成随能量衰减的玻尔兹曼因子。对角核积分给配分函数，再除以它才得到归一化热态。这条关系连接量子演化、扩散和统计力学。','降低温度时高能态与基态的权重比如何变化？','有固定正能隙时，比值按负的逆温度乘能隙的指数趋向零。']])add({id,d:2,g:'谐振子',name,alias:'propagator imaginary time',pre:arr(pre),rel:arr(rel),refs:arr(refs),text:msg,q:[q,a]});
 for(let l of lines('stars')){let [,no,g,name,pr,rs]=l.match(/^(\d+)\s+(\S+)\s+(.+?)\s+(\S+)\s+(\S+)$/),id='r'+no,a=articles[id]; if(!a||!a.q)throw Error(id+' no quiz');let parse=x=>arr(x).map(s=>/^\d+$/.test(s)?'r'+s:s);
-add({id,d:cosGroups.includes(g)?5:6,g,name,alias:a.sub,pre:parse(pr),rel:parse(rs),refs:[id],text:a.lead,q:a.q})}
+if(id==='r88')name='褐矮星与氢燃烧下限';add({id,d:cosGroups.includes(g)?5:6,g,name,alias:a.sub,pre:parse(pr),rel:parse(rs),refs:[id],text:a.lead,q:a.q})}
 for(let [a,b] of [[8,63],[20,31],[36,29],[51,47],[72,85],[84,82],[94,93],[98,95],[102,99],[110,109]]){if(!articles['r'+a].body.startsWith('<img'))throw Error('Image '+a);articles['r'+b].body+=articles['r'+a].body}
+for(let l of lines('sky-focus')){
+ const [loc,name,pre,rel,qa]=l.split('|');let [src,i]=loc.split('.'),p=by.get('r'+src),k='fx'+src+'_'+i;
+ let sec=[...articles[p.id].body.matchAll(/<section><h2>(.*?)<\/h2><p>(.*?)<\/p><\/section>/gs)][+i-1];
+ if(!sec||!qa.includes('→')) throw Error('sky '+loc);
+ add({id:k,name,g:p.g,d:p.d,alias:sec[1],text:sec[2],pre:arr(pre),rel:arr(rel),refs:[p.id],q:qa.split('→').map(format),skyPart:+i});
+}
+const labs=[];
+for(let group of ['math','micro','solid','core','stars','space']){
+ if(!exists('nodes/deep-'+group+'.txt'))throw Error('Missing deep-'+group);
+ for(let l of lines('deep-'+group)){
+ let f=l.split('|').map(t=>t.trim());if(f.length!==7||!/^https:\/\//.test(f[6]))throw Error(l);
+ let [ids,title,hist,derive,calc,cite,url]=f;
+ let index=labs.push({title:format(title),hist:format(hist),derive:format(derive),calc:format(calc),cite,url})-1;
+ for(let id of arr(ids)){let n=by.get(id);if(!n)throw Error('Bad subject '+id);(n.labs??=[]).push(index)}
+ }}
+for(let group of ['math','micro','solid']){
+ if(!exists('nodes/supplement-'+group+'.txt'))throw Error('Missing supplement-'+group);
+ for(let l of lines('supplement-'+group)){
+ let f=l.split('|').map(z=>z.trim());if(f.length!==11||!/^https:\/\//.test(f[6]))throw Error('Supplement fields '+l.slice(0,90));
+ let [ids,title,hist,derive,calc,cite,url,...eng]=f;
+ let index=labs.push({title:format(title),hist:format(hist),derive:format(derive),calc:format(calc),cite,url,en:{title:format(eng[0]),hist:format(eng[1]),derive:format(eng[2]),calc:format(eng[3]),cite}})-1;
+ for(let id of arr(ids)){let n=by.get(id);if(!n)throw Error('Supplement id '+id);(n.labs??=[]).push(index)}
+ }}
+const relatedStudies={
+ cconfig:'fcrank,fcvelocity,fcgenforce',caction:'fcpath,fclemma,fcend,fctotal',csym:'fcboost,fcpower,fcgenerator',ctwo:'fccom,fcareal,fcvis',chess:'fcmodal',cleg:'fclocal,fchdiff',cpb:'fcphase,fcpbrule',chj:'fcdjd',fmseq:'fcpend',cchainwave:'fcspeed',cimp:'fcimpulse,fcabs',cflux:'fcgauss,fcimage',cmax:'fcdisplace,fcintensity',clor:'fcboostlor,fcrapid,fcproper,fcinvar',ccanon:'fccyclo,fcfield'
+};
+for(let [src,children] of Object.entries(relatedStudies))for(let id of arr(children))if(by.has(id)&&!by.get(id).labs)by.get(id).labs=by.get(src).labs;
+for(let n of data)if(n.skyPart&&!n.labs)n.labs=by.get(n.refs[0]).labs;
+if(data.some(n=>!n.labs?.length))throw Error('Missing case study: '+data.filter(n=>!n.labs?.length).map(n=>n.id).join(' '));
 const extra={
  pblack:'cwave|spart,cem,zcmb|51.1',pphoto:'|cem|51.2',pcompton:'cfour|cdop|51.2',pamp:'mcomplex|cstring',ppacket:'mfourier|cchainwave',pstationary:'caction|msaddle,chj',pinner:'minner|mriesz',poperator:'mlinear|cham|51.3',pherm:'mspectral|madjoint',philbert:'|mhilbert',pdomain:'|mdomain',ppovm:'|msmeasure',psch:'mpde|cham',pcurrent:'|sflux',pbox:'|cstring,mcspec',pcomm:'|cpb',punc:'|mcov',posc:'|cmode,cangle|40.3,40.5',pcoherent:'|sphoton',pangular:'|mlie',pspin:'|mspin',phydrogen:'|ctwo|52.2',ppert:'|masym',pvar:'|mvar',ptensor:'mtensor|',pent:'|msvd',pbell:'|mcond|51.5',pmetro:'|mlike',pnu:'|cbeat,r93',plikelihood:'mpoisson|mfit,mlike',pthreshold:'cfour|',pkg:'cfour|cwave',pfield:'|sfield,cstring|40.7',pantip:'|cfour|52.1',pprop:'|mgreen,cresp',pqed:'cmax|cft|52.2,52.3',pgauge:'|mgauge,cnoether',psm:'|mrep|52.4',phiggs:'|smeiss|52.5',pren:'|masym|52.3',prg:'|scorr',pnuc:'cfour|r81',pfusion:'|r80,r82',
  sfirst:'|cenergy',sfree:'cleg|cham',smicro:'mprob|clio',spart:'|posc|40.5',swalk:'mexp|mclt',sdiff:'|cimp,mpde',sflux:'cflux|pcurrent',slang:'|cresp|40.6',sfluid:'mpartial|cflux',ssound:'|cwave',scorr:'|mcorr,zpower',strans:'meigen|',sexch:'ptensor|pspin',sfield:'|pfield',sband:'meigen|cchainwave',sberry:'|mconn',schern:'|mstokes,mcohom',sgl:'|pgauge',smeiss:'cmax|phiggs',sfluxq:'|mflux',sphoton:'|pcoherent',sg2:'|mcond|51.4',sphonon:'cmode|posc',sdopp:'cdop|',shall:'|cforce',srecip:'|mfourier',sanyon:'|mtop',slattice:'|mgroup',
@@ -49,14 +79,49 @@ for(let a of related){if(pairs.has(a))continue;let [i,j]=a.split(' ');by.get(i).
 let visited=new Set();function depth(x,trail=[]){if(visited.has(x.id))return x.depth;if(trail.includes(x.id))throw Error('cycle '+[...trail,x.id].join(' -> '));x.depth=Math.max(0,...x.pre.map(p=>1+depth(by.get(p),trail.concat(x.id))));visited.add(x.id);return x.depth}
 data.forEach(n=>depth(n));
 const used=new Set(data.flatMap(x=>x.refs));
-const stats={nodes:data.length,pre:data.reduce((s,t)=>s+t.pre.length,0),rel:data.reduce((s,t)=>s+t.rel.length,0)/2,formula:cnt,astro:data.filter(x=>x.id[0]==='r').length,topics:new Set(data.map(x=>x.d+x.g)).size,sections:Object.keys(table).length,depth:Math.max(...data.map(x=>x.depth))};
+const stats={features:labs.length,nodes:data.length,pre:data.reduce((s,t)=>s+t.pre.length,0),rel:data.reduce((s,t)=>s+t.rel.length,0)/2,formula:cnt,astro:data.filter(x=>x.id[0]==='r').length,topics:new Set(data.map(x=>x.d+x.g)).size,sections:Object.keys(table).length,depth:Math.max(...data.map(x=>x.depth))};
 console.log(stats);
 for(let [k,v] of Object.entries(articles)){if(!used.has(k))delete articles[k];else table[k]={name:v.sub,body:v.body}}
 
+const english=require('./language.cjs');
+const prep=english({data,labs,book,table,lines,fs,read,exists});
+if(process.argv.includes('--extract'))return;
+for(const [k,v] of Object.entries(table))if(k[0]==='r')v.en.body+=require('./english-plots.cjs')(k);
+if(process.argv.includes('--audit')) {
+ const review={en:[],names:[],bad:[],all:[]};
+ function inspect(id,a,b){
+ const clear=t=>t.replace(/<img[^>]*>/g,'').replace(/<[^>]+>/g,'').trim();
+ const v=clear(b),c=clear(a);
+ if(/[\u3400-\u9fff]/.test(v))review.en.push([id,v.match(/.{0,15}[\u3400-\u9fff].{0,15}/)?.[0]]);
+ if(/\[F\d+\]|EXPR\d|\$|\\[a-z]+/.test(v))review.bad.push([id,v.slice(0,100)]);
+ review.all.push([id,c,v]);
+ }
+ for(let n of data){
+  review.names.push([n.id,n.name,n.en.name,n.g,n.en.g]);
+  inspect(n.id,n.text,n.en.text);inspect(n.id+'q',n.q[0],n.en.q[0]);inspect(n.id+'a',n.q[1],n.en.q[1])
+ }
+ labs.forEach((l,i)=>{for(let k of ['title','hist','derive','calc','cite'])inspect('lab'+i+'_'+k,l[k],l.en[k])});
+ for(let [id,v] of Object.entries(table))inspect('sec'+id,v.body,v.en.body);
+ fs.writeFileSync('../work/review.json',JSON.stringify(review));console.log('Audit',review.en.length,review.bad.length)
+}
+require('./layout.cjs')(data);
 const embed=x=>JSON.stringify(x).replace(/</g,'\\u003c'), name='数理知识图谱';
-let out=read('frame.html').replace('/*CSS*/',()=>style+'\n'+read('atlas.css')).replace('/*DATA*/',()=>'const DATA='+embed(data)+',BOOK='+embed(book)+',SECTIONS='+embed(table)+',STATS='+embed(stats)+';\n').replace('/*CODE*/',()=>read('map.js')+'\n'+read('atlas.js'));
+// Every reader entry has both languages. Cross-check formula markers before publishing.
+const noTranslation=[];
+function verify(key,v){
+ if(!v||/[\u3400-\u9fff]|\[F\d+\]|EXPR\d+|ZZTEX|\\[a-zA-Z]+\{/.test(v.replace(/<[^>]*>/g,'')))noTranslation.push(key)
+}
+for(let n of data){
+ verify(n.id+' title',n.en.name);verify(n.id+' body',n.en.text);n.en.q.forEach(t=>verify(n.id+' quiz',t));
+ if(n.q[0].includes('？')&&!n.en.q[0].includes('?'))throw Error('Question became a statement: '+n.id);
+}
+for(let [k,s] of Object.entries(table)){verify(k,s.en.body);verify(k+' title',s.en.name)}
+for(let [i,l] of labs.entries())for(let k of ['title','hist','derive','calc','cite'])verify(i+' '+k,l.en[k]);
+if(noTranslation.length&&!process.argv.includes('--draft'))throw Error(noTranslation.slice(0,20).join(' / '));
+let out=read('frame.html').replace('/*CSS*/',()=>style+'\n'+read('atlas.css')).replace('/*DATA*/',()=>'const TRANSLATIONS='+embed(prep)+',LABS='+embed(labs)+',DATA='+embed(data)+',BOOK='+embed(book)+',SECTIONS='+embed(table)+',STATS='+embed(stats)+';\n').replace('/*CODE*/',()=>read('map.js')+'\n'+read('atlas.js')+'\n'+read('context.js')+'\n'+read('reader-v2.js'));
 
 for(let x of data){
+ if(!x.en.name||!x.en.text||!x.en.q[1]||!x.labs.length)throw Error('Missing bilingual content '+x.id);
  if(!x.refs.length||!x.text||!x.q[0]||!x.q[1]||!x.name||!x.g) throw Error('incomplete '+x.id);
  if(x.pre.some(id=>by.get(id).depth>=x.depth)) throw Error('prerequisite order '+x.id);
  if(x.rel.some(id=>!by.get(id).rel.includes(x.id))) throw Error('asymmetric '+x.id);

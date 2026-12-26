@@ -1,0 +1,184 @@
+cconfig|Generalized coordinates and constraints|位形空间=configuration space,自由度=degrees of freedom,广义坐标=generalized coordinates
+cchain|Virtual displacement and the chain rule|虚位移=virtual displacement,链式法则=chain rule,切向量=tangent vector
+cwork|D’Alembert’s principle|虚功=virtual work,约束力=constraint force,广义力=generalized force
+caction|Stationary action|作用量=action,驻值=stationary value,泛函=functional,变分=variation
+cel|Euler–Lagrange equation|拉格朗日量=Lagrangian,分部积分=integration by parts,边界项=boundary term
+csecond|Second variation and stability|二次变分=second variation,鞍点=saddle point,极小值=minimum
+clam|Lagrange multipliers|拉格朗日乘子=Lagrange multiplier,约束反力=constraint reaction
+csym|Continuous symmetry|连续对称性=continuous symmetry,循环坐标=cyclic coordinate,守恒量=conserved quantity
+cnoether|Noether’s theorem|诺特定理=Noether’s theorem,生成元=generator,全导数=total derivative
+cenergy|Energy and external work|机械能=mechanical energy,动能=kinetic energy,势能=potential energy,能量守恒=conservation of energy
+ctwo|Two-body problem and reduced mass|约化质量=reduced mass,质心=center of mass,相对运动=relative motion
+ceff|Central force and effective potential|中心力=central force,有效势=effective potential,角动量=angular momentum,转折点=turning point
+corbit|Keplerian orbits|偏心率=eccentricity,近心点=periapsis,半长轴=semimajor axis,圆锥曲线=conic section
+ckepler|Kepler’s third law|轨道周期=orbital period,双星=binary star,万有引力常数=gravitational constant
+cstab|Radial stability of circular orbits|圆轨道=circular orbit,本轮频率=epicyclic frequency,径向扰动=radial perturbation
+cbeat|Coupled oscillations and beats|耦合振动=coupled oscillations,拍频=beat frequency,包络=envelope
+chess|Small oscillations and the stiffness matrix|刚度矩阵=stiffness matrix,质量矩阵=mass matrix,海森矩阵=Hessian matrix
+cmode|Normal modes|简正模=normal mode,本征频率=eigenfrequency,广义本征值问题=generalized eigenvalue problem
+cdrive|Driven oscillations and resonance|共振=resonance,阻尼=damping,驱动力=driving force
+cleg|Legendre transform|勒让德变换=Legendre transform,凸性=convexity,对偶变量=dual variable
+cham|Hamilton’s equations|哈密顿量=Hamiltonian,相空间=phase space,共轭动量=conjugate momentum
+ccanon|Canonical and mechanical momentum|正则动量=canonical momentum,机械动量=mechanical momentum,矢势=vector potential
+cdeg|Singular Lagrangians|奇异拉格朗日量=singular Lagrangian,退化矩阵=degenerate matrix,规范自由度=gauge freedom
+cpb|Poisson bracket|泊松括号=Poisson bracket,雅可比恒等式=Jacobi identity
+csymp|Symplectic geometry and canonical transformations|辛形式=symplectic form,正则变换=canonical transformation,生成函数=generating function
+clio|Liouville’s theorem|相空间体积=phase-space volume,哈密顿流=Hamiltonian flow,不可压缩性=incompressibility
+chj|Hamilton–Jacobi equation|主函数=principal function,特征函数=characteristic function,分离变量=separation of variables
+cangle|Action–angle variables|作用角变量=action–angle variables,可积系统=integrable system,绝热不变量=adiabatic invariant
+cchainwave|Oscillator chains and dispersion|色散关系=dispersion relation,群速度=group velocity,格距=lattice spacing
+cwave|Continuum limit and wave equation|连续极限=continuum limit,波动方程=wave equation,线密度=linear density
+cstring|Standing waves and Fourier expansion|驻波=standing wave,傅里叶展开=Fourier expansion,正交性=orthogonality,节点=node
+cimp|Impulse and Green’s function|格林函数=Green’s function,冲量=impulse,狄拉克分布=Dirac delta distribution
+cresp|Linear response and causality|线性响应=linear response,因果性=causality,卷积=convolution,极点=pole
+cflux|Flux, divergence and circulation|通量=flux,散度=divergence,环流=circulation,旋度=curl
+cpoisson|Electrostatic potential and Poisson’s equation|静电势=electrostatic potential,泊松方程=Poisson’s equation,镜像法=method of images
+cmax|Maxwell’s equations|位移电流=displacement current,电荷守恒=charge conservation,磁通量=magnetic flux
+cem|Electromagnetic waves and the Poynting vector|坡印廷矢量=Poynting vector,能流密度=energy flux density,偏振=polarization
+clor|Minkowski spacetime|时空间隔=spacetime interval,固有时=proper time,快度=rapidity,洛伦兹变换=Lorentz transformation
+cfour|Four-momentum and the mass shell|四动量=four-momentum,质量壳=mass shell,静能=rest energy
+cforce|Lorentz force and gauge potentials|洛伦兹力=Lorentz force,规范变换=gauge transformation,标势=scalar potential
+cft|Electromagnetic field tensor|场张量=field tensor,反对称张量=antisymmetric tensor,四维电流=four-current
+cdop|Relativistic Doppler effect|多普勒效应=Doppler effect,红移=redshift,蓝移=blueshift
+cperiod|Wavelength, frequency and phase|波长=wavelength,频率=frequency,相位=phase,波峰=crest,周期=period
+charm|Classical harmonic oscillator|谐振子=harmonic oscillator,回复力=restoring force,角频率=angular frequency
+cprincipal|Hamilton’s principal function and caustics|端点作用量=endpoint action,会聚点=focal point,初动量=initial momentum
+sfirst|Internal energy and the first law|内能=internal energy,封闭系统=closed system,热力学第一定律=first law of thermodynamics,体积功=pressure–volume work
+sentropy|Entropy and reversible paths|熵差=entropy difference,熵产生=entropy production,可逆过程=reversible process,孤立系统=isolated system
+stemp|Temperature and thermal equilibrium|热平衡=thermal equilibrium,热容=heat capacity,温度=temperature
+sfree|Thermodynamic potentials and natural variables|亥姆霍兹自由能=Helmholtz free energy,吉布斯自由能=Gibbs free energy,自然变量=natural variables,热力学势=thermodynamic potential
+smaxwell|Maxwell relations|麦克斯韦关系=Maxwell relations,状态方程=equation of state,混合偏导=mixed partial derivative
+sclap|Phase equilibrium and the Clapeyron equation|潜热=latent heat,共存曲线=coexistence curve,比体积=specific volume
+scarnot|Carnot cycle and efficiency bound|卡诺效率=Carnot efficiency,热库=thermal reservoir,热机=heat engine,可逆性=reversibility
+sadiab|Adiabatic compression and heat capacity ratio|绝热指数=adiabatic index,可逆绝热=reversible adiabatic,耗散=dissipation
+smicro|Microcanonical ensemble and state counting|微正则系综=microcanonical ensemble,微观态=microstate,宏观态=macrostate,能壳=energy shell
+scanon|Thermal reservoirs and the canonical distribution|正则分布=canonical distribution,玻尔兹曼权重=Boltzmann weight,简并度=degeneracy
+spart|Partition function and fluctuations|配分函数=partition function,正则系综=canonical ensemble,能量涨落=energy fluctuations,方差=variance
+stwo|Heat capacity of a two-level system|两能级系统=two-level system,激发概率=excitation probability,基态=ground state,激发态=excited state
+sgauss|Thermal de Broglie wavelength|热德布罗意波长=thermal de Broglie wavelength,高斯积分=Gaussian integral,稀薄理想气体=dilute ideal gas
+schem|Chemical potential|化学势=chemical potential,电化学势=electrochemical potential,粒子数=particle number
+sgrand|Grand canonical ensemble|巨正则系综=grand canonical ensemble,巨配分函数=grand partition function,平均粒子数=mean particle number
+swalk|Random walk and mean squared displacement|随机游走=random walk,均方位移=mean squared displacement,布朗运动=Brownian motion,弹道运动=ballistic motion
+sdiff|Diffusion equation and heat kernel|扩散方程=diffusion equation,高斯核=Gaussian kernel,热核=heat kernel
+sflux|Continuity equation and Fick’s law|连续性方程=continuity equation,扩散系数=diffusion coefficient,粒子流=particle flux,数密度=number density
+slang|Langevin equation and fluctuation–dissipation relation|朗之万方程=Langevin equation,迁移率=mobility,弛豫时间=relaxation time,热浴=thermal bath
+sfluid|Fluid elements and Euler’s equation|流体微团=fluid element,速度场=velocity field,体力=body force,黏性=viscosity
+ssound|Sound waves and adiabatic sound speed|声速=speed of sound,比熵=specific entropy,密度扰动=density perturbation
+sising|Ising model and spontaneous symmetry breaking|伊辛模型=Ising model,自发磁化=spontaneous magnetization,热力学极限=thermodynamic limit
+smf|Mean-field theory and self-consistency|平均场=mean field,自洽方程=self-consistency equation,临界温度=critical temperature
+slandau|Landau free energy and the order parameter|朗道自由能=Landau free energy,序参量=order parameter,亚稳态=metastable state
+sresp|Magnetic susceptibility and correlations|磁化率=magnetic susceptibility,连通关联=connected correlation,磁化强度=magnetization
+scorr|Correlation length and critical fluctuations|关联长度=correlation length,临界点=critical point,高斯近似=Gaussian approximation
+strans|Transfer matrix and the one-dimensional Ising chain|转移矩阵=transfer matrix,长程序=long-range order,格距=lattice spacing
+sexch|Identical particles and exchange symmetry|全同粒子=identical particles,交换对称性=exchange symmetry,费米子=fermion,玻色子=boson
+sslater|Slater determinant|斯莱特行列式=Slater determinant,自旋轨道=spin orbital,反对称化=antisymmetrization
+sfock|Occupation numbers and Fock space|占据数=occupation number,福克空间=Fock space,产生算符=creation operator,湮灭算符=annihilation operator
+sham|Many-body Hamiltonian|一体算符=one-body operator,两体项=two-body term,矩阵元=matrix element
+sfield|Quantum field operators and local density|场算符=field operator,数密度=number density,投影核=projection kernel
+sfd|Fermi–Dirac and Bose–Einstein distributions|费米分布=Fermi–Dirac distribution,玻色分布=Bose–Einstein distribution,平均占据数=mean occupation number
+sfermi|Fermi surface and degeneracy pressure|费米面=Fermi surface,费米能=Fermi energy,简并压=degeneracy pressure,费米海=Fermi sea
+sbec|Bose–Einstein condensation|玻色凝聚=Bose–Einstein condensation,宏观占据=macroscopic occupation,凝聚分数=condensate fraction
+sband|Bloch waves and tight-binding bands|布洛赫态=Bloch state,紧束缚=tight binding,跃迁参数=hopping amplitude,局域态=localized state
+smass|Group velocity, effective mass and holes|有效质量=effective mass,空穴=hole,带顶=band maximum,带底=band minimum
+sdos|Density of states and van Hove singularities|态密度=density of states,范霍夫奇点=van Hove singularity,带边=band edge
+sssh|SSH chain and edge states|边缘态=edge state,绕数=winding number,原胞=primitive cell,零模=zero mode
+sberry|Berry phase and curvature|贝里相位=Berry phase,贝里曲率=Berry curvature,几何相位=geometric phase,联络=connection
+schern|Chern number and the integer quantum Hall effect|陈数=Chern number,霍尔电导=Hall conductance,能隙=energy gap,占据带=occupied band
+scoop|Cooper pairs and the Fermi surface instability|库珀对=Cooper pair,束缚能=binding energy,吸引相互作用=attractive interaction
+sbcs|BCS pairing and the quasiparticle gap|准粒子=quasiparticle,配对场=pairing field,激发隙=excitation gap
+sgl|Ginzburg–Landau theory of superconductivity|超导转变=superconducting transition,相位梯度=phase gradient,规范不变=gauge invariant
+smeiss|Meissner effect and penetration depth|迈斯纳效应=Meissner effect,穿透深度=penetration depth,涡旋=vortex
+sfluxq|Flux quantization and phase winding|磁通量子=flux quantum,相位绕圈=phase winding,超导环=superconducting ring
+sjose|Josephson effect and superconducting interferometry|约瑟夫森效应=Josephson effect,弱连接=weak link,临界电流=critical current,自感=self-inductance
+sphoton|Photon statistics and coherent states|光子数=photon number,相干态=coherent state,数态=number state,热态=thermal state
+sg2|Second-order coherence and photon antibunching|二阶相干=second-order coherence,反聚束=antibunching,符合率=coincidence rate
+sdelay|Delayed correlations and coherence time|相干时间=coherence time,时间分辨率=temporal resolution,探测器=detector
+sdopp|Doppler laser cooling|红失谐=red detuning,蓝失谐=blue detuning,散射力=scattering force
+srecoil|Photon recoil and the Doppler limit|反冲=recoil,自发辐射=spontaneous emission,动量扩散=momentum diffusion,线宽=linewidth
+strap|Bose–Einstein condensation in a harmonic trap|谐振子阱=harmonic trap,阱频=trap frequency,几何平均=geometric mean
+slattice|Bravais lattices and primitive cells|布拉菲格子=Bravais lattice,基元=basis,原矢=primitive vector
+srecip|Reciprocal lattice|倒格子=reciprocal lattice,倒格矢=reciprocal lattice vector,波矢=wave vector
+sbragg|Bragg diffraction and systematic absences|布拉格衍射=Bragg diffraction,结构因子=structure factor,晶面间距=interplanar spacing
+sbz|Brillouin zone and band gaps|第一布里渊区=first Brillouin zone,带隙=band gap,近自由电子=nearly free electron
+sphonon|Lattice vibrations and phonons|声子=phonon,晶格振动=lattice vibration,晶体动量=crystal momentum
+sbranch|Acoustic and optical branches|声学支=acoustic branch,光学支=optical branch,偶极矩=dipole moment
+sdebye|Debye model and lattice heat capacity|德拜温度=Debye temperature,晶格热容=lattice heat capacity,截止频率=cutoff frequency
+sumklapp|Normal and Umklapp scattering|倒逆散射=Umklapp scattering,非谐耦合=anharmonic coupling,热阻=thermal resistance
+sdrude|Drude model of conductivity|德鲁德模型=Drude model,漂移速度=drift velocity,电导率=electrical conductivity
+shall|Classical Hall effect|霍尔系数=Hall coefficient,载流子=charge carrier,霍尔电压=Hall voltage
+sboltz|Boltzmann transport equation|碰撞项=collision term,半经典分布=semiclassical distribution,弛豫时间近似=relaxation-time approximation
+smfp|Mean free path and diffusive transport|平均自由程=mean free path,弹道输运=ballistic transport,方向弛豫=directional relaxation
+sferheat|Electronic heat capacity near the Fermi surface|电子热容=electronic heat capacity,低温极限=low-temperature limit
+sheat|Electronic thermal conduction and the Wiedemann–Franz law|热导率=thermal conductivity,洛伦兹数=Lorenz number,非弹性散射=inelastic scattering
+ssemi|Semiconductors and carrier equilibrium|导带=conduction band,价带=valence band,施主=donor,半导体=semiconductor
+spn|PN junction and depletion region|耗尽层=depletion region,内建电场=built-in electric field,反偏=reverse bias
+splasma|Plasmons and screening|等离激元=plasmon,等离子频率=plasma frequency,屏蔽=screening
+shubbard|Hubbard model|哈伯德模型=Hubbard model,半填充=half filling,双占据=double occupancy
+smott|Mott insulator|莫特绝缘体=Mott insulator,局域排斥=on-site repulsion,电荷运动=charge motion
+ssuperex|Superexchange and virtual hopping|超交换=superexchange,虚跃迁=virtual hopping,反铁磁交换=antiferromagnetic exchange
+sheis|Heisenberg exchange model|交换耦合=exchange coupling,单态=singlet,三重态=triplet
+smagnon|Spin waves and magnons|磁振子=magnon,自旋波=spin wave,铁磁链=ferromagnetic chain
+slandaulev|Landau levels and orbital degeneracy|朗道能级=Landau level,回旋频率=cyclotron frequency,填充因子=filling factor
+sfqh|Fractional quantum Hall states|分数量子霍尔态=fractional quantum Hall state,准空穴=quasihole,分数电荷=fractional charge
+sanyon|Anyons and braiding statistics|任意子=anyon,编织统计=braiding statistics,交换相位=exchange phase
+stopoin|Time-reversal-invariant topological insulators|拓扑绝缘体=topological insulator,时间反演=time reversal,克拉默伙伴=Kramers partner,后向散射=backscattering
+fsfactor|Integrating factor for heat|积分因子=integrating factor,交叉偏导=cross partial derivative
+fsjfree|Energy balance in free expansion|自由膨胀=free expansion,绝热容器=adiabatic container
+fscp|Difference between heat capacities|热膨胀系数=thermal expansion coefficient,等温压缩系数=isothermal compressibility
+fscc|Logarithmic slope of vapor pressure|蒸气压=vapor pressure,摩尔汽化热=molar enthalpy of vaporization
+fsfridge|Reversible limit of refrigeration performance|制冷系数=coefficient of performance,热泵=heat pump
+fsstir|Stirling approximation for binomial counting|斯特林近似=Stirling approximation,激发数=excitation number
+fsfinite|Second-order correction for a finite heat bath|有限热库=finite heat bath,熵曲率=entropy curvature
+fslse|Stable log-sum-exp for partition functions|下溢=underflow,能量零点=energy reference,归一化权重=normalized weight
+fsschott|Locating the Schottky peak|肖特基峰=Schottky peak,峰温=peak temperature,牛顿迭代=Newton iteration
+fsgrandvar|Grand canonical number fluctuations|粒子数涨落=number fluctuations,标准差=standard deviation
+fsmsd|Localization error and the MSD intercept|定位误差=localization error,截距=intercept,滞后时间=lag time
+fsfirstpass|Mean first-passage time for diffusion|首次到达时间=first-passage time,吸收边界=absorbing boundary
+fsgk|Velocity autocorrelation and diffusion|速度自相关=velocity autocorrelation,时间积分=time integral
+fsre|Reynolds number and dynamic similarity|雷诺数=Reynolds number,黏性项=viscous term,惯性项=inertial term
+fspoise|Hagen–Poiseuille flow in a circular pipe|层流=laminar flow,无滑移=no slip,压降=pressure drop,剪应力=shear stress
+fsshear|Viscous decay of a shear mode|剪切模式=shear mode,运动黏度=kinematic viscosity,对流项=advection term
+fswall|Energy cost of a domain wall in one dimension|畴壁=domain wall,混合熵=entropy of mixing
+fsratio|Correlation function on a finite ring|关联函数=correlation function,有限尺寸=finite size
+fscurie|Curie–Weiss slope|顺磁相=paramagnetic phase,分子场=molecular field,高温相=high-temperature phase
+fsspinodal|Coexistence and spinodal points|共存点=coexistence point,失稳点=spinodal point,局部稳定性=local stability
+fskink|Domain wall width|畴壁宽度=domain wall width,梯度能=gradient energy,双曲正切=hyperbolic tangent
+fsfourth|Binder cumulant for a bimodal distribution|四阶矩=fourth moment,高斯分布=Gaussian distribution,双峰分布=bimodal distribution
+fsperm|Spin singlets and spatial symmetry|自旋单态=spin singlet,空间波函数=spatial wave function
+fsfermisign|Fermionic sign from occupation parity|奇偶性=parity,费米产生算符=fermionic creation operator
+fsdim|Hilbert space at fixed particle number|占据基矢=occupation basis vector,空间维数=space dimension
+fsnumber|Pair counting in two-body interactions|无序粒子对=unordered particle pair,正规序=normal ordering
+fsmodevar|Single-mode number fluctuations|几何分布=geometric distribution,单模式=single mode
+fsfermidir|Fermi gases in different dimensions|态计数=state counting,波数球=wave-vector sphere
+fsbecdim|Infrared convergence and condensation|低能态密度=low-energy density of states,对数发散=logarithmic divergence
+fsrecip|Construction of reciprocal primitive vectors|有向体积=oriented volume,倒格原矢=reciprocal primitive vector
+fsbcc|Systematic absences in body-centered cubic crystals|体心立方=body-centered cubic,消光=systematic absence,散射因子=scattering factor
+fsoptic|Optical mode in a diatomic chain|双原子链=diatomic chain,子格=sublattice,相对位移=relative displacement
+fsdebyecut|Debye cutoff from mode counting|截止波数=cutoff wave number,德拜截止=Debye cutoff
+fsbloch|Bloch oscillation period|布洛赫振荡=Bloch oscillations,带间跃迁=interband transition
+fsbandnum|Number of states in a band|单带=single band,自旋简并=spin degeneracy,费米点=Fermi point
+fsvanhove|Finite binning near a band edge|能窗=energy window,分箱=binning,峰高=peak height
+fssshlen|Edge-state normalization and localization length|局域长度=localization length,衰减长度=decay length
+fsberryloop|Geometric phase on a discrete loop|闭合路径=closed path,波包重叠=wave packet overlap,链变量=link variable
+fschernmesh|Lattice algorithm for the Chern number|主辐角=principal argument,相位分支=phase branch,周期网格=periodic mesh
+fsac|AC conductivity and relaxation time|交流电导=AC conductance,复电导率=complex conductivity,实部=real part
+fstwoband|Two-carrier Hall coefficient|电导张量=conductivity tensor,弱磁场=weak magnetic field
+fsrho|Residual resistivity and Matthiessen’s rule|残余电阻率=residual resistivity,散射率=scattering rate,残余电阻比=residual-resistivity ratio
+fsseebeck|Thermovoltage and the Seebeck coefficient|塞贝克系数=Seebeck coefficient,热电势=thermoelectric voltage,开路=open circuit
+fsdeplet|Depletion width and junction capacitance|突变结=abrupt junction,结电容=junction capacitance,电荷中和=charge neutrality
+fsdimer|Exact gap of the Hubbard dimer|在位能=on-site energy,特征方程=characteristic equation,单三重能隙=singlet–triplet gap
+fsdouble|Double occupancy from an energy derivative|基态能量=ground-state energy,双占据概率=double-occupancy probability
+fsmaglen|Magnetic length and area per orbital|磁长度=magnetic length,轨道中心=guiding center
+fsfilling|Hall filling factor and sheet density|面密度=areal density,霍尔电阻=Hall resistance,不可压态=incompressible state
+fscoherence|BCS coherence factors and occupations|相干因子=coherence factor,配对振幅=pairing amplitude
+fsgap|Logarithmic integral in the weak-coupling gap equation|能隙方程=gap equation,弱耦合=weak coupling
+fsglk|Characteristic lengths and superconducting types|相干长度=coherence length,界面能=interfacial energy,第二类超导体=type-II superconductor
+fsvortex|Vortex density and the triangular lattice|超导混合态=superconducting mixed state,三角晶格=triangular lattice,磁感应强度=magnetic flux density
+fsjvolt|AC Josephson frequency|交流约瑟夫森效应=AC Josephson effect,锁相=phase locking
+fssquid|Interference minima of an asymmetric SQUID|支路=branch,相消干涉=destructive interference
+fsfano|Fano factor for photon counts|法诺因子=Fano factor,亚泊松=sub-Poissonian,曼德尔参数=Mandel parameter
+fsthin|Photon loss and factorial moments|阶乘矩=factorial moment,探测效率=detection efficiency,暗计数=dark counts
+fsmultimode|Bunching contrast of multimode thermal light|热光=thermal light,有效模式数=effective mode number,对比度=contrast
+fshom|Hong–Ou–Mandel interference|分束器=beam splitter,不可区分性=indistinguishability,符合概率=coincidence probability
+fsdopopt|Optimal red detuning and Doppler temperature|多普勒温度=Doppler temperature,自然线宽=natural linewidth
+fstrapcount|Tetrahedral state counting in a harmonic trap|四面体=tetrahedron,能级间隔=level spacing

@@ -28,33 +28,20 @@ const links=ids=>'<div class="links">'+ids.map(id=>nodeRow(id)).join('')+'</div>
 function goalbox(){
  let id=profile.goal;if(!id)return '';let path=route(id),left=path.filter(need),next=left[0];return '<div class="goalbox"><div class="row" style="margin:0"><span class="note">目标 · '+esc(get(id).name)+'</span>'+icb('clearGoal','x','取消目标')+'</div>'+meter(path.length-left.length,path.length)+'<div class="row">'+button('path','查看路径 '+(path.length-left.length)+' / '+path.length,id)+(next&&next!==active?button('node','继续 · '+esc(get(next).name)+' ›',next):active!==id?button('node','返回目标 ›',id):'<span class="mini">'+(next?'当前节点待掌握':'路径已完成')+'</span>')+'</div></div>'
 }
-function spectrum(){return '<div class="spectrum"><div class="row"><strong>1 + z = λ<sub>观</sub> / λ<sub>发</sub></strong><span class="end readout" id="wval"></span></div><div class="spectra"><span>静止谱</span><div class="bar"><span id="emit"></span></div><span>观测谱</span><div class="bar"><span id="observe"></span></div></div><div class="row"><input type="range" aria-label="红移 z" id="redslider" min="0" max="0.4" value="'+red+'" step="0.01"><span class="mini" style="white-space:nowrap" id="aval"></span></div><div class="mini">固定波长轴 380–780 nm，黑线表示同组吸收线。</div></div>'}
+function spectrum(){return '<div class="spectrum"><div class="row"><strong>1 + z = λ<sub>obs</sub> / λ<sub>em</sub></strong><span class="end readout" id="wval"></span></div><div class="spectra"><span>静止谱</span><div class="bar"><span id="emit"></span></div><span>观测谱</span><div class="bar"><span id="observe"></span></div></div><div class="row"><input type="range" aria-label="红移 z" id="redslider" min="0" max="0.4" value="'+red+'" step="0.01"><span class="mini" style="white-space:nowrap" id="aval"></span></div><div class="mini">固定波长轴 380–780 nm，黑线表示同组吸收线。</div></div>'}
 let red=.25;
-function updateRed(){if(!$('#redslider'))return;red=+$('#redslider').value;let bars=v=>[397,434,486,518].map(l=>'<em style="left:'+((l*(1+v)-380)/4)+'%"></em>').join('');$('#emit').innerHTML=bars(0);$('#observe').innerHTML=bars(red);$('#wval').textContent='z = '+red.toFixed(2);$('#aval').textContent='a 发 = '+(1/(1+red)).toFixed(3);$('#redslider').oninput=updateRed}
+function updateRed(){if(!$('#redslider'))return;red=+$('#redslider').value;let bars=v=>[397,434,486,518].map(l=>'<em style="left:'+((l*(1+v)-380)/4)+'%"></em>').join('');$('#emit').innerHTML=bars(0);$('#observe').innerHTML=bars(red);$('#wval').textContent='z = '+red.toFixed(2);$('#aval').textContent='aₑ = '+(1/(1+red)).toFixed(3);$('#redslider').oninput=updateRed}
 function refList(x){return x.refs.map(k=>'<div class="refs">'+button('read','<b>'+(k.startsWith('r')?'星系与恒星':k)+'</b>'+esc(SECTIONS[k].name)+icon('right',14),k)+'</div>').join('')+
  (x.papers||[]).map(([t,url])=>'<div class="refs"><a href="'+esc(url)+'" target="_blank" rel="noopener">'+esc(t)+icon('open',15)+'</a></div>').join('')}
-function panel(preserve=false){
- directoryOpen=false;
- let d=$('#detail'),old=d.scrollTop,answerOpen=$('.qbox details')?.open,n=get(active),fav=profile.stars.includes(active),k=state(active),p=n.pre,done=p.filter(known).length,total=deps(active),left=total.filter(need);
- d.style.setProperty('--sel',n.color);
- let across=n.shared.slice(0,3);let related=across.length?'<div class="across"><span>跨领域</span>'+across.map(d=>button('cross',dot(DOMAINS[d].color)+DOMAINS[d].name,String(d),'area')).join('')+'</div>':'';
- let ready=left.length===0, pr=p.length?'<div class="note">'+(ready?'全部前置已掌握':done===p.length?'直接前置已掌握，更早的基础还有 '+left.length+' 项':'含间接前置，还需掌握 '+left.length+' 项')+'</div>'+links(p):'<p class="note">这里可以直接开始，没有指定前置知识。</p>';
- d.innerHTML=goalbox()+'<div class="row"><div class="bread">'+button('domain',dot(n.color)+n.dn.name,String(n.d))+'<span class="muted">/</span>'+button('browseGroup',n.g,n.id)+'</div><div class="end row">'+icb('star',fav?'saved':'save',fav?'取消收藏':'收藏知识点',active,'flag '+(fav?'on':''))+icb('closepanel','side','收起详情')+'</div></div><h1 class="name">'+esc(n.name)+'</h1>'+related+'<div class="segment" role="group" aria-label="我的掌握程度">'+names.map((t,i)=>button('status',icon(signs[i],16)+t,'',i===k?'active':'','data-value="'+i+'" aria-pressed="'+(i===k)+'"')).join('')+'</div><div class="desc">'+n.text+'</div>'+(active==='zred'?spectrum():'')+'<div class="actions">'+button('read',icon('book',16)+'展开精读',n.refs[0],'action primary')+button('path',icon('path',17)+'学习路径',active,'action')+'</div>'+
- block('前置知识',pr,'<span class="pill '+(ready?'good':'')+'">'+(p.length?done+' / '+p.length+' 直接前置':'起点')+'</span>')+
- (n.next.length?block('可以继续学',links(n.next),'<span class="note">'+n.next.length+' 项</span>'):'')+(n.rel.length?block('双向关联',links(n.rel),icon('both',19)):'')+
- block('用一道题自测','<div class="qbox">'+n.q[0]+'<details '+(preserve&&answerOpen?'open':'')+'><summary>查看解答</summary><p>'+n.q[1]+'</p></details></div>')+
- block('讲义与延伸阅读',refList(n))+'<div class="block"><div class="actions">'+button('near',icon('layers',16)+'查看一跳关系','','action')+button('goal',icon('target',16)+(profile.goal===active?'取消目标':'设为目标'),active,'action aim')+'</div></div>';
- updateRed();d.scrollTop=preserve?old:0;refresh()
-}
-function refresh(){let m=DATA.filter(n=>known(n.id)).length;$('#recordN').textContent=m+' / '+STATS.nodes;$('#mapcounts').innerHTML='<b>'+STATS.nodes+'</b> 个知识点　<b>'+STATS.topics+'</b> 个主题　<b>'+(STATS.pre+STATS.rel).toLocaleString('en-US')+'</b> 条关系';controls();invalid()}
-function closePop(){$('#domains').hidden=true;$('#domainsBtn').setAttribute('aria-expanded','false');$('#hits').hidden=true}
+function refresh(){let m=DATA.filter(n=>known(n.id)).length;$('#recordN').textContent=m+' / '+STATS.nodes;$('#mapcounts').innerHTML='<b>'+STATS.nodes+'</b>'+say(' 个知识点　',' concepts　')+'<b>'+STATS.topics+'</b>'+say(' 个主题　',' topics　')+'<b>'+(STATS.pre+STATS.rel).toLocaleString('en-US')+'</b>'+say(' 条关系',' links');controls();invalid()}
+function closePop(){$('#arrange').hidden=true;$('#domains').hidden=true;$('#domainsBtn').setAttribute('aria-expanded','false');$('#hits').hidden=true}
 function showPanel(){ $('#panel').hidden=false;$('#showpanel').hidden=true }
 function goModal(title,body,type,keep=false){
  let m=$('#modal'),s=$('#modalBody'),old=s.scrollTop;kind=type;m.classList.toggle('reading',type==='read');$('#mtitle').textContent=title;s.innerHTML=body;if(!m.open)m.showModal();s.scrollTop=keep?old:0;closePop()
 }
 function dismiss(){if($('#modal').open)$('#modal').close();kind=''}
 function choose(id,deep=false,remember=true){
- if(!by.has(id))return;const fromModal=$('#modal').open;
+ if(!by.has(id))return;const fromModal=$('#modal').open;if(!local&&warpOn)setWarp(false);
  if(remember&&active!==id){trail.push(active);if(trail.length>100)trail.shift()}
  active=id;profile.last=id;profile.recent=[id,...profile.recent.filter(t=>t!==id)].slice(0,60);persist();closePop();dismiss();$('#search').value='';$('#search').blur();
  if(mobile()&&fromModal)$('main').classList.add('big');if(mobile()&&deep)$('main').classList.remove('big');
@@ -70,10 +57,10 @@ function showPath(id,keep=false){
 let queryText='',hitsList=[];
 function norm(s){return s.toLowerCase().normalize('NFKC').replace(/[\s_–-]/g,'')}
 const plain=s=>s.replace(/<[^>]+>/g,'').replace(/\s+/g,'');
-for(let n of DATA)n.terms=[n.name,n.alias,n.g,n.dn.name,n.refs.join(' '),plain(n.text+' '+n.q[0])+' '+n.refs.map(x=>SECTIONS[x].name).join(' ')].map(norm);
+for(let n of DATA)n.terms=[n.name,n.alias,n.g,n.dn.name,n.refs.join(' '),plain(n.text+' '+n.q[0])+' '+n.refs.map(x=>SECTIONS[x].name).join(' ')].concat([n.en.name,n.en.g,plain(n.en.text)]).map(norm);
 function search(){
  let q=norm($('#search').value),s=$('#hits');$('#domains').hidden=true;
- let scores=[];if(q){for(let n of DATA){let score=0;n.terms.forEach((v,i)=>{let j=v.indexOf(q);if(j===-1)return;score=Math.max(score,(v===q?120:0)+[100,82,78,76,55,45][i]-(j===0?0:5))});if(score)scores.push({n,score})}scores.sort((a,b)=>b.score-a.score||b.n.degree-a.n.degree)}
+ let scores=[];if(q){for(let n of DATA){let score=0;n.terms.forEach((v,i)=>{let j=v.indexOf(q);if(j===-1)return;score=Math.max(score,(v===q?120:0)+[100,82,78,76,55,45,100,78,42][i]-(j===0?0:5))});if(score)scores.push({n,score})}scores.sort((a,b)=>b.score-a.score||b.n.degree-a.n.degree)}
  else scores=[...new Set([...profile.recent.slice(0,6),'zred','r48','cconfig','pfield','sband','mriesz','r63'])].map(id=>({n:get(id)}));
  hitsList=scores.map(a=>a.n.id);idx=0;queryText=q;s.innerHTML='<div class="summary">'+(q?'匹配 '+scores.length+' 个知识点':'最近浏览与推荐入口')+'</div>'+scores.map(({n},i)=>button('find',dot(n.color)+'<span>'+esc(n.name)+'<small class="note">'+n.dn.name+' · '+n.g+' · '+names[state(n.id)]+'</small></span>'+icon('right',14),n.id,'choice '+(!i?'hi':''))).join('')+(scores.length?'':'<div class="empty">试试“声视界”“CMB”或“量子场论”</div>');s.hidden=false;s.scrollTop=0
 }
@@ -85,7 +72,7 @@ function directory(d,grp=null,keep=false){
  return '<details data-topic="'+esc(g.label)+'" '+(grp===g.label?'open':'')+'><summary>'+dot(lch(n.h))+'<span>'+g.label+'</span><small>'+done+' / '+g.nn.length+'</small>'+icon('down',14)+'</summary>'+links(g.nn.slice().sort((a,b)=>a.depth-b.depth).map(x=>x.id))+'</details>'}).join('')+'</div>';
  const openTopic=sec=>{let group=topics.find(g=>g.label===sec.dataset.topic),nn=group.nn;
  let xs=nn.map(x=>x.x),ys=nn.map(x=>x.y),x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);
- view={x:(x0+x1)/2,y:(y0+y1)/2,k:clamp(Math.min(1020/(x1-x0+82),840/(y1-y0+75)),2.3,7)};resetCoords()};
+ view={x:(x0+x1)/2,y:(y0+y1)/2,k:clamp(Math.min(1060/(x1-x0+82),810/(y1-y0+75)),.9,7)};resetCoords()};
  if(grp){let sec=host.querySelector('details[open]');openTopic(sec);host.scrollTop=sec.offsetTop-87}
  for(let s of host.querySelectorAll('.indexList details'))s.addEventListener('toggle',()=>{if(s.open&&s.isConnected){openTopic(s);host.querySelectorAll('details').forEach(q=>{if(q!==s)q.open=false});if(!keep)host.scrollTop=Math.max(0,s.offsetTop-78)}});
  if(keep)host.scrollTop=top;if(!grp&&!keep)host.scrollTop=0;refresh()
@@ -120,7 +107,7 @@ function recover(merge){
 }
 function library(){
  let items=Object.keys(BOOK).map(k=>'<details><summary>'+k+'　'+esc(BOOK[k].title)+'</summary>'+BOOK[k].ks.map(ref=>button('read',ref+'　'+esc(SECTIONS[ref].name),ref)).join('')+'</details>').join('');
- let sky=DATA.filter(n=>n.id.startsWith('r')).map(n=>button('read',n.id.slice(1)+'　'+n.alias,n.id)).join('');
+ let sky=DATA.filter(n=>n.id.startsWith('r')).map(n=>button('read',n.id.slice(1)+'　'+(EN?n.name:n.alias),n.id)).join('');
  goModal('资料库','<p class="note">知识点可跳到相关推导、实验和例题。拓展节点的联读章节提供所需基础，概念说明与自测在节点中。</p><div class="booklist"><details><summary>星系与恒星 · 104 组问答与图解</summary>'+sky+'</details>'+items+'</div><p class="note">资料源包括《数学与现代物理》合编本、《星系与恒星》、宇宙学、连续介质、微分几何与测度论课程笔记。原稿校读见第 49 章，更多资料见第 54 章。</p>','library')
 }
 function updateReaderState(){let k=$('#readerMark');if(k){let v=known(active);k.innerHTML=icon(v?'done':'empty')+(v?'已掌握 · 撤销':'标记掌握')}}
@@ -135,14 +122,19 @@ function readSection(ref,record=true){
  let wrap='<div class="rbot" style="margin:0 0 20px;border:0;padding:0">'+heading+'</div><div class="reader"><div class="overline">'+esc(base)+'</div><h2>'+esc(s.name)+'</h2>'+s.body+'</div>'+bottom;
  if(ids.length)wrap+='<h3>回到图谱</h3><div class="tabs">'+ids.map(x=>button('node',esc(x.name),x.id)).join('')+'</div>';
  
- goModal(astro?'天文问答':'精读　'+ref,wrap,'read');updateReaderState();if(typeof mountLabs==='function')mountLabs(ref)
+ goModal(astro?say('天文问答','Astronomy'):say('精读　','Reading ')+ref,wrap,'read');updateReaderState();mountLabs(ref);if(!EN)gloss($('#modalBody .reader'))
 }
-function help(){
- goModal('怎么使用数理星图','<div class="tips"><strong>移动与缩放</strong><p>滚轮以光标为中心缩放，拖动可平移。触屏支持双指缩放。点击彩色领域名可以放大整个领域。全图显示代表性标签，放大后逐步显示更多。双击空白处可放大。</p><strong>颜色与方向</strong><p>每个细分方向在色轮上有基准位置。节点会向相连的其他知识点偏色，跨领域线条在两端颜色之间渐变。颜色用来帮助辨认邻近主题，不代表难度或学科权重。点击侧栏的跨领域标签可查具体联系。</p><strong>从问题出发</strong><p>点击圆点或知识点文字。实线箭头从前置指向后续，虚线双箭头表示双向关联。全图弱化远处的线，切换「局部关系」只看当前节点和相邻节点。圆点大小反映连接数和精选入口，不代表难度。</p><strong>补前置，再返回目标</strong><p>打开「学习路径」，按依赖顺序列出所有前置。点击「从这里开始」会保留原目标。勾选只改变当前节点，系统不会代你学完更早的知识。可以按自己的基础跳读。</p><strong>保存与备份</strong><p>圆圈表示未学习，半圆表示学习中，对勾表示已掌握。金色小点代表收藏。状态由你自评。浏览器本地保存与使用的文件位置和浏览器配置有关，请定期在「学习记录」导出备份。</p><strong>快捷键</strong><p>按 / 搜索。搜索框中可用上下键和回车。图上用方向键平移，+、− 缩放，0 回到全图。Esc 关闭弹窗。手机上点按或拖动详情顶部横条展开与收起。</p><div class="note">图谱有 '+STATS.nodes+' 个节点，'+STATS.pre+' 条有向前置，'+STATS.rel+' 对双向关联。选取的前置用于本图的学习路径，可以自行跳到任何节点。建议从分析力学或感兴趣的观测问题开始。</div></div><div class="tabs">'+button('find','从分析力学开始','cconfig','active')+button('find','从微波背景开始','zcmb')+'</div>','help')
+function help(){if(EN){goModal('Using the atlas','<div class="tips"><h3>Explore by similarity</h3><p>Drag the background to pan and use the wheel or pinch to zoom. Choose Layout to balance text similarity against prerequisites. Enable Move neighbourhoods to drag a node and nearby points. Restore layout clears those moves only.</p><h3>Read and follow links</h3><p>Select a concept. The right pane contains explanations, worked examples and related readings. Drag the divider to change the width. Solid arrows go from prerequisites to later topics. Dashed links are reciprocal. Nearby concepts can share content without being prerequisites.</p><h3>Plan your study</h3><p>Study path lists all earlier steps in dependency order. Choose a goal and follow the next missing item. A check only changes that concept. Switch languages without losing progress. Progress is saved in this browser. Export a backup before changing browsers or moving this file.</p><p>Press / to search, arrows to navigate, + and − to zoom, 0 for the full map. On a phone, tap or swipe the handle above the reading pane.</p></div>','help');return}
+ goModal('怎么使用数理星图','<div class="tips"><strong>移动与缩放</strong><p>滚轮以光标为中心缩放，拖动可平移。触屏支持双指缩放。在「全部领域」里选择专题可以标亮相应节点。布局滑杆调整内容相似度与前置关系的相对权重。打开「拖动节点与邻域」后，可拖动一个点带动附近一片，调整作用半径可控制影响范围。全图显示代表性标签，放大后逐步显示更多。双击空白处可放大。</p><strong>颜色与方向</strong><p>每个细分方向在色轮上有基准位置。节点会向相连的其他知识点偏色，跨领域线条在两端颜色之间渐变。颜色用来帮助辨认邻近主题，不代表难度或学科权重。点击侧栏的跨领域标签可查具体联系。</p><strong>从问题出发</strong><p>点击圆点或知识点文字。实线箭头从前置指向后续，虚线双箭头表示双向关联。全图弱化远处的线，切换「局部关系」只看当前节点和相邻节点。圆点大小反映连接数和精选入口，不代表难度。</p><strong>补前置，再返回目标</strong><p>打开「学习路径」，按依赖顺序列出所有前置。点击「从这里开始」会保留原目标。勾选只改变当前节点，系统不会代你学完更早的知识。可以按自己的基础跳读。</p><strong>保存与备份</strong><p>圆圈表示未学习，半圆表示学习中，对勾表示已掌握。金色小点代表收藏。状态由你自评。浏览器本地保存与使用的文件位置和浏览器配置有关，请定期在「学习记录」导出备份。</p><strong>快捷键</strong><p>按 / 搜索。搜索框中可用上下键和回车。图上用方向键平移，+、− 缩放，0 回到全图。Esc 关闭弹窗。手机上点按或拖动详情顶部横条展开与收起。</p><div class="note">图谱有 '+STATS.nodes+' 个节点，'+STATS.pre+' 条有向前置，'+STATS.rel+' 对双向关联。选取的前置用于本图的学习路径，可以自行跳到任何节点。建议从分析力学或感兴趣的观测问题开始。</div></div><div class="tabs">'+button('find','从分析力学开始','cconfig','active')+button('find','从微波背景开始','zcmb')+'</div>','help')
 }
 function execute(btn){
  let {act,id,value}=btn.dataset;
  switch(act){
+ case'lang':switchLang(id==='en');return;
+ case'jump':{const target=document.getElementById('at-'+id);if(target)$('#detail').scrollTo({top:target.offsetTop-65,behavior:'instant'});break}
+ case'settings':{let h=$('#arrange').hidden;closePop();$('#arrange').hidden=!h;return}
+ case'resetLayout':cloudShifts={};morphUndo=[];setWarp(false);setMorph(40);storeMap();globalFit();break;
+ case'unwarp':if(morphUndo.length){cloudShifts=JSON.parse(morphUndo.pop());coordsFromModel();storeMap();invalid()}else notify(say('没有可撤销的拖动。','No moves to undo.'));return;
  case'home':case'fit':case'atlas':globalFit();break;
  case'near':localView();break;
  case'domains':domains();return;
@@ -200,14 +192,14 @@ for(let i of $$('[data-icon]'))i.outerHTML=icon(i.dataset.icon);
 new ResizeObserver(resize).observe(stage);window.addEventListener('resize',resize);
 window.addEventListener('storage',e=>{if(e.key!==storekey||!e.newValue)return;try{let p=validate(JSON.parse(e.newValue));profile=p;panel(true);if(kind==='path')showPath(currentPath,true);if(kind==='records')records(listing,true)}catch(e){}});
 window.addEventListener('hashchange',()=>{let id=location.hash.slice(1);if(by.has(id))choose(id,true)});
-panel();resize();if(volatile)notify('本地进度暂不可用，可使用学习记录中的导入和导出。');
-function mountLabs(ref){
+
+function mountLabs(ref,pane=null){
 function insertLab(id,topic,intro,name,min,max,step,start,render,place='figure'){
-if(!({'09':['9.4','9.5'],'16':['16.3'],'35':['35.4','35.5'],'36':['36.1','36.2']}[id]||[]).includes(ref))return;const anchor=$('.reader');const box=document.createElement('aside');box.className='lab';
+if(!({'09':['9.4','9.5'],'16':['16.3'],'35':['35.4','35.5'],'36':['36.1','36.2']}[id]||[]).includes(ref))return;const anchor=pane||$('#modal .reader');const box=document.createElement('aside');box.className='lab';
 box.innerHTML='<strong>'+topic+'</strong><p class="tip">'+intro+'</p><div class="drawing"></div><div class="controls"><label>'+name+'<span class="val"></span><input type="range" min="'+min+'" max="'+max+'" step="'+step+'" value="'+start+'"></label><output aria-live="polite"></output></div>';anchor.append(box);
 const knob=box.querySelector('input');
 function update(){let [val,g,desc]=render(+knob.value);box.querySelector('.val').textContent=val;box.querySelector('.drawing').innerHTML='<svg viewBox="0 0 600 236" fill="#16374d" role="img" aria-label="'+topic+'">'+g+'</svg>';box.querySelector('output').textContent=desc}
-knob.oninput=update;update()}
+knob.oninput=()=>{update();if(EN)englishLab(box,id,knob)};knob.oninput()}
 const txt=(x,y,t)=>'<text x="'+x+'" y="'+y+'" text-anchor="middle">'+t+'</text>';
 const stroke=(x,y,X,Y,c='#aec5c5',w=1.4)=>'<path d="M'+x+' '+y+' L'+X+' '+Y+'" stroke="'+c+'" stroke-width="'+w+'" fill="none"/>';
 const fn=(f,lo,hi,a,b,col)=>'<path fill="none" stroke="'+col+'" stroke-width="3" d="'+Array.from({length:401},(_,i)=>{let t=i/400;return (i?'L':'M')+(42+520*t).toFixed(2)+' '+(198-165*(f(lo+(hi-lo)*t)-a)/(b-a)).toFixed(2)}).join('')+'"/>';

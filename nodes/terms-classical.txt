@@ -1,0 +1,85 @@
+cconfig|Generalized Coordinates and Constraints|广义坐标=generalized coordinate,约束=constraint,位形空间=configuration space,自由度=degree of freedom,构型=configuration
+cchain|Virtual Displacements and the Chain Rule|虚位移=virtual displacement,支点=pivot,链式法则=chain rule,允许位移=admissible displacement
+cwork|D'Alembert's Principle|达朗贝尔原理=d'Alembert's principle,虚功=virtual work,约束力=constraint force,惯性项=inertial term
+caction|Stationary Action|作用量=action,哈密顿原理=Hamilton's principle,驻点=stationary point,鞍点=saddle point
+cel|The Euler–Lagrange Equations|欧拉–拉格朗日方程=Euler–Lagrange equation,拉格朗日量=Lagrangian,自然边界条件=natural boundary condition
+csecond|Second Variation and Stability|二次变分=second variation,极小值=minimum,扰动方向=perturbation direction,稳定性=stability
+clam|Lagrange Multipliers|拉格朗日乘子=Lagrange multiplier,冗余坐标=redundant coordinate,完整约束=holonomic constraint,约束反力=constraint reaction
+csym|Continuous Symmetries|连续对称性=continuous symmetry,循环坐标=cyclic coordinate,平移对称性=translational symmetry,守恒量=conserved quantity
+cnoether|Noether's Theorem|诺特定理=Noether's theorem,连续变换=continuous transformation,时间平移=time translation,守恒荷=conserved charge
+cenergy|Energy and External Work|能量函数=energy function,外界做功=external work,能量守恒=conservation of energy,能量零点=energy reference level
+ctwo|The Two-Body Problem and Reduced Mass|两体问题=two-body problem,约化质量=reduced mass,质心=center of mass,相对坐标=relative coordinate
+ceff|Central Forces and Effective Potentials|中心力=central force,有效势=effective potential,离心项=centrifugal term,转折点=turning point
+corbit|Keplerian Orbits|开普勒轨道=Keplerian orbit,圆锥曲线=conic section,偏心率=eccentricity,力心=force center,平方反比力=inverse-square force
+ckepler|Kepler's Third Law|开普勒第三定律=Kepler's third law,半长轴=semimajor axis,轨道周期=orbital period,总质量=total mass
+cstab|Radial Stability of Circular Orbits|圆轨道=circular orbit,径向稳定性=radial stability,本轮频率=epicyclic frequency,恢复力=restoring force
+cbeat|Coupled Oscillations and Beats|拍频=beat frequency,耦合振动=coupled oscillations,包络=envelope,正常模=normal mode
+chess|Small Oscillations and the Stiffness Matrix|小振动=small oscillations,刚度矩阵=stiffness matrix,质量矩阵=mass matrix,静态平衡=static equilibrium
+cmode|Normal Modes|简正模=normal mode,零模=zero mode,正交模式=orthogonal modes,耦合系统=coupled system
+cdrive|Forced Oscillations and Resonance|受迫振动=forced oscillations,共振=resonance,驱动力=driving force,反对称模=antisymmetric mode
+cleg|The Legendre Transform|勒让德变换=Legendre transform,局部可逆性=local invertibility,凸性=convexity,共轭变量=conjugate variable
+cham|Hamilton's Equations|哈密顿方程=Hamilton's equations,哈密顿量=Hamiltonian,相空间=phase space,正则变量=canonical variable
+ccanon|Canonical and Mechanical Momentum|正则动量=canonical momentum,机械动量=mechanical momentum,矢势=vector potential,规范选择=gauge choice
+cdeg|Singular Lagrangians|奇异拉格朗日量=singular Lagrangian,规范自由度=gauge freedom,约束系统=constrained system
+cpb|Poisson Brackets|泊松括号=Poisson bracket,生成元=generator,无穷小变换=infinitesimal transformation
+csymp|Symplectic Geometry and Canonical Transformations|正则变换=canonical transformation,辛二形式=symplectic two-form,相面积=phase-space area
+clio|Liouville's Theorem|刘维尔定理=Liouville's theorem,哈密顿流=Hamiltonian flow,相空间体积=phase-space volume,粗粒化=coarse-graining
+chj|The Hamilton–Jacobi Equation|哈密顿–雅可比方程=Hamilton–Jacobi equation,主函数=principal function,特征线=characteristic curve,短波极限=short-wavelength limit
+cangle|Action–Angle Variables|作用角变量=action–angle variables,作用变量=action variable,分离曲线=separatrix,绝热不变量=adiabatic invariant
+cchainwave|Dispersion in Oscillator Chains|平移对称=translation symmetry,最近邻耦合=nearest-neighbor coupling,布里渊区=Brillouin zone,色散关系=dispersion relation
+cwave|The Continuum Limit and the Wave Equation|连续极限=continuum limit,线密度=linear mass density,张力=tension,固定端=fixed end,自由端=free end
+cstring|Standing Waves and Fourier Expansions|驻波=standing wave,本征模=eigenmode,谐波=harmonic,基频=fundamental frequency
+cimp|Impulse Response and Green's Functions|冲激响应=impulse response,冲量=impulse,速度跳变=velocity jump,脉冲=pulse
+cresp|Linear Response and Causality|线性响应=linear response,时间平移不变性=time-translation invariance,延迟解=retarded solution,超前解=advanced solution
+cflux|Flux, Divergence and Circulation|环流=circulation,通量=flux,散度定理=divergence theorem,斯托克斯定理=Stokes' theorem
+cpoisson|Electrostatic Potential and Poisson's Equation|静电势=electrostatic potential,库仑场=Coulomb field,泊松方程=Poisson's equation,点电荷=point charge
+cmax|Maxwell's Equations|麦克斯韦方程=Maxwell's equations,安培定律=Ampère's law,传导电流=conduction current,电荷连续性=charge continuity
+cem|Electromagnetic Waves and the Poynting Vector|坡印廷矢量=Poynting vector,横向偏振=transverse polarization,能量通量=energy flux,场能=field energy
+clor|Minkowski Spacetime|闵可夫斯基时空=Minkowski spacetime,惯性系=inertial frame,固有时=proper time,世界线=worldline
+cfour|Four-Momentum and the Mass Shell|四动量=four-momentum,质量壳=mass shell,静质量=rest mass,不变质量=invariant mass
+cforce|The Lorentz Force and Gauge Potentials|洛伦兹力=Lorentz force,标势=scalar potential,规范变换=gauge transformation,电磁势=electromagnetic potential
+cft|The Electromagnetic Field Tensor|电磁场张量=electromagnetic field tensor,反对称张量=antisymmetric tensor,独立分量=independent component
+cdop|The Relativistic Doppler Effect|多普勒效应=Doppler effect,四速度=four-velocity,波四矢量=wave four-vector,频移=frequency shift
+cperiod|Wavelength, Frequency and Phase|波长=wavelength,波峰=wave crest,单色光=monochromatic light,频率=frequency,相位=phase
+charm|The Classical Harmonic Oscillator|经典谐振子=classical harmonic oscillator,角频率=angular frequency,弹性系数=spring constant,平衡位置=equilibrium position
+cprincipal|Endpoint Action and Focusing|端点作用量=endpoint action,经典轨迹=classical trajectory,会聚=focusing,末动量=final momentum
+fcrank|Independent Constraints and Degrees of Freedom|独立约束=independent constraint,约束面=constraint surface,雅可比矩阵=Jacobian matrix
+fcvelocity|Velocity Constraints for Moving Supports|移动约束=moving constraint,含时约束=time-dependent constraint,真实轨迹=actual trajectory,相对速度=relative velocity
+fcgenforce|Generalized Forces and Virtual Work|广义力=generalized force,力矩=torque,切向力=tangential force,正转角=positive rotation angle
+fcpolar|Acceleration Components in Polar Coordinates|极坐标=polar coordinates,径向分量=radial component,切向速度=tangential velocity,方位角=azimuthal angle
+fcpath|One-Parameter Variations of a Path|试探路径=trial path,函数扰动=variation of a function,路径族=family of paths
+fclemma|The Fundamental Lemma of the Calculus of Variations|变分基本引理=fundamental lemma of the calculus of variations,光滑试探函数=smooth test function,局部扰动=local perturbation
+fcend|Free Endpoints and Transversality Conditions|自由端点=free endpoint,横截条件=transversality condition,端点函数=endpoint function,末时刻=final time
+fctotal|Total Time Derivatives and Equivalent Actions|全时间导数=total time derivative,端点条件=endpoint condition,边界项=boundary term
+fcboost|Galilean Boosts and Center-of-Mass Motion|伽利略推进=Galilean boost,无穷小推进=infinitesimal boost,质心速度=center-of-mass velocity,总动量=total momentum
+fcpower|Time-Dependent Potentials and Parametric Work|含时势能=time-dependent potential energy,控制参数=control parameter,弹簧刚度=spring stiffness
+fccom|Center-of-Mass Motion and Internal Kinetic Energy|质心系=center-of-mass frame,内部动能=internal kinetic energy,相对速率=relative speed
+fcareal|Areal Velocity and Orbital Speed|面积速度=areal velocity,扫掠面积=swept area,半径矢量=radius vector,近心点=pericenter,远心点=apocenter
+fcvis|The Vis-Viva Equation and Orbital Transfers|活力公式=vis-viva equation,比能量=specific energy,椭圆轨道=elliptical orbit,近心距=pericenter distance,远心距=apocenter distance
+fcmodal|Initial Conditions and Modal Coordinates|模态坐标=modal coordinate,质量归一化=mass normalization,模式向量=mode vector,初始相位=initial phase
+fcres|Linear Growth at Undamped Resonance|无阻尼共振=undamped resonance,振幅包络=amplitude envelope,失谐=detuning,同相驱动=in-phase driving
+fclocal|The Velocity Hessian and Local Invertibility|速度海森矩阵=velocity Hessian,逆函数定理=inverse function theorem,反函数=inverse function
+fchdiff|The Total Differential of the Hamiltonian|全微分=total differential,时间偏导=partial time derivative,动量变化=momentum change
+fcphase|Endpoint Data for Phase-Space Actions|相空间作用量=phase-space action,独立路径=independent paths,端点项=endpoint term
+fcpbrule|The Product Rule for Poisson Brackets|乘积法则=product rule,单项式=monomial,显式时间偏导=explicit partial time derivative
+fcgenerator|Angular Momentum as the Generator of Rotations|无穷小旋转=infinitesimal rotation,旋转生成元=rotation generator,角动量守恒=conservation of angular momentum
+fcgenfunc|Type-2 Generating Functions and Momentum Shifts|第二类生成函数=type-2 generating function,正则剪切=canonical shear,动量平移=momentum shift
+fcdjd|Oscillation Period from the Action Variable|束缚运动=bound motion,半周期=half-period,积分核=integral kernel
+fcpend|The Leading Amplitude Correction to a Pendulum's Period|单摆周期=pendulum period,椭圆积分=elliptic integral,首项修正=leading correction,小角公式=small-angle formula
+fcspeed|Group Velocity in a Discrete Lattice|群速度=group velocity,相速度=phase velocity,区边界=zone boundary,长波极限=long-wavelength limit
+fcenergyflux|Local Energy Conservation on a String|局域守恒=local conservation,能量密度=energy density,右行波=right-moving wave,能流=energy flux
+fcimpulse|Derivative Jumps in Impulse Responses|单位脉冲=unit impulse,阻尼系数=damping coefficient,跳跃条件=jump condition
+fcabs|Imaginary Response and Absorbed Power|复响应=complex response,稳态位移=steady-state displacement,平均功率=average power,吸收功率=absorbed power
+fcgauss|Spherical Charge Distributions and Gaussian Surfaces|高斯面=Gaussian surface,包围电荷=enclosed charge,均匀带电实心球=uniformly charged solid sphere
+fcinterface|Jump Conditions for Electromagnetic Fields|面电荷=surface charge,切向电场=tangential electric field,静电平衡=electrostatic equilibrium,单位法向=unit normal
+fcimage|Image Force and Potential Energy Near a Grounded Plane|镜像法=method of images,接地平面=grounded plane,镜像电荷=image charge,诱导电荷=induced charge
+fcinduce|Faraday Induction and Loop Orientation|感应电动势=induced electromotive force,感应电流=induced current,右手定则=right-hand rule,磁通=magnetic flux
+fcdisplace|Displacement Current in a Charging Capacitor|位移电流=displacement current,平行板=parallel plates,充电电容=charging capacitor,边缘场=fringing field
+fcintensity|Average Intensity of a Plane Wave in Vacuum|有效值=root mean square value,峰值=peak value,平均强度=average intensity,真空平面波=plane wave in vacuum
+fcboostlor|Lorentz Boosts and Relativity of Simultaneity|洛伦兹推进=Lorentz boost,同时性的相对性=relativity of simultaneity,类空间隔=spacelike interval
+fcrapid|Rapidity and Collinear Velocity Addition|快度=rapidity,速度合成=velocity addition,双曲正切=hyperbolic tangent,光锥坐标=light-cone coordinates
+fcproper|Proper Time Along Piecewise Inertial Worldlines|类时世界线=timelike worldline,时间膨胀=time dilation,瞬时速度=instantaneous velocity,理想钟=ideal clock
+fcinvar|Two-Photon Invariant Mass and Opening Angle|质心能量=center-of-mass energy,双光子不变质量=diphoton invariant mass,光子能量=photon energy,静能=rest energy
+fccyclo|Gyroradius in a Uniform Magnetic Field|匀强磁场=uniform magnetic field,回旋半径=gyroradius,回旋周期=cyclotron period,磁刚度=magnetic rigidity
+fcfield|Lorentz Invariants of the Electromagnetic Field|洛伦兹变换=Lorentz transformation,对偶张量=dual tensor,缩并=contraction,纯磁场=pure magnetic field
+fcretard|The Lorenz Gauge and Retarded Time|洛伦兹规范=Lorenz gauge,延迟势=retarded potential,推迟时刻=retarded time,因果传播=causal propagation

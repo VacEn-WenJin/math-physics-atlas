@@ -1,0 +1,388 @@
+从一根会动的摆杆出发|A Pendulum with a Moving Pivot
+写下一个物理问题|Formulating a Physics Problem
+一个位置函数的三种变化|Three Ways a Position Function Can Change
+用虚功消去未知的杆力|Using Virtual Work to Eliminate the Constraint Force
+为什么投影可以推广到许多粒子|Extending the Projection Argument to Many Particles
+动手检验|Check Your Calculations
+从路径的变分到作用量驻值|From Path Variations to Stationary Action
+从几个自由数到一整个函数|From Free Parameters to an Entire Function
+作用量的一阶变分|The First Variation of the Action
+驻值究竟是极小、极大还是鞍点|Minimum, Maximum, or Saddle Point?
+初值、边值与端点动量|Initial Data, Boundary Data, and Endpoint Momenta
+不愿解出约束时怎么办|Handling Constraints Without Solving for Them
+文末推演|Further Derivations
+从连续对称性读出守恒量|Conserved Quantities from Continuous Symmetries
+沿着哪个方向移动，实验保持不变|Which Shifts Leave the Experiment Unchanged?
+诺特定理怎样包含时间平移|Time Translations in Noether’s Theorem
+转动与伽利略变换|Rotations and Galilean Transformations
+能量守恒与外界做功可以同时出现吗|Can Energy Be Conserved When External Forces Do Work?
+磁场为何改变动量的读法|How Magnetic Fields Change the Meaning of Momentum
+两道检验|Two Checks
+两体问题、有效势与轨道的形状|The Two-Body Problem, Effective Potentials, and Orbit Shapes
+两颗星中哪一颗绕着哪一颗转|Which Star Orbits Which?
+用两个守恒量消去角变量|Eliminating the Angular Variable Using Two Constants of Motion
+平方反比力为何给出圆锥曲线|Why Inverse-Square Forces Give Conic Sections
+从面积推导质量测量公式|Inferring Mass from the Law of Areas
+圆轨道怎样响应微扰|How Circular Orbits Respond to Perturbations
+独立计算|Independent Calculations
+耦合振动如何把矩阵变成可测的频率|Coupled Oscillations — From Matrices to Measurable Frequencies
+两个摆为何轮流停下来|Why Two Pendulums Take Turns Coming to Rest
+从势能的曲率构造线性系统|Building a Linear System from Potential Energy Curvature
+为什么要按质量加权|Why Use Mass Weighting?
+一个不能靠目测猜对的例子|The Double Pendulum — A Case Where Intuition Falls Short
+怎样用外力挑选模式|Selecting Modes with an External Force
+两个应用|Two Applications
+勒让德变换与哈密顿力学|The Legendre Transform and Hamiltonian Mechanics
+换掉一个自变量，留下它的斜率|Trading an Independent Variable for Its Slope
+对拉格朗日量只变换速度|Transforming Only the Velocities in the Lagrangian
+动量为什么带着下标|Why Momentum Carries a Lower Index
+速度一次项与电磁场|Terms Linear in Velocity and the Electromagnetic Field
+相空间的作用量为何只固定一半端点|Why Fix Only Half the Phase Space Coordinates at the Endpoints?
+当速度不能被动量唯一标定|When Momentum Does Not Uniquely Determine Velocity
+用一次变换检验两个极限|Testing Two Limits with One Transformation
+相空间几何、泊松括号与正则变换|Phase Space Geometry, Poisson Brackets, and Canonical Transformations
+同一组振子如何占据一块面积|How an Ensemble of Oscillators Occupies an Area in Phase Space
+泊松括号把演化写成一次运算|Time Evolution in a Single Poisson Bracket
+一个物理量怎样生成运动|How an Observable Generates Motion
+辛形式保存了哪些信息|What Information Does the Symplectic Form Preserve?
+李乌维尔定理与统计描述|Liouville’s Theorem and Statistical Descriptions
+生成函数提供一种构造法|Constructing Canonical Transformations with Generating Functions
+检查几何直觉|Testing Geometric Intuition
+哈密顿–雅可比方程与非线性周期运动|The Hamilton–Jacobi Equation and Nonlinear Periodic Motion
+能否把所有新坐标都变成常数|Can All the New Coordinates Be Constants?
+可分离变量怎样化成求积|Reducing Separable Equations to Quadratures
+作用变量就是相轨道包围的面积除以一周角|The Action Variable as Enclosed Phase Space Area Divided by 2π
+单摆振幅增大后周期为何变长|Why a Pendulum’s Period Increases with Amplitude
+慢变、共振与可积性的范围|Slow Variation, Resonance, and the Limits of Integrability
+连接到波的语言|The Connection to Waves
+练习与推演|Exercises and Derivations
+拨动琴弦，哪些频率会响|Which Frequencies Sound When a String Is Plucked?
+矩阵的本征矢变成波|From Matrix Eigenvectors to Waves
+连续极限要固定什么|What Stays Fixed in the Continuum Limit?
+用变分同时读出方程与边界|Deriving the Equation and Its Boundary Conditions by Variation
+初值如何挑选模式|How Initial Data Select Modes
+算到底，三角形拨弦|Worked Example — A String Plucked into a Triangular Shape
+留给自己的一次检查|Check Your Understanding
+从一次敲击重建任意响应|From a Single Impulse to an Arbitrary Response
+把冲量定义成积分条件|Defining an Impulse by Its Integral
+先在时间域做一遍|Solving in the Time Domain
+频域中的乘法从何而来|Why Convolution Becomes Multiplication in the Frequency Domain
+留数如何选出延迟解|How Residues Select the Retarded Solution
+同一思路解决空间边值问题|Applying the Same Method to Spatial Boundary Value Problems
+一道检验因果性的题|A Test of Causality
+电磁场中的通量、环流与能量|Flux, Circulation, and Energy in Electromagnetic Fields
+从小盒子出发|Starting with an Infinitesimal Box
+原点处藏着什么|What Lies at the Origin?
+镜像电荷为什么有效|Why the Method of Images Works
+充电电容器要求的一项修正|The Correction Required by a Charging Capacitor
+波和能量从哪里经过|Where Electromagnetic Waves Carry Energy
+自检，导线从哪里得到热量|Self-Check — How Does Energy Enter a Resistive Wire?
+同一场的不同分量|Different Components of the Same Field
+双曲旋转与固有时|Hyperbolic Rotations and Proper Time
+作用量把动量和能量放回同一向量|Deriving the Energy–Momentum Four-Vector from the Action
+势与规范自由度|Potentials and Gauge Freedom
+场张量给出开头的答案|The Field Tensor Resolves the Opening Puzzle
+从规范条件到延迟势|From the Gauge Condition to Retarded Potentials
+自检，红移包含哪两步|Self-Check — The Two Factors Behind the Redshift
+热力学，先问哪些量允许变化|Thermodynamics — Which Quantities Can Vary?
+先把路径和状态分开|Distinguishing Paths from States
+为什么平衡时温度相等|Why Temperatures Equalize at Equilibrium
+把实验条件换成自然变量|Choosing Natural Variables for the Experimental Conditions
+从一个不易测的导数换到另一个|Replacing a Hard-to-Measure Derivative with an Accessible One
+相界线的斜率|The Slope of a Phase Boundary
+一个循环怎样检验第二定律|Testing the Second Law with a Thermodynamic Cycle
+回到活塞|Back to the Piston
+从微观计数到配分函数|From Microstate Counting to the Partition Function
+一种宏观状态包含多少种微观排列|How Many Microstates Correspond to One Macrostate?
+从大热库推出小系统的权重|Deriving Statistical Weights from a Large Heat Reservoir
+为什么取对数和导数|Why Take Logarithms and Derivatives?
+两能级的热容峰与激发数涨落|The Heat Capacity Peak and Excitation Number Fluctuations in a Two-Level System
+连续相空间和不可分辨性|Continuous Phase Space and Indistinguishability
+粒子也能交换时|When Particles Can Also Be Exchanged
+自检，简并度能否改变高温极限|Self-Check — Can Degeneracy Change the High-Temperature Limit?
+从随机游走到流体方程|From Random Walks to Fluid Equations
+从两步走到许多步|From Two Steps to Many
+用傅里叶积分求出扩散核|Deriving the Diffusion Kernel by Fourier Integration
+从守恒到输运系数|From Conservation Laws to Transport Coefficients
+把速度的记忆加回来|Restoring Velocity Memory
+从速度场到声波|From Velocity Fields to Sound Waves
+自检，显微镜能看清什么|Self-Check — What Can a Microscope Resolve?
+从自由能的形状读出相变|Identifying Phase Transitions from the Shape of the Free Energy
+有限系统里的对称性|Symmetry in Finite Systems
+平均场是一条可检验的近似|Testing the Mean-Field Approximation
+从极值条件到稳定性|From Stationary Points to Stability
+哪些距离上的自旋会一起动|How Far Do Spin Correlations Extend?
+一维链给出反例|A Counterexample from a One-Dimensional Chain
+自检，怎样判断自洽迭代是否可靠|Self-Check — Is the Self-Consistent Iteration Reliable?
+从光谱到波包，量子相位能预测什么|What Quantum Phase Predicts in Spectra and Wave Packets
+腔中有多少个模式|Counting the Modes in a Cavity
+从能量守恒走到动量守恒|From Energy Conservation to Momentum Conservation
+为什么相加的是复数|Why Add Complex Amplitudes?
+把动量分布变成位置分布|From Momentum Amplitudes to the Position Distribution
+同一个高斯积分还给出展宽速度|The Spreading Rate from the Same Gaussian Integral
+经典轨迹何时出现在相位中|When Does the Phase Reveal a Classical Path?
+自检与解答|Self-Check Questions and Solutions
+态、算符与谱，怎样读懂一次测量|Interpreting Measurements with States, Operators, and Spectra
+内积为什么要取共轭|Why an Inner Product Requires Complex Conjugation
+态的分量与算符的矩阵元|State Components and Operator Matrix Elements
+为什么可观测量能给出实数|Why Observables Have Real Eigenvalues
+算一遍旋转后的自旋分析器|Worked Example — A Rotated Spin Analyzer
+从有限列向量到希尔伯特空间|From Finite Column Vectors to Hilbert Space
+边界条件属于算符定义的一部分|Boundary Conditions as Part of the Operator Definition
+一次不完全读数能告诉我们多少|What Can an Imperfect Readout Tell Us?
+薛定谔方程，束缚态与散射态|The Schrödinger Equation, Bound States, and Scattering States
+从自由传播到局域势|From Free Propagation to a Local Potential
+概率流怎样从方程中出现|Deriving the Probability Current
+两堵硬墙之间|Between Two Hard Walls
+有限深方阱为什么至少束缚一个态|Why a One-Dimensional Finite Square Well Always Has a Bound State
+从台阶反射到势垒隧穿|From Reflection at a Step to Tunneling through a Barrier
+概率流之外，反射相位也能测到|Measuring the Reflection Phase as Well as the Probability Current
+偶态的浅阱近似可以怎样检验|Testing the Shallow-Well Approximation for the Even State
+对易关系、量子谐振子与时间演化|Commutation Relations, the Quantum Harmonic Oscillator, and Time Evolution
+两次操作的先后次序|When the Order of Two Operations Matters
+不确定关系与相关性|Uncertainty Relations and Correlations
+只用方差估计基态|Estimating the Ground-State Energy from Variances Alone
+为什么所有能级等间距|Why Are the Energy Levels Equally Spaced?
+两种演化图景与经典方程|Two Pictures of Time Evolution and the Classical Equations
+能量确定与轨迹清晰能否兼得|Can a State Have Both Definite Energy and a Well-Defined Trajectory?
+波包展宽背后的协方差|The Role of Covariance in Wave Packet Spreading
+旋转、角动量与氢原子的光谱|Rotations, Angular Momentum, and the Hydrogen Spectrum
+旋转的生成元|Generators of Rotations
+半整数怎样从代数中出现|How Half-Integer Quantum Numbers Emerge from the Algebra
+两维旋量与三维旋转|Two-Component Spinors and Three-Dimensional Rotations
+球面上的本征函数|Eigenfunctions on the Sphere
+径向方程与级数终止|The Radial Equation and Terminating Series
+红线与原子半径的两种读法|The Red Spectral Line and Two Ways to Define Atomic Radius
+两个自旋相加，为什么会出现一个单态和三个三重态分量|Adding Two Spins — Why One Singlet and Three Triplet Components?
+从近似能级到光谱强度，微扰与跃迁|Perturbations and Transitions — From Energy Levels to Line Intensities
+展开本征值问题|Expanding the Eigenvalue Problem
+用可精确求解的例子检查公式|Checking the Formulas Against an Exact Solution
+小分母与避免交叉|Small Denominators and Avoided Crossings
+不知道精确基态时怎样估算|Estimating the Energy When the Exact Ground State Is Unknown
+含时微扰与有限时长的谱线|Time-Dependent Perturbations and Spectral Lines from Finite Pulses
+共振时为何会回到原态|Why Can a Resonant Drive Restore the Initial State?
+哪些线会消失|Which Spectral Lines Are Absent?
+从离散末态到连续末态|From Discrete Final States to a Continuum
+两个系统的概率，纠缠、测量与贝尔不等式|Joint Probabilities, Entanglement, Measurements, and Bell Inequalities
+张量积怎样容纳全部联合结果|How Tensor Products Represent All Joint Outcomes
+只看一边时要保留什么|What Must We Keep When Observing Only One Subsystem?
+用奇异值把纠缠写成几个数|Quantifying Entanglement with Singular Values
+让路径在环境中留下记录|How Paths Leave Records in the Environment
+测得结果与丢弃记录|Conditioning on an Outcome or Discarding the Record
+检验局域模型，四组方向就够了|Four Pairs of Directions Suffice to Test a Local Model
+从交换对称性到多体量子场|From Exchange Symmetry to Many-Body Quantum Fields
+交换要连自旋一起做|Exchanging Spin Along with Position
+从粒子编号改用占据数|From Particle Labels to Occupation Numbers
+一体与二体作用怎样写|Writing One-Body and Two-Body Terms
+再走一步，得到场算符|From Mode Operators to Field Operators
+热平衡如何读出交换统计|How Thermal Equilibrium Reveals Exchange Statistics
+零温费米气为什么有压强|Why a Fermi Gas Exerts Pressure at Zero Temperature
+玻色气的激发态能装下多少粒子|How Many Bosons Can the Excited States Hold?
+从能量动量关系到狄拉克旋量|From the Energy–Momentum Relation to Dirac Spinors
+用不变量找反应阈值|Finding Reaction Thresholds with Invariants
+二阶方程与一个没有固定符号的密度|A Second-Order Equation with a Density of Indefinite Sign
+把平方根换成矩阵问题|Replacing the Square Root with a Matrix Problem
+旋量怎样旋转，密度怎样守恒|Spinor Rotations and the Continuity Equation
+磁矩从哪里来|Where Does the Magnetic Moment Come From?
+把康普顿波长当成尺度来用|Using the Compton Wavelength as a Length Scale
+自由场怎样产生粒子，传播子怎样编码响应|How Free Fields Create Particles and Propagators Encode Response
+在有限盒里数清自由度|Counting Degrees of Freedom in a Finite Box
+从驻波到行波|From Standing Waves to Traveling Waves
+能量、荷与反粒子|Energy, Charge, and Antiparticles
+两点函数与复平面上的两个极点|Two-Point Functions and Two Poles in the Complex Plane
+关联、因果与力程|Correlations, Causality, and the Range of Forces
+为什么散射里常多一个能量因子|Why an Extra Energy Factor Appears in Scattering
+从相互作用到探测器里的角分布|From Interactions to Angular Distributions in a Detector
+从相位约定到电磁作用量|From Phase Conventions to the Electromagnetic Action
+微扰展开中的一个顶点|A Vertex in the Perturbation Expansion
+用迹完成自旋求和|Evaluating Spin Sums with Traces
+从相空间到截面|From Phase Space to Cross Section
+把被忽略的末态质量放回来|Restoring the Final-State Masses
+算例与自检|Worked Examples and Self-Checks
+规范群、希格斯场与粒子的质量|Gauge Groups, the Higgs Field, and Particle Masses
+先做两次微小变换|Two Successive Infinitesimal Transformations
+如何读一个粒子的量子数|Reading a Particle’s Quantum Numbers
+一个质量矩阵为何必有零本征值|Why the Mass Matrix Must Have a Zero Eigenvalue
+费米子质量与味混合|Fermion Masses and Flavor Mixing
+颜色中性与强相互作用的尺度|Color Neutrality and the Scale of Strong Interactions
+重整化与有效场论的误差估计|Renormalization and Error Estimates in Effective Field Theory
+一个确实发散、却可以给出有限差值的积分|How a Divergent Integral Can Yield a Finite Difference
+短波模式怎样改变长波的耦合|How Short-Wavelength Modes Modify Long-Wavelength Couplings
+跑动的参数与固定的实验|Running Parameters at Fixed Experimental Conditions
+把一个重场消去|Integrating Out a Heavy Field
+从量纲到普适性|From Dimensional Analysis to Universality
+低能是否一定看不见重粒子|Can Heavy Particles Leave Low-Energy Signatures?
+从坐标变换到可测量的曲率|From Coordinate Transformations to Measurable Curvature
+点、切向量和微分|Points, Tangent Vectors, and Differentials
+度规同时决定长度和体积|How the Metric Determines Length and Volume
+为什么需要联络|Why Do We Need a Connection?
+测地线又回到了分析力学|Geodesics and the Return to Analytical Mechanics
+在同一张纸上比较平面与球面|Comparing a Plane and a Sphere on the Same Page
+从小方格的通量推导曲面拉普拉斯算符|Deriving the Surface Laplacian from Flux Through a Small Cell
+广义相对论，从作用量到黑洞的轨道与温度|General Relativity — From the Action to Orbits and Black Hole Temperature
+让度规也参与变分|Varying the Metric
+检查低速弱场极限|Checking the Slow-Motion, Weak-Field Limit
+求球对称真空外解|Solving for the Spherically Symmetric Vacuum Exterior
+钟、轨道与光子球|Clocks, Orbits, and the Photon Sphere
+穿过视界需要换一只钟|A Different Clock for Crossing the Horizon
+把几何和温度联系起来|Connecting Geometry and Temperature
+从弱扰动到引力波的可观测量|From Weak Perturbations to Gravitational Wave Observables
+膨胀宇宙，热历史与量子引力的边界|The Expanding Universe, Its Thermal History, and the Frontiers of Quantum Gravity
+从光的两次波峰求红移|Deriving Redshift from Two Successive Wave Crests
+把几何写成膨胀方程|From Geometry to the Equations of Cosmic Expansion
+为什么辐射比物质稀释得快|Why Radiation Dilutes Faster Than Matter
+热历史中的两个竞争速率|Two Competing Rates in Cosmic Thermal History
+从量子模式到结构增长|From Quantum Modes to the Growth of Structure
+哪些问题需要量子引力|Which Problems Require Quantum Gravity?
+一个电子在晶格上怎样运动|How Does an Electron Move Through a Lattice?
+平移一步会发生什么|What Happens Under a One-Site Translation?
+波包、有效质量与空穴|Wave Packets, Effective Mass, and Holes
+态密度，平坦的地方为什么峰值高|Why Flat Bands Produce Peaks in the Density of States
+两个格点一组，谱相同为何还会不同|Two Sites per Unit Cell — How Can Identical Spectra Hide Different Physics?
+从一维绕数到二维霍尔响应|From Winding Numbers in One Dimension to the Hall Response in Two
+自检，换一根键能否看出方向|Self-Check — What Does Swapping the Bond Strengths Reveal?
+从配对能隙到超导环的磁通|From the Pairing Gap to Magnetic Flux in a Superconducting Ring
+费米面附近的弱吸引|Weak Attraction Near the Fermi Surface
+全部配对态共同调整|How Paired States Adjust Collectively
+从局域自由能求电流|Deriving the Current from the Local Free Energy
+为什么磁场只进入表面一薄层|Why the Magnetic Field Penetrates Only a Thin Surface Layer
+超导环上的整数|The Integer Winding Number of a Superconducting Ring
+自检，两个独立的尺度|Self-Check — Two Independent Scales
+一对纠缠粒子能传递什么|What Can an Entangled Pair Transmit?
+从未知态到物理通道|From an Unknown State to a Physical Quantum Channel
+为什么不能复制，却能传态|Why Teleportation Is Possible but Cloning Is Not
+一次纠错如何保留相对相位|How Error Correction Preserves Relative Phase
+把相位印在一串二值结果上|Encoding a Phase in a Sequence of Binary Outcomes
+自检，纠缠越多越好吗|Self-Check — Is More Entanglement Always Better?
+中微子，怎样从计数反推质量平方差|Inferring Neutrino Mass-Squared Differences from Event Counts
+两套基底和一个可以消去的相位|Two Bases and a Phase That Cancels
+把自然单位换回实验刻度|Converting Natural Units to Experimental Units
+介质为何能够改变混合|Why Matter Changes Neutrino Mixing
+从振荡曲线到计数|From an Oscillation Curve to Event Counts
+三种实验证据分别回答什么|What Three Types of Experiments Tell Us
+自检，真的能看见振荡吗|Self-Check — Can We Really See Oscillations?
+自引力、金斯不稳定与星系的质量|Self-Gravity, Jeans Instability, and Galaxy Masses
+同一个引力势，两种测量问题|One Gravitational Potential, Two Measurement Problems
+声波怎样变成增长的扰动|How Sound Waves Become Growing Perturbations
+从旋转曲线反推引力|Inferring Gravity from a Rotation Curve
+没有整齐旋转的星系怎么称量|Weighing a Galaxy Without Ordered Rotation
+证据能支持到哪一步|How Far Does the Evidence Take Us?
+自检与计算|Self-Checks and Calculations
+从费米球到白矮星的质量上限|From the Fermi Sphere to the White Dwarf Mass Limit
+恒星为何能长时间保持尺度|How Stars Maintain Their Size over Long Times
+恒星结构还缺哪些方程|Which Equations Are Still Needed for Stellar Structure?
+把微观占据数变成宏观压强|From Microscopic Occupation Numbers to Macroscopic Pressure
+为什么较重的白矮星更小|Why More Massive White Dwarfs Are Smaller
+把数量级变成钱德拉塞卡质量|From an Order-of-Magnitude Estimate to the Chandrasekhar Mass
+热核爆炸和引力坍缩的分界|The Boundary Between Thermonuclear Explosion and Gravitational Collapse
+用观测量反查结构|Testing Stellar Structure Against Observations
+从单光子计数到冷原子，光的涨落有什么作用|How Light Fluctuations Affect Single-Photon Counting and Cold Atoms
+平均亮度相同的三种光|Three Kinds of Light with the Same Mean Intensity
+用两台探测器测二阶关联|Measuring Second-Order Correlations with Two Detectors
+关联怎样随时间消失|How Correlations Decay over Time
+单次散射怎样产生速度相关的力|How Individual Scattering Events Produce a Velocity-Dependent Force
+随机反冲为什么阻止无限降温|Why Random Recoil Limits Cooling
+在谐振子阱中重新计算凝聚条件|Recalculating the Condensation Criterion in a Harmonic Trap
+同一个谐振子的五种解法|Five Ways to Solve the Same Harmonic Oscillator
+一　固定两端时，能量会自己选定吗|I　Do Fixed Endpoints Determine the Energy?
+二　相空间的面积怎样告诉我们周期|II　How Phase Space Area Determines the Period
+三　把两个正交分量变成升降算符|III　From Two Quadratures to Ladder Operators
+四　传播核里为什么还有经典作用量|IV　Why the Classical Action Appears in the Propagator
+五　把传播时间转成温度|V　From Propagation Time to Temperature
+多问一句，两个时刻的位置怎样相关|A Further Question — How Are Positions at Two Times Correlated?
+从一个模式回到整片场|From a Single Mode to the Full Field
+自检，把五种答案串起来|Self-Check — Connecting the Five Solutions
+极限、交换次序与渐近展开|Limits, Interchanging Operations, and Asymptotic Expansions
+仪器上的一条窄峰|A Narrow Peak in an Instrument Reading
+极限中的量词究竟管什么|What Do the Quantifiers in a Limit Control?
+逐点收敛、一致收敛和积分|Pointwise Convergence, Uniform Convergence, and Integration
+为什么求导更挑剔|Why Differentiation Requires Stronger Conditions
+泰勒近似、渐近展开与误差|Taylor Approximations, Asymptotic Expansions, and Errors
+误差排查练习|Exercises in Tracking Down Errors
+基、对偶空间与可观测的线性组合|Bases, Dual Spaces, and Observable Linear Combinations
+从仪器读数理解一个线性映射|Understanding a Linear Map Through Instrument Readings
+基与坐标的改变|Changes of Basis and Coordinates
+对偶基、商空间与可识别性|Dual Bases, Quotient Spaces, and Identifiability
+谱定理能保证什么|What Does the Spectral Theorem Guarantee?
+奇异值分解从输入到输出分别选基|Choosing Input and Output Bases by Singular Value Decomposition
+最小二乘究竟选出了哪个解|Which Solution Does Least Squares Select?
+复算两个小问题|Two Calculations to Check
+微分方程的解、稳定性与数值轨道|Solutions of Differential Equations, Stability, and Numerical Trajectories
+一条速度规则能否决定未来|Does a Velocity Law Determine the Future?
+从积分方程构造解|Constructing a Solution from an Integral Equation
+流与初值误差|Flows and Errors in Initial Conditions
+稳定、吸引和中心|Stability, Attraction, and Centers
+极限环和分岔|Limit Cycles and Bifurcations
+数值方法会画出不存在的物理现象|How Numerical Methods Can Create Spurious Physical Effects
+判断与复算|Checks and Recalculations
+从事件到随机变量，怎样解释一次统计推断|From Events to Random Variables — Interpreting Statistical Inference
+概率要定义在哪些集合上|Which Sets Can Be Assigned Probabilities?
+一个既有零点又有连续尾部的读数|A Reading with a Point Mass at Zero and a Continuous Tail
+期望为什么能统一求和与积分|How Expectation Unifies Sums and Integrals
+条件概率怎样改变样本|How Conditioning Changes the Sample
+条件期望是已知信息下的最佳平方预测|Conditional Expectation as the Optimal Mean-Square Predictor
+逐点、依概率、均方与分布收敛|Four Modes of Convergence — Pointwise, Probability, Mean Square, and Distribution
+大数定律与中心极限定理各自回答什么|What the Law of Large Numbers and the Central Limit Theorem Each Tell Us
+函数空间与谱，边界如何决定允许的能量|Function Spaces and Spectra — How Boundaries Determine Allowed Energies
+平方可积与完备性|Square Integrability and Completeness
+稠密与微分，为什么需要两套范数|Why Density and Differentiation Require Two Norms
+自伴扩张，半直线上的墙也能束缚粒子|Self-Adjoint Extensions — How a Wall Can Bind a Particle on the Half-Line
+紧算符为何适合有限体积|Why Compact Operators Are Useful in Finite Volumes
+紧自伴谱定理怎样还原驻波|Recovering Standing Waves from the Compact Self-Adjoint Spectral Theorem
+无限空间，谱点可以没有本征向量|Spectral Points Without Eigenvectors in Infinite Space
+直接计算连续谱测量分布|Computing Measurement Distributions for a Continuous Spectrum
+复变函数、解析延拓与鞍点近似|Complex Functions, Analytic Continuation, and the Saddle-Point Approximation
+复导数比两个实偏导要求更多|Why Two Real Partial Derivatives Do Not Guarantee a Complex Derivative
+从格林公式到柯西积分公式|From Green’s Theorem to Cauchy’s Integral Formula
+泰勒展开为什么会被实轴外的奇点截断|How Singularities off the Real Axis Limit a Taylor Series
+洛朗级数与留数|Laurent Series and Residues
+实算一个空间关联函数|Computing a Spatial Correlation Function
+支割与钥匙孔积分|Branch Cuts and Keyhole Contour Integrals
+延拓函数与原积分的适用范围|Where the Analytic Continuation and the Original Integral Are Valid
+鞍点法如何产生高斯因子|How the Saddle-Point Method Produces a Gaussian Factor
+群与表示，怎样用对称性预言简并|Groups and Representations — Predicting Degeneracy from Symmetry
+对称动作与群运算|Symmetry Operations and the Group Law
+同态、核和商群|Homomorphisms, Kernels, and Quotient Groups
+对称动作怎样变成矩阵|Representing Symmetry Operations by Matrices
+从舒尔引理到一对相同的频率|From Schur’s Lemma to a Pair of Equal Frequencies
+用特征标计算张量积|Decomposing Tensor Products with Characters
+连续群的生成元与自旋合成|Generators of Continuous Groups and Addition of Spins
+微分形式、斯托克斯定理与分片规范势|Differential Forms, Stokes’ Theorem, and Gauge Potentials on Patches
+一形式测方向，二形式测有向面积|One-Forms Measure Directions and Two-Forms Measure Oriented Areas
+拉回如何自动给出雅可比因子|How Pullbacks Produce the Jacobian Factor
+外微分统一了几个熟悉的算符|How the Exterior Derivative Unifies Familiar Operators
+将边界项全部加起来|Summing the Boundary Terms
+闭形式为什么未必恰当|Why a Closed Form Need Not Be Exact
+磁通、联络和规范分片|Magnetic Flux, Connections, and Gauge Patches
+非阿贝尔联络中的额外一项|The Extra Curvature Term for a Non-Abelian Connection
+重读《量子物理百年》，哪些地方要改|Revisiting A Century of Quantum Physics — What Needs Revision?
+从旧量子论到波函数|From the Old Quantum Theory to the Wave Function
+算符、测量和统计|Operators, Measurements, and Statistics
+相对论、散射和微扰|Relativity, Scattering, and Perturbation Theory
+多体、精密测量与宇宙学|Many-Body Physics, Precision Measurements, and Cosmology
+数学索引与原读本对照|Mathematical Index and Cross-References to the Original Reader
+从一个数学动作出发|Starting from a Mathematical Operation
+从原读本返回推导|From the Original Reader to the Derivations
+用三个问题检验是否学通|Three Questions to Test Your Understanding
+量子理论的几次转折|Turning Points in Quantum Theory
+1900 年，一条热辐射曲线的两端|1900 — The Two Ends of a Thermal Radiation Curve
+1905 至 1923 年，光能否在一次碰撞中交出动量|1905–1923 — Can Light Transfer Momentum in a Single Collision?
+1920 年代，为什么一张谱线表需要矩阵乘法|The 1920s — Why a Table of Spectral Lines Requires Matrix Multiplication
+1956 至 1977 年，从两束光的关联到单个原子的发光|1956–1977 — From Correlations Between Light Beams to Emission by a Single Atom
+从 1935 年的完备性之争到 2015 年的两地测量|From the 1935 Debate on Completeness to the 2015 Two-Site Experiment
+从反物质、兰姆位移到电弱统一|From Antimatter and the Lamb Shift to Electroweak Unification
+一块铅板怎样给轨迹标上箭头|How a Lead Plate Revealed the Direction of a Particle Track
+氢原子里少掉的那一批计数|The Missing Counts in the Hydrogen Experiment
+贝特从自能中减去了什么|What Did Bethe Subtract from the Self-Energy?
+两种中性场与一条缺席的带电径迹|Two Neutral Fields and a Missing Charged Track
+从间接交换到重建母粒子|From Indirect Exchange to Reconstructing the Parent Particle
+从星系红移到微波背景与暗物质|From Galaxy Redshifts to the Microwave Background and Dark Matter
+这段历史可以从一次蓝移讲起|The Story Begins with a Blueshift
+让距离独立于待检验的关系|Measuring Distance Independently of the Relation Under Test
+同一批速度里的另一种信息|What Else Can the Same Velocities Reveal?
+一笔没有被扣掉的天线温度|The Unexplained Excess in Antenna Temperature
+从平均频谱转到天空上的纹理|From the Mean Spectrum to Patterns Across the Sky
+推导、史实和实验结果从哪里核对|Where to Check Derivations, Historical Claims, and Experimental Results
+物理主线|The Main Physics Topics
+数学精读的延伸|Further Reading in Mathematics
+如何阅读原稿中带日期的数值|Interpreting Dated Numerical Results in the Original Text

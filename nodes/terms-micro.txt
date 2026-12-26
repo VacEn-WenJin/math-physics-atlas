@@ -1,0 +1,182 @@
+pblack|Blackbody Spectrum and Cavity Modes|横向偏振=transverse polarization,黑体谱=blackbody spectrum,热激发=thermal excitation
+pphoto|Photoelectric Effect|逸出功=work function,遏止电压=stopping potential,光电子=photoelectron
+pcompton|Compton Scattering|四动量守恒=four-momentum conservation,反冲电子=recoil electron,波长位移=wavelength shift
+pamp|Complex Amplitudes and Interference|量子振幅=quantum amplitude,交叉项=cross term,相对相位=relative phase
+ppacket|Matter Waves and Wave Packets|平面波=plane wave,位置表象=position representation,傅里叶变换=Fourier transform
+pspread|Group Velocity and Dispersion|色散关系=dispersion relation,群速度=group velocity,啁啾=chirp
+pstationary|Stationary Phase and Classical Paths|经典作用量=classical action,驻点=stationary point,相干贡献=coherent contribution
+pinner|Quantum States and Complex Inner Products|内积=inner product,共轭线性=conjugate linearity,纯态=pure state
+poperator|Operators and Representations|矩阵元=matrix element,基底=basis,期望值=expectation value
+pherm|Self-Adjoint Operators and Spectral Measurements|自伴矩阵=Hermitian matrix,本征值=eigenvalue,本征空间=eigenspace
+panalyzer|Rotated Spin Analyzers|自旋二分之一=spin one-half,旋量=spinor,制备轴=preparation axis
+philbert|Hilbert Space|柯西序列=Cauchy sequence,完备性=completeness,平方可积=square-integrable
+pdomain|Operator Domains and Boundary Conditions|定义域=domain,分部积分=integration by parts,自伴边界=self-adjoint boundary condition
+ppovm|Generalized Measurements and Readout Errors|正算符=positive operator,单位算符=identity operator,广义测量=generalized measurement
+psch|Schrödinger Equation|非相对论=nonrelativistic,局域实势=real local potential,能量本征态=energy eigenstate
+pcurrent|Probability Current and Continuity|概率流=probability current,矢势=vector potential,定常流=steady current
+pbox|Infinite Square Well|无限深势阱=infinite square well,驻波=standing wave,最低动能=minimum kinetic energy
+pwell|Finite Square Well|束缚态=bound state,势阶跃=potential step,偶态=even-parity state
+pstep|Potential Steps and Reflectance|反射率=reflectance,透射率=transmission probability,振幅=amplitude
+ptunnel|Quantum Tunneling through a Barrier|矩形势垒=rectangular barrier,透射率=transmission probability,厚垒近似=thick-barrier approximation
+pdelay|Reflection Phase and Group Delay|反射振幅=reflection amplitude,窄带波包=narrowband wave packet,参考面=reference plane
+pshallow|Shallow Binding and an Attractive Delta Potential|点势=point potential,束缚能=binding energy,导数跳跃=derivative discontinuity
+pcomm|Commutators and Operator Ordering|共同定义域=common domain,对易子=commutator,正则关系=canonical relation
+punc|Uncertainty Relations|观测量=observable,柯西不等式=Cauchy–Schwarz inequality,方差=variance
+pzero|Zero-Point Energy|动量涨落=momentum fluctuations,高斯基态=Gaussian ground state,位置方差=position variance
+posc|Quantum Harmonic Oscillator|升降算符=ladder operators,数算符=number operator,湮灭算符=annihilation operator
+ppicture|Unitary Evolution and Pictures of Dynamics|自伴哈密顿量=self-adjoint Hamiltonian,幺正演化=unitary evolution,海森堡方程=Heisenberg equation
+pcoherent|Oscillator Coherent States|本征态=eigenstate,复振幅=complex amplitude,泊松分布=Poisson distribution
+pcov|Covariance and Wave Packet Focusing|协方差=covariance,对称化乘积=symmetrized product,包络=envelope
+pangular|Rotations and Angular Momentum|无穷小空间旋转=infinitesimal spatial rotation,轨道角动量=orbital angular momentum,球对称势=spherically symmetric potential
+pj|Angular Momentum Quantum Numbers|总角动量=total angular momentum,磁量子数=magnetic quantum number,半整数表示=half-integer representation
+pspin|Spin and Pauli Matrices|生成元=generator,旋量=spinor,相对相位=relative phase
+pspherical|Spherical Harmonics and Central Potentials|球谐函数=spherical harmonic,径向部分=radial part,方位角=azimuthal angle
+phydrogen|Hydrogen Atom and Radial Equation|离心项=centrifugal term,主量子数=principal quantum number,径向节点=radial node
+pspectrum|Hydrogen Spectrum and Atomic Length Scales|精细结构=fine structure,能级差=energy difference,波尔半径=Bohr radius
+paddspin|Spin Coupling and Singlet States|单重态=singlet state,三重态=triplet state,直积态=product state
+ppert|Time-Independent Perturbation Theory|非简并=nondegenerate,能量分母=energy denominator,子空间=subspace
+pforce|Energy Shifts of a Statically Forced Oscillator|宇称=parity,平衡点=equilibrium position,二阶微扰=second-order perturbation
+pavoid|Degenerate Perturbation Theory and Avoided Crossings|能隙=energy gap,非对角元=off-diagonal element,耦合=coupling
+pvar|Variational Method in Quantum Mechanics|试探态=trial state,期望能量=expectation value of energy,基态能上界=upper bound on the ground-state energy
+ptimepert|Time-Dependent Perturbations and Spectral Width|跃迁振幅=transition amplitude,矩形脉冲=rectangular pulse,频率分辨率=frequency resolution
+prabi|Rabi Oscillations|旋波近似=rotating-wave approximation,共振=resonance,失谐=detuning
+pselection|Electric Dipole Selection Rules|电偶极耦合=electric dipole coupling,空间反演=spatial inversion,偏振=polarization
+pfgr|Fermi’s Golden Rule|弱耦合=weak coupling,跃迁率=transition rate,态密度=density of states
+ptensor|Composite Systems and Tensor Products|联合基=joint basis,局域操作=local operation,恒等算符=identity operator
+prho|Density Matrices and Purity|半正定=positive semidefinite,密度矩阵=density matrix,纯度=purity
+ptrace|Partial Trace and Reduced States|正交归一基=orthonormal basis,约化态=reduced state,偏迹=partial trace
+pent|Schmidt Decomposition and Entanglement Entropy|奇异值分解=singular value decomposition,施密特系数=Schmidt coefficient,纠缠熵=entanglement entropy
+pdeco|Environmental Records and Decoherence|非对角元=off-diagonal element,可区分=distinguishable,干涉可见度=interference visibility
+pmeasure|Conditional States and Measurement Updates|测量算符=measurement operator,条件态=conditional state,归一化=normalization
+pbell|Bell Correlations and the CHSH Inequality|共享变量=shared variable,局域分解=local factorization,纠缠态=entangled state
+pthreshold|Four-Momenta and Reaction Thresholds|质心总能量=center-of-mass energy,固定靶=fixed target,静质量=rest mass
+pkg|Klein–Gordon Equation|标量平面波=scalar plane wave,质量壳=mass shell,荷密度=charge density
+pdirac|Dirac Equation|反对易关系=anticommutation relation,狄拉克旋量=Dirac spinor,质量壳=mass shell
+pdiraccurrent|Spinor Transformations and the Dirac Current|洛伦兹变换=Lorentz transformation,旋量表示=spinor representation,四矢量=four-vector
+pmagnetic|Spin Magnetic Moment and the Pauli Term|动力学动量=kinetic momentum,树级=tree level,反常磁矩=anomalous magnetic moment
+pcompscale|Reduced Compton Wavelength|低速动能展开=low-speed kinetic energy expansion,动量展宽=momentum spread,约化康普顿波长=reduced Compton wavelength
+pfield|Canonical Quantization of Free Fields|实标量场=real scalar field,共轭动量=conjugate momentum,正则对易关系=canonical commutation relations
+pmodes|Traveling-Wave Quanta and Occupation Numbers|简并=degeneracy,产生算符=creation operator,占据数=occupation number
+pantip|Antiparticles and Conserved Charges|复标量场=complex scalar field,负频率=negative frequency,反粒子=antiparticle
+pprop|Feynman Propagator|时间排序=time ordering,真空平均=vacuum expectation value,推迟核=retarded kernel
+pcause|Microcausality and Interaction Range|类空分离=spacelike separation,静态极限=static limit,衰减长度=decay length
+pphase|Lorentz-Invariant Phase Space|质量壳约束=mass-shell constraint,雅可比=Jacobian,相空间测度=phase-space measure
+pqed|Quantum Electrodynamics|局域相位变换=local phase transformation,电磁势=electromagnetic potential,协变导数=covariant derivative
+pdyson|Dyson Expansion and Feynman Diagrams|相互作用绘景=interaction picture,内部线=internal line,圈动量=loop momentum
+ptraces|Spin Sums and Scattering Angles|非偏振散射=unpolarized scattering,伽马矩阵=gamma matrices,角分布=angular distribution
+pcross|Scattering Cross Sections and Event Rates|散射截面=scattering cross section,积分亮度=integrated luminosity,本底=background
+pturnon|Production Thresholds and Mass Corrections|质心系=center-of-mass frame,末态相空间=final-state phase space,树级=tree level
+pgauge|Non-Abelian Gauge Fields|规范势=gauge potential,场强=field strength,自相互作用=self-interaction
+psm|Standard Model Quantum Numbers|标准模型=Standard Model,弱同位旋=weak isospin,超荷=hypercharge
+phiggs|Higgs Mechanism|希格斯双重态=Higgs doublet,真空值=vacuum expectation value,质量矩阵=mass matrix
+pyukawa|Yukawa Couplings and Fermion Masses|规范不变性=gauge invariance,规范单态=gauge singlet,汤川耦合=Yukawa coupling
+pckm|Quark Flavor Mixing|幺正变换=unitary transformation,带电弱流=charged weak current,质量本征态=mass eigenstate
+pqcd|Quantum Chromodynamics|颜色=color,八重态=octet,胶子=gluon
+pren|Regularization and Renormalization|圈积分=loop integral,正则化=regularization,裸参数=bare parameter
+prg|Renormalization Group and Coarse Graining|高动量模式=high-momentum mode,有效作用量=effective action,短波涨落=short-wavelength fluctuations
+prunning|Running Couplings and Renormalization Scales|重整化尺度=renormalization scale,尺度依赖=scale dependence,高阶影响=higher-order effects
+peft|Effective Field Theory and Matching|局域相互作用=local interaction,匹配=matching,低能振幅=low-energy amplitude
+ppower|Power Counting and Universality|质量维数=mass dimension,高维算符=higher-dimensional operator,低能展开=low-energy expansion
+pheavy|Decoupling of Heavy Particles|重自由度=heavy degrees of freedom,标量=scalar,保护对称性=protective symmetry
+pchannel|Quantum Channels and Complete Positivity|偏迹=partial trace,联合幺正演化=joint unitary evolution,完全正性=complete positivity
+pclone|No-Cloning Theorem|幺正性=unitarity,正交态=orthogonal states,非正交输入=nonorthogonal inputs
+pteleport|Quantum Teleportation|贝尔测量=Bell measurement,经典结果=classical outcome,泡利修正=Pauli correction
+pqec|Quantum Error Correction and Syndrome Checks|翻转码=bit-flip code,奇偶关系=parity relation,相位翻转=phase flip
+pmetro|Phase Estimation and Quantum Metrology|独立探针=independent probe,相位误差=phase uncertainty,条纹对比度=fringe contrast
+pnu|Neutrino Oscillations|味态=flavor state,真空传播=vacuum propagation,质量平方差=mass-squared difference
+pnuscale|Oscillation Baselines and Energy Spectra|混合强度=mixing strength,振荡相位=oscillation phase,基线=baseline
+pmsw|Neutrino Oscillations in Matter|相干前向散射=coherent forward scattering,有效势=effective potential,绝热跟随=adiabatic following
+pdetector|From Flux to Detector Counts|源通量=source flux,探测效率=detection efficiency,能量分辨率=energy resolution
+plikelihood|Poisson Likelihood and Systematic Uncertainty|联合似然=joint likelihood,泊松概率=Poisson probability,校准参数=calibration parameter
+pnumass|Absolute Neutrino Mass Scale|有效质量平方=effective mass squared,质量和=sum of masses,端点=endpoint
+pnuc|Nuclear Binding Energy and Mass Defect|核子=nucleon,静能=rest energy,原子质量表=atomic mass table
+pdecay|Decay Widths and Half-Lives|平均寿命=mean lifetime,总宽度=total width,分支比=branching fraction
+pbeta|Beta Decay and the Charged Weak Current|电子反中微子=electron antineutrino,三体末态=three-body final state,质子反冲=proton recoil
+palpha|Alpha Decay and the Coulomb Barrier|母核=parent nucleus,子核=daughter nucleus,库仑势垒=Coulomb barrier
+pfusion|Stellar Fusion and the Gamow Peak|带电粒子=charged particle,非共振反应=nonresonant reaction,伽莫夫峰=Gamow peak
+pshell|Nuclear Shell Structure|平均势=mean potential,自旋轨道耦合=spin–orbit coupling,亚壳=subshell
+piso|Isospin and the Nucleon Doublet|同位旋=isospin,强作用=strong interaction,双重态=doublet
+phadron|Mesons, Baryons and Color Singlets|价夸克=valence quark,反夸克=antiquark,海夸克=sea quark
+presonance|Resonance Peaks and Invariant Mass Spectra|不变质量=invariant mass,窄共振=narrow resonance,内禀宽度=intrinsic width
+pmandel|Mandelstam Variables|二体散射=two-body scattering,四动量守恒=four-momentum conservation,动量转移=momentum transfer
+breheat|Reheating after Inflation|暴胀=inflation,热平衡=thermal equilibrium,热化=thermalization
+bgstar|Effective Degrees of Freedom in a Thermal Bath|能量密度=energy density,化学势=chemical potential,费米自由度=fermionic degree of freedom
+bnudec|Neutrino Decoupling and the Relic Temperature|弱反应率=weak interaction rate,辐射主导时期=radiation-dominated era,瞬时退耦=instantaneous decoupling
+bneff|Effective Number of Neutrino Species|标准温度=standard temperature,热史=thermal history,膨胀率=expansion rate
+bfree|Neutrino Free Streaming and Structure Growth|共动距离=comoving distance,物质功率谱=matter power spectrum,重子反馈=baryonic feedback
+brelic|Thermal Relic Dark Matter Abundance|数密度=number density,逆反应=inverse reaction,残留丰度=relic abundance
+bnp|Neutron-to-Proton Ratio and Helium Abundance|弱冻结=weak freeze-out,氦四=helium-4,质量分数=mass fraction
+bdirect|Direct Dark Matter Detection and Nuclear Recoil|暗晕=dark matter halo,弹性散射=elastic scattering,反冲能量=recoil energy
+bindirect|Indirect Dark Matter Detection and Line-of-Sight Integrals|面亮度=surface brightness,视线积分=line-of-sight integral,暗晕中心=halo center
+brigidity|Magnetic Rigidity of Cosmic Rays|回旋半径=gyroradius,磁刚度=magnetic rigidity,入射角=angle of incidence
+bhillas|The Hillas Criterion for Astrophysical Accelerators|俯仰角=pitch angle,加速时间=acceleration time,辐射损失=radiative losses
+bshock|Shock Acceleration and Power-Law Spectra|冲击波=shock wave,幂律=power law,微分谱=differential spectrum
+bgzk|Propagation Losses of Ultrahigh-Energy Cosmic Rays|微波背景光子=microwave background photon,光致解离=photodisintegration,反应阈值=reaction threshold
+bshower|Extensive Air Showers|原初粒子=primary particle,次级粒子=secondary particle,柱密度=column density
+bastnu|High-Energy Astrophysical Neutrinos and Multimessenger Astronomy|介子=meson,缪子=muon,味振荡=flavor oscillation
+fpmode|Two Polarizations in the Photon Density of States|周期盒=periodic box,波数间距=wavenumber spacing,薄球壳=thin spherical shell
+fprayleigh|Rayleigh–Jeans Limit and Ultraviolet Divergence|单模平均能量=mean energy per mode,截止频率=cutoff frequency,经典近似=classical approximation
+fpwien|Wien’s Displacement Law and Spectral Coordinates|频率谱=frequency spectrum,波长谱=wavelength spectrum,无量纲峰位=dimensionless peak position
+fpstop|Measuring the Slope of the Stopping Potential|阴极=cathode,接触电势=contact potential,截距=intercept
+fpvisibility|Interference Visibility and Intensity Imbalance|稳定相干=stable coherence,可见度=visibility,暗纹=dark fringe
+fpdouble|Slit Separation and Fringe Spacing|路程差=path difference,相长干涉=constructive interference,衍射包络=diffraction envelope
+fpjoint|Projection onto a Degenerate Eigenspace|本征矢=eigenvector,投影=projection,相对相位=relative phase
+fppurity|Qubit Tomography from Pauli Expectation Values|二能级系统=two-level system,泡利矩阵=Pauli matrices,统计波动=statistical fluctuations
+fpfilter|Sequential Spin Filtering|自旋分析器=spin analyzer,通过率=transmission probability,条件态=conditional state
+fpring|Momentum on a Ring and Twisted Boundary Conditions|动量本征函数=momentum eigenfunction,边界相位=boundary phase,简并度=degeneracy
+fpboxjump|The Absorption Edge of a Quantum Well|硬墙阱=hard-wall well,电偶极跃迁=electric dipole transition,吸收能量=absorption energy
+fproot|Bisection for Bound-State Energies|最低偶态=lowest even state,二分法=bisection method,数值解=numerical solution
+fptail|Exponential Tails and Penetration Depth|衰减解=decaying solution,概率密度=probability density,净流=net current
+fpstm|Tunneling Current and Tip Height in STM|针尖=probe tip,偏压=bias voltage,局域态密度=local density of states
+fpdelta|Derivative Discontinuity at a Delta Potential|吸引点势=attractive point potential,跳跃条件=jump condition,奇宇称态=odd-parity state
+fptrunc|Truncation Error at the Highest Oscillator State|数态=number state,截断=cutoff,最高态=highest retained state
+fpvirial|Quantum Virial Theorem|束缚定态=stationary bound state,伸缩生成元=generator of dilations,平均动能=mean kinetic energy
+fpehren|Ehrenfest’s Theorem and the Wave Packet Center|局域势=local potential,平均力=mean force,位置方差=position variance
+fpquad|Quadrature Squeezing and Noise Redistribution|正交分量=quadrature,真空方差=vacuum variance,测量相位=measurement phase
+fplarmor|Larmor Precession|静磁场=static magnetic field,旋磁比=gyromagnetic ratio,进动方向=direction of precession
+fprot|Spinor Half-Angles and the Double Cover of Rotations|旋转矩阵=rotation matrix,空间旋转=spatial rotation,共轭作用=conjugation action
+fpreduced|Reduced Mass and Isotope Shifts|约化质量=reduced mass,跃迁频率=transition frequency,核尺寸=nuclear size
+fpradial|Radial Nodes and Probability in Spherical Shells|单位体积概率密度=probability per unit volume,球壳=spherical shell,径向节点=radial node
+fpsinglet|Total Spin and Exchange Energy|交换耦合=exchange coupling,单重态=singlet state,三重态=triplet state
+fpsecond|Energy Denominators in Second-Order Perturbation Theory|非简并态=nondegenerate state,基态=ground state,激发态=excited state
+fpmixing|The Two-Level Mixing Angle|非对角元=off-diagonal element,混合角=mixing angle,对角能量=diagonal energy
+fprabiwidth|Detuning and Maximum Excitation Probability|旋转参考系=rotating frame,驱动强度=drive strength,拉比频率=Rabi frequency
+fpsinc|First Spectral Zero of a Finite Pulse|频率失谐=frequency detuning,一阶振幅=first-order amplitude,半高点=half-maximum point
+fpzrule|Polarization and Magnetic Selection Rules|量子化轴=quantization axis,线偏振=linear polarization,偶极矩阵元=dipole matrix element
+fplocal|Reduced Density Matrix of a Composite State|联合态=joint state,系数矩阵=coefficient matrix,纠缠谱=entanglement spectrum
+fpentropy|Entropy of a Binary Schmidt Spectrum|双系统纯态=bipartite pure state,施密特权重=Schmidt weight,局域熵=local entropy
+fpbellaxes|Optimal Measurement Axes for a Bell Test|自旋单重态=spin singlet,归一关联=normalized correlation,轴夹角=angle between axes
+fpnosignal|Local Operations and the No-Signaling Condition|非选择测量=nonselective measurement,可观测量=observable,完备关系=completeness relation
+fpdephase|Discrete Dephasing and Coherence Time|横向相干=transverse coherence,纵向分量=longitudinal component,指数衰减=exponential decay
+fpampdamp|Amplitude Damping and Energy Relaxation|振幅阻尼=amplitude damping,激发态布居=excited-state population,非对角元=off-diagonal element
+fpfisher|Fisher Information for Binary Detection|二值测量=binary measurement,对数似然=log-likelihood,计数波动=counting fluctuations
+fpnoon|Optimal Entangled Group Size under Noise|总探针数=total probe number,相干保留因子=coherence retention factor,连续近似=continuum approximation
+fpcoinc|Coincidence Counts and Accidental Coincidences|泊松到达=Poisson arrivals,符合窗=coincidence window,偶然符合=accidental coincidence
+fpthermal|Second Factorial Moment of Thermal Light|几何分布=geometric distribution,二阶阶乘矩=second factorial moment,聚束=bunching
+fpfixed|Available Energy in Fixed-Target and Collider Experiments|固定靶实验=fixed-target experiment,质心能量=center-of-mass energy,迎头相撞=head-on collision
+fppair|Pair Production in a Nuclear Field and Target Recoil|实光子=real photon,正负电子对=electron–positron pair,阈能=threshold energy
+fpkgsign|Positive and Negative Frequencies of a Scalar Field|复标量场=complex scalar field,守恒流=conserved current,负频率=negative frequency
+fpgamma|Anticommutation Algebra of Gamma Matrices|四动量=four-momentum,反对称部分=antisymmetric part,旋量传播子=spinor propagator
+fphelicity|Helicity and Reference Frames|螺旋度=helicity,手征性=chirality,纵向自旋=longitudinal spin
+fponmass|Jacobian of the Mass-Shell Constraint|四动量积分=four-momentum integral,正能量条件=positive-energy condition,相空间测度=phase-space measure
+fpnormal|Vacuum Contractions and Normal Ordering|玻色振子=bosonic oscillator,正规排序=normal ordering,真空能=vacuum energy
+fppoles|The Two Poles of the Feynman Prescription|下半平面=lower half-plane,正频率极点=positive-frequency pole,时间排序=time ordering
+fpyukawa|Yukawa Potential and Radial Force|交换场=exchange field,几何衰减=geometric falloff,约化康普顿波长=reduced Compton wavelength
+fpdyson|Time Ordering in the Dyson Series|积分方程=integral equation,积分域=integration domain,时间排列=time ordering
+fpward|Current Conservation and Longitudinal Photons|在壳费米子=on-shell fermion,动量转移=momentum transfer,守恒电流=conserved current
+fpaccept|Angular Distributions and Detector Acceptance|微分截面=differential cross section,立体角=solid angle,几何接受度=geometric acceptance
+fplumi|Unit Conversion for Luminosity and Cross Section|积分亮度=integrated luminosity,预期事件数=expected event count,选择效率=selection efficiency
+fpmixew|Weak Mixing Angle and Neutral Gauge Fields|规范场=gauge field,零本征值=zero eigenvalue,弱混合角=weak mixing angle
+fpcolor|Trace Projection onto a Color Singlet|颜色单态=color singlet,共轭表示=conjugate representation,单位矩阵=identity matrix
+fpcharge|Electric Charges of Electrons and Quarks|超荷=hypercharge,左手夸克=left-handed quark,右手弱单态=right-handed weak singlet
+fpweak|Two Quark Generations and the Cabibbo Angle|带电弱流=charged weak current,相空间=phase space,强子矩阵元=hadronic matrix element
+fpuv|Subtraction of Logarithmic Divergences|截断依赖=cutoff dependence,共同部分=common term,大动量行为=large-momentum behavior
+fplog|Separation of Variables for One-Loop Running|耦合=coupling,能标=energy scale,逆平方=inverse square
+fpeftseries|Truncation Error in a Low-Energy Expansion|传播因子=propagator factor,相对振幅误差=relative amplitude error,精确值=exact value
+fpmassdim|Engineering Dimensions of Fields|自然单位=natural units,质量维数=mass dimension,旋量动能=spinor kinetic term
+fpnuavg|Rapid Oscillations and Energy Averaging|两味真空近似=two-flavor vacuum approximation,转化概率=appearance probability,存活概率=survival probability
+fpnupeak|First Oscillation Minimum and Energy-Scale Bias|能量标尺=energy scale,谷底=oscillation minimum,系统误差=systematic error
+fpresponse|Detector Migration Matrix|期望计数=expected count,重建能量=reconstructed energy,逆矩阵=inverse matrix
+fppois|A One-Sided Upper Limit for Zero Poisson Counts|单侧上置信限=one-sided upper confidence limit,本底=background,效率不确定性=efficiency uncertainty
+fpbranch|Branching Fractions, Lifetimes and Partial Widths|分宽度=partial width,分支比=branching fraction,互斥通道=mutually exclusive channels
+fparclength|Decay Length and Lorentz Time Dilation|静止系=rest frame,平均寿命=mean lifetime,衰变长度=decay length

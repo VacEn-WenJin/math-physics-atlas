@@ -1,0 +1,209 @@
+r1|Stellar Spectra and Effective Temperature|有效温度=effective temperature,连续谱=continuum spectrum,吸收线=absorption line,激发状态=excitation state,光谱型=spectral type,黑体辐射=blackbody radiation
+r2|Main-Sequence Lifetimes|主序寿命=main-sequence lifetime,大质量星=massive star,主序星=main-sequence star,氢燃料=hydrogen fuel,核心氢燃烧=core hydrogen burning
+r3|Stellar Magnitudes and Colors|色指数=color index,视星等=apparent magnitude,绝对星等=absolute magnitude,测光系统=photometric system,星等差=magnitude difference,波段=passband
+r4|The Interstellar Medium and Extinction|星际介质=interstellar medium,星际消光=interstellar extinction,星际尘埃=interstellar dust,天球=celestial sphere,视线=line of sight,星际红化=interstellar reddening
+r5|The Galaxy Luminosity Function|星系光度函数=galaxy luminosity function,光度密度=luminosity density,数密度=number density,暗端斜率=faint-end slope,特征光度=characteristic luminosity,低面亮度星系=low-surface-brightness galaxy
+r6|The Hubble–Lemaître Law|哈勃定律=Hubble's law,哈勃流=Hubble flow,退行速度=recession velocity,低红移=low redshift,近邻星系=nearby galaxy
+r7|Light Elements and Cosmic Recombination|轻元素=light elements,原初丰度=primordial abundance,复合时期=epoch of recombination,中性原子=neutral atom,自由电子=free electron
+r9|Selection Effects in Magnitude-Limited Samples|星等限=magnitude limit,选择效应=selection effect,选择函数=selection function,星表=star catalog,完备性=completeness,马尔姆奎斯特偏差=Malmquist bias
+r10|Heating of the Galactic Disk|银盘加热=Galactic disk heating,垂直速度弥散=vertical velocity dispersion,盘厚度=disk thickness,薄盘=thin disk,厚盘=thick disk,标高=scale height
+r11|Star Clusters and the Structure of the Milky Way|银河系=Milky Way,疏散星团=open cluster,球状星团=globular cluster,银河结构=Galactic structure,金属丰度=metallicity,恒星晕=stellar halo
+r12|The Milky Way Rotation Curve|银河旋转曲线=Galactic rotation curve,本地静止标准=local standard of rest,银心=Galactic center,圆轨道=circular orbit,太阳本动=solar peculiar motion
+r13|The Oort Constants|奥尔特常数=Oort constants,银经=Galactic longitude,视向速度=radial velocity,自行=proper motion,较差自转=differential rotation
+r14|Multiphase Interstellar Gas|多相星际气体=multiphase interstellar gas,冷中性介质=cold neutral medium,暖中性介质=warm neutral medium,暖电离介质=warm ionized medium,热压强=thermal pressure,分子云=molecular cloud
+r15|Circular Speed and Escape Speed|圆速度=circular speed,逃逸速度=escape speed,引力势=gravitational potential,包围质量=enclosed mass,引力场=gravitational field
+r16|The Virial Theorem|维里定理=virial theorem,维里平衡=virial equilibrium,速度弥散=velocity dispersion,引力束缚能=gravitational binding energy,成员星=member star
+r17|Collisionless Relaxation|无碰撞弛豫=collisionless relaxation,两体弛豫=two-body relaxation,相混合=phase mixing,剧烈弛豫=violent relaxation,轨道周期=orbital period,穿越时间=crossing time
+r18|Epicyclic Motion in Galactic Disks|本轮运动=epicyclic motion,本轮频率=epicyclic frequency,引导中心=guiding center,近圆轨道=nearly circular orbit,垂直振荡=vertical oscillation
+r19|The Jeans Equations|金斯方程=Jeans equations,示踪星=tracer star,速度矩=velocity moment,相空间分布函数=phase-space distribution function,垂直引力=vertical gravitational force
+r21|Cepheid Distance Measurements|造父变星=Cepheid variable,周光关系=period–luminosity relation,标准烛光=standard candle,脉动周期=pulsation period,距离阶梯=distance ladder
+r22|Tidal Stripping|潮汐剥离=tidal stripping,潮汐力=tidal force,卫星星系=satellite galaxy,主星系=host galaxy,潮汐尾=tidal tail,恒星流=stellar stream
+r23|The Local Group|本星系群=Local Group,仙女座星系=Andromeda Galaxy,三角座星系=Triangulum Galaxy,中央核球=central bulge,旋转盘=rotating disk
+r24|Formation of Galactic Disks and Halos|星系盘=galactic disk,星系晕=galactic halo,辐射冷却=radiative cooling,轨道能量=orbital energy,耗散=dissipation,角动量守恒=conservation of angular momentum
+r25|The Closed-Box Model of Chemical Evolution|闭箱模型=closed-box model,化学演化=chemical evolution,贫金属星=metal-poor star,长寿命恒星=long-lived star,气体比例=gas fraction,G矮星问题=G-dwarf problem
+r26|Quenching in Dwarf Galaxies|矮星系=dwarf galaxy,淬火=quenching,恒星反馈=stellar feedback,气体储量=gas reservoir,恒星形成率=star formation rate
+r27|The Local Group Timing Argument|本星系群计时法=Local Group timing argument,计时法=timing argument,接近速度=approach speed,相对速度=relative velocity,总质量=total mass
+r28|Surface Brightness Limits|面亮度=surface brightness,天空背景=sky background,天光=sky brightness,外盘=outer disk,极限面亮度=limiting surface brightness
+r29|Bulge–Disk Decomposition|核球=bulge,指数盘=exponential disk,恒星盘=stellar disk,面亮度剖面=surface brightness profile,核球光度占比=bulge-to-total luminosity ratio,塞尔西克指数=Sérsic index
+r30|The 21 cm Line of Neutral Hydrogen|中性氢=neutral hydrogen,超精细跃迁=hyperfine transition,柱密度=column density,射电望远镜=radio telescope,数据立方体=data cube
+r31|Rotation Curves and Dark Matter|旋转曲线=rotation curve,平坦旋转曲线=flat rotation curve,暗物质=dark matter,发光物质=luminous matter,圆周速度=circular speed
+r32|The Hubble Sequence|哈勃序列=Hubble sequence,形态分类=morphological classification,椭圆星系=elliptical galaxy,透镜状星系=lenticular galaxy,旋涡星系=spiral galaxy,不规则星系=irregular galaxy
+r33|Spiral Arms and Galactic Bars|旋臂=spiral arm,棒旋星系=barred spiral galaxy,密度波=density wave,图样速度=pattern speed,共转半径=corotation radius,棒结构=bar
+r34|Toomre Stability of Galactic Disks|图姆雷稳定性=Toomre stability,面密度=surface density,径向速度弥散=radial velocity dispersion,自引力=self-gravity,轴对称扰动=axisymmetric perturbation
+r35|Dynamical Masses of Galactic Nuclei|星系核=galactic nucleus,核星团=nuclear star cluster,动力学质量=dynamical mass,大质量黑洞=massive black hole,影响半径=radius of influence
+r37|Projection of Elliptical Galaxies|等亮度线=isophote,扁球=oblate spheroid,轴比=axis ratio,椭率=ellipticity,投影效应=projection effect,三轴椭球=triaxial ellipsoid
+r38|Velocity Anisotropy|速度各向异性=velocity anisotropy,各向异性参数=anisotropy parameter,速度椭球=velocity ellipsoid,随机运动=random motion,短轴=minor axis
+r39|Stellar Population Spectra and Chemical Abundances|恒星族=stellar population,星族=stellar population,元素丰度=elemental abundance,吸收线指数=absorption-line index,金属线=metal line,氢线=hydrogen line
+r40|Dark Matter Halos and Dynamical Tracers|暗晕=dark matter halo,暗物质晕=dark matter halo,示踪体=tracer,运动学=kinematics,空间分辨率=spatial resolution,质量分布=mass distribution
+r41|Galaxy Mergers and Dynamical Friction|星系并合=galaxy merger,星系群=galaxy group,近遇=close encounter,轨道衰减=orbital decay,并合时标=merger timescale
+r42|Hot Gas in Galaxy Clusters|星系团=galaxy cluster,团内介质=intracluster medium,热等离子体=hot plasma,轫致辐射=bremsstrahlung,X射线=X-rays,重子比例=baryon fraction
+r43|Environmental Quenching|环境淬火=environmental quenching,星系组装=galaxy assembly,落入时间=infall time,成星活动=star formation activity,星系环境=galaxy environment
+r44|Gravitational Lensing|引力透镜=gravitational lensing,前景星系=foreground galaxy,多重像=multiple images,投影质量=projected mass,强透镜=strong lensing,弱透镜=weak lensing
+r45|Redshift-Space Distortions|红移空间畸变=redshift-space distortions,红移巡天=redshift survey,视线方向=line-of-sight direction,空洞=void,纤维状结构=filament
+r46|Scale Factor and the Age of the Universe|尺度因子=scale factor,宇宙年龄=age of the universe,宇宙学红移=cosmological redshift,膨胀历史=expansion history
+r47|Tolman Surface Brightness Dimming|托尔曼面亮度变暗=Tolman surface brightness dimming,宇宙膨胀=cosmic expansion,本征波段=rest-frame passband,观测波段=observed passband
+r48|Acoustic Peaks in the Cosmic Microwave Background|声学峰=acoustic peak,光子重子流体=photon–baryon fluid,角功率谱=angular power spectrum,声学振荡=acoustic oscillation,峰高=peak amplitude
+r49|Peculiar Velocities and Density Perturbations|本动速度=peculiar velocity,密度扰动=density perturbation,初始涨落=initial fluctuations,速度场=velocity field,大尺度流动=large-scale flow
+r50|The Cosmic Web and Structure Formation|宇宙网=cosmic web,结构形成=structure formation,过密区=overdense region,冷暗物质=cold dark matter,引力坍缩=gravitational collapse
+r52|Accretion and Variability Timescales|吸积盘=accretion disk,活动星系核=active galactic nucleus,吸积率=accretion rate,光变时标=variability timescale,反响映射=reverberation mapping
+r53|The Eddington Luminosity|爱丁顿光度=Eddington luminosity,爱丁顿极限=Eddington limit,电子散射=electron scattering,辐射力=radiation force,球对称=spherical symmetry
+r54|Synchrotron Radiation and Radio Lobes|同步辐射=synchrotron radiation,射电瓣=radio lobe,相对论性电子=relativistic electron,喷流=jet,偏振度=polarization fraction
+r55|Apparent Superluminal Motion in Jets|视超光速运动=apparent superluminal motion,表观横向速度=apparent transverse speed,视线夹角=viewing angle,到达间隔=arrival-time interval
+r56|The Lyman-Alpha Forest|莱曼 α 森林=Lyman-alpha forest,类星体=quasar,吸收体=absorber,背景光源=background source,星系际介质=intergalactic medium
+r57|Cosmic Reionization|再电离=reionization,紫外光=ultraviolet light,电离光子=ionizing photon,电离比例=ionized fraction,第一代恒星=first-generation stars
+r58|The Cosmic Star Formation History|宇宙恒星形成史=cosmic star formation history,恒星形成率密度=star formation rate density,远红外=far-infrared,尘埃吸收=dust absorption,年轻恒星=young stars
+r59|Timescales of Stellar Evolution|恒星演化=stellar evolution,动力学时标=dynamical timescale,热时标=thermal timescale,核时标=nuclear timescale,氢核聚变=hydrogen fusion
+r60|Observational Tests of Stellar Models|恒星模型=stellar model,可观测量=observable,星震学=asteroseismology,恒星振荡=stellar oscillations,核反应=nuclear reaction
+r61|Distance Modulus and Extinction|距离模数=distance modulus,消光=extinction,热星等=bolometric magnitude,热改正=bolometric correction,全波段光度=bolometric luminosity
+r62|Spectral Line Broadening and Shifts|谱线展宽=line broadening,热展宽=thermal broadening,压强展宽=pressure broadening,自转展宽=rotational broadening,多普勒位移=Doppler shift,等值宽度=equivalent width
+r63|The Hertzsprung–Russell Diagram|赫罗图=Hertzsprung–Russell diagram,巨星支=giant branch,表面温度=surface temperature,白矮星=white dwarf,主序带=main-sequence band
+r64|Masses of Binary Stars|双星系统=binary system,质心=center of mass,质量比=mass ratio,食双星=eclipsing binary,光谱双星=spectroscopic binary,轨道倾角=orbital inclination
+r65|Probes of the Solar Interior|太阳内部=solar interior,太阳黑子=sunspot,太阳风=solar wind,日冕=solar corona,陨石样品=meteorite sample,初始成分=initial composition
+r66|The Stellar Equation of State|状态方程=equation of state,物态方程=equation of state,理想气体=ideal gas,自由粒子=free particle,电离程度=degree of ionization,元素组成=chemical composition
+r67|Radiation Pressure|辐射压=radiation pressure,辐射能量密度=radiation energy density,光子动量=photon momentum,静止质量=rest mass,各向同性辐射=isotropic radiation
+r68|Electron Degeneracy Pressure|电子简并压=electron degeneracy pressure,泡利不相容原理=Pauli exclusion principle,费米动量=Fermi momentum,费米能=Fermi energy,简并电子气=degenerate electron gas
+r69|The Central Temperature of the Sun|太阳中心温度=solar central temperature,中心压强=central pressure,中心密度=central density,中心温度=central temperature,太阳半径=solar radius
+r70|Negative Heat Capacity of Self-Gravitating Systems|负热容=negative heat capacity,自引力系统=self-gravitating system,引力能=gravitational energy,引力收缩=gravitational contraction,内能=internal energy
+r71|Polytropic Stellar Models|多方球=polytropic sphere,多方指数=polytropic index,莱恩–埃姆登方程=Lane–Emden equation,多方模型=polytropic model,无量纲半径=dimensionless radius
+r73|Radiative Diffusion|辐射扩散=radiative diffusion,辐射输运=radiative transport,不透明度=opacity,平均自由程=mean free path,辐射通量=radiative flux
+r74|Optical Depth|光学深度=optical depth,光球=photosphere,光学厚=optically thick,光学薄=optically thin,吸收系数=absorption coefficient,散射=scattering
+r75|Radiative Transfer|辐射转移=radiative transfer,源函数=source function,比强度=specific intensity,发射系数=emission coefficient,能量守恒=conservation of energy
+r76|Criteria for Convective Instability|对流不稳定性=convective instability,绝热梯度=adiabatic gradient,辐射梯度=radiative gradient,浮力=buoyancy,分层=stratification
+r77|Convective Mixing|对流混合=convective mixing,对流核=convective core,对流超调=convective overshoot,混合时标=mixing timescale,对流区=convection zone
+r78|The Stellar Mass–Luminosity Relation|质光关系=mass–luminosity relation,恒星质量=stellar mass,恒星光度=stellar luminosity,质量光度关系=mass–luminosity relation
+r79|The Hayashi Limit on the H–R Diagram|林氏极限=Hayashi limit,对流包层=convective envelope,低温边界=cool boundary,林氏线=Hayashi line
+r80|The Gamow Peak|伽莫夫峰=Gamow peak,伽莫夫窗口=Gamow window,量子隧穿=quantum tunneling,库仑势垒=Coulomb barrier,热运动=thermal motion
+r81|Thermonuclear Reaction Rates|热核反应率=thermonuclear reaction rate,反应截面=reaction cross section,产能率=energy generation rate,反应能量=reaction energy,单位质量=per unit mass
+r82|The Proton–Proton Chain and the CNO Cycle|质子–质子链=proton–proton chain,碳氮氧循环=CNO cycle,氢燃烧=hydrogen burning,氦核=helium nucleus,主序星核心=main-sequence core
+r83|The Triple-Alpha Process|三氦反应=triple-alpha process,三氦过程=triple-alpha process,氦燃烧=helium burning,霍伊尔态=Hoyle state,碳十二=carbon-12,氧十六=oxygen-16
+r85|The Equations of Stellar Structure|恒星结构方程=equations of stellar structure,质量坐标=mass coordinate,质量连续性=mass continuity,能量输运=energy transport,温度梯度=temperature gradient
+r86|Numerical Models of Stellar Evolution|演化轨迹=evolutionary track,数值模型=numerical model,时间步长=time step,网格点=mesh point,热状态=thermal state
+r87|Gravitational Collapse of Molecular Clouds|分子云坍缩=molecular cloud collapse,自由落体时间=free-fall time,碎裂=fragmentation,原恒星=protostar,致密核=dense core
+r88|Brown Dwarfs and the Hydrogen-Burning Limit|褐矮星=brown dwarf,持续氢燃烧=sustained hydrogen burning,氢燃烧下限=hydrogen-burning limit,电子简并=electron degeneracy,氘燃烧=deuterium burning
+r89|Pre-Main-Sequence Contraction|主序前收缩=pre-main-sequence contraction,林氏轨迹=Hayashi track,赫尼耶轨迹=Henyey track,辐射核心=radiative core,主序前星=pre-main-sequence star
+r90|The Zero-Age Main Sequence|零龄主序=zero-age main sequence,主序阶段=main-sequence phase,初始质量=initial mass,表面辐射=surface radiation
+r91|Luminosity Evolution Along the Main Sequence|主序演化=main-sequence evolution,光度演化=luminosity evolution,氢聚变=hydrogen fusion,氢丰度=hydrogen abundance
+r92|The Standard Solar Model|标准太阳模型=standard solar model,太阳光度=solar luminosity,太阳年龄=solar age,太阳丰度=solar abundances,模型校准=model calibration
+r93|Helioseismology and Solar Neutrinos|日震学=helioseismology,太阳中微子=solar neutrinos,太阳振荡=solar oscillations,声速剖面=sound-speed profile,中微子通量=neutrino flux
+r95|Shell Burning in Red Giants|红巨星=red giant,壳层燃烧=shell burning,氢壳层燃烧=hydrogen shell burning,核心氢耗尽=core hydrogen exhaustion,惰性氦核=inert helium core
+r96|The Asymptotic Giant Branch and White Dwarfs|渐近巨星支=asymptotic giant branch,双壳层燃烧=double-shell burning,热脉冲=thermal pulse,碳氧核心=carbon–oxygen core,质量损失=mass loss,行星状星云=planetary nebula
+r97|The Helium Flash|氦闪=helium flash,简并核心=degenerate core,氦点火=helium ignition,解除简并=lifting of degeneracy,热核失控=thermonuclear runaway
+r99|Main-Sequence Turnoff in Star Clusters|主序转折点=main-sequence turnoff,主序转折区=turnoff region,星团年龄=cluster age,转折质量=turnoff mass
+r100|Isochrone Fitting|等龄线拟合=isochrone fitting,等龄线=isochrone,颜色星等图=color–magnitude diagram,双星比例=binary fraction,差异红化=differential reddening
+r101|Star Counts and Evolutionary Rates|星数统计=star counts,演化速率=evolutionary rate,演化阶段=evolutionary phase,同龄星团=coeval star cluster,演化通量=evolutionary flux
+r103|Successive Burning Shells in Massive Stars|分层燃烧=shell burning in successive layers,铁核=iron core,硅燃烧=silicon burning,碳燃烧=carbon burning,氧燃烧=oxygen burning,洋葱层结构=onion-shell structure
+r104|Core-Collapse Supernovae|核心坍缩超新星=core-collapse supernova,核心坍缩=core collapse,激波=shock wave,核心反弹=core bounce,激波复苏=shock revival,原中子星=proto-neutron star
+r105|Supernova Light Curves and Radioactive Isotopes|光变曲线=light curve,放射性衰变=radioactive decay,不稳定原子核=unstable nucleus,激波暴露=shock breakout,镍五十六=nickel-56,钴五十六=cobalt-56
+r106|Slow and Rapid Neutron Capture|慢中子俘获=slow neutron capture,快中子俘获=rapid neutron capture,贝塔衰变=beta decay,中子俘获=neutron capture,重元素=heavy elements
+r107|Observational Evidence for Nucleosynthesis|元素合成=nucleosynthesis,核合成=nucleosynthesis,放射性元素=radioactive element,丰度模式=abundance pattern,物质混合=material mixing
+r108|The White Dwarf Mass–Radius Relation|质量半径关系=mass–radius relation,白矮星半径=white dwarf radius,冷白矮星=cold white dwarf,相对论性简并=relativistic degeneracy
+r109|Identifying Compact Objects|致密天体=compact object,中子星=neutron star,脉冲星=pulsar,恒星级黑洞=stellar-mass black hole,吸积辐射=accretion-powered radiation
+r111|Star Cluster Distances and Ages|星团距离=cluster distance,主序拟合=main-sequence fitting,红化=reddening,年龄估计=age estimate,星团成员=cluster member
+r112|Composite Stellar Populations|混合恒星族=composite stellar population,简单恒星族=simple stellar population,光度占比=luminosity fraction,质量占比=mass fraction,星族合成=stellar population synthesis
+r113|Gas Stripping and Galaxy Colors|气体剥离=gas stripping,冷气体=cold gas,远紫外光=far-ultraviolet light,可见光颜色=optical color,氢发射线=hydrogen emission line
+r114|The Age–Metallicity Degeneracy|年龄与金属丰度简并=age–metallicity degeneracy,金属丰度梯度=metallicity gradient,吸收线强度=absorption line strength,年龄梯度=age gradient
+zgeo|The Spacetime Metric|时空度规=spacetime metric,固有时=proper time,光锥=light cone,号差=metric signature,时空间隔=spacetime interval
+zchris|Christoffel Symbols|克里斯托费尔符号=Christoffel symbols,联络系数=connection coefficients,度规相容=metric compatibility,无挠=torsion-free,平行移动=parallel transport
+zgeodesic|Geodesics and Free Fall|自由落体=free fall,试验粒子=test particle,四速度=four-velocity,类时世界线=timelike worldline,仿射参数=affine parameter,测地线方程=geodesic equation
+zcurve|Riemann Curvature and Tidal Effects|黎曼曲率=Riemann curvature,潮汐效应=tidal effect,里奇张量=Ricci tensor,相对加速度=relative acceleration,测地线偏离=geodesic deviation
+zein|Einstein's Field Equations|爱因斯坦场方程=Einstein field equations,爱因斯坦张量=Einstein tensor,能量动量张量=stress–energy tensor,宇宙学常数=cosmological constant,弱场极限=weak-field limit
+zsch|Schwarzschild Black Holes|史瓦西黑洞=Schwarzschild black hole,史瓦西半径=Schwarzschild radius,视界半径=horizon radius,坐标时间=coordinate time,最内稳定圆轨道=innermost stable circular orbit
+zlight|Gravitational Deflection and Time Delay|零测地线=null geodesic,撞击参数=impact parameter,偏折角=deflection angle,夏皮罗延迟=Shapiro delay,引力偏折=gravitational deflection
+zgravred|Gravitational Redshift|引力红移=gravitational redshift,引力势差=gravitational potential difference,静态引力场=static gravitational field,静止观察者=static observer
+zhawk|Black Hole Temperature and Entropy|霍金温度=Hawking temperature,黑洞熵=black hole entropy,视界面积=horizon area,霍金辐射=Hawking radiation,弯曲时空=curved spacetime
+zgw|Gravitational Waves and Strain|引力波=gravitational wave,度规扰动=metric perturbation,干涉仪=interferometer,无量纲应变=dimensionless strain,应变=strain
+zscale|The Cosmic Scale Factor|尺度因子=scale factor,共动间距=comoving separation,宇宙时=cosmic time,空间距离=spatial distance,共动坐标=comoving coordinates
+zflrw|The Friedmann–Lemaître–Robertson–Walker Metric|空间曲率=spatial curvature,均匀性=homogeneity,各向同性=isotropy,背景时空=background spacetime,径向光路=radial light path
+zred|Cosmological Redshift|宇宙学红移=cosmological redshift,星系本动=peculiar motion of a galaxy,观测波长=observed wavelength,静止波长=rest wavelength
+zhub|The Hubble Parameter|哈勃参数=Hubble parameter,哈勃常数=Hubble constant,膨胀率=expansion rate,退行速度=recession velocity
+zfried|The Friedmann Equations|弗里德曼方程=Friedmann equations,宇宙学常数=cosmological constant,理想流体=perfect fluid,能量密度=energy density
+zomega|Critical Density and Spatial Curvature|临界密度=critical density,质量密度=mass density,密度参数=density parameter,平直宇宙=flat universe,曲率项=curvature term
+zage|Lookback Time and Cosmic Age|回望时间=lookback time,宇宙年龄=age of the universe,共动距离=comoving distance,哈勃时间=Hubble time
+zdist|Cosmological Distances|光度距离=luminosity distance,角直径距离=angular diameter distance,角径=angular diameter,距离对偶关系=distance duality relation
+zhorizon|Particle and Event Horizons|粒子视界=particle horizon,事件视界=event horizon,哈勃长度=Hubble length,因果边界=causal boundary
+zcool|Dilution of Matter and Radiation|数密度=number density,辐射能量密度=radiation energy density,熵注入=entropy injection,黑体谱=blackbody spectrum
+zde|Dark Energy and Accelerated Expansion|暗能量=dark energy,加速膨胀=accelerated expansion,真空能=vacuum energy,状态方程参数=equation-of-state parameter,负压=negative pressure
+zfreeze|Reaction Freeze-Out and Decoupling|反应冻结=reaction freeze-out,退耦=decoupling,反应率=reaction rate,散射率=scattering rate,热平衡=thermal equilibrium
+zbbn|Big Bang Nucleosynthesis|原初核合成=Big Bang nucleosynthesis,氘丰度=deuterium abundance,中子质子比=neutron-to-proton ratio,重子密度=baryon density,锂七=lithium-7
+zcmb|Cosmic Microwave Background|宇宙微波背景=cosmic microwave background,最后散射=last scattering,宇宙复合=cosmological recombination,温度各向异性=temperature anisotropy,平均自由程=mean free path
+zsound|The Sound Horizon|声视界=sound horizon,共动声视界=comoving sound horizon,紧耦合=tight coupling,重子拖曳=baryon drag,声速=sound speed
+zbao|Baryon Acoustic Oscillations|重子声学振荡=baryon acoustic oscillations,特征尺度=characteristic scale,标准尺=standard ruler,径向红移差=radial redshift separation,拖曳末期=drag epoch
+zinflate|Cosmic Inflation|宇宙暴胀=cosmic inflation,共动哈勃长度=comoving Hubble radius,量子涨落=quantum fluctuations,原初谱=primordial spectrum,共动波长=comoving wavelength
+zpower|The Matter Density Power Spectrum|密度功率谱=density power spectrum,二点关联函数=two-point correlation function,窗口函数=window function,抽样噪声=sampling noise,示踪体偏差=tracer bias
+zgrow|Linear Growth of Density Perturbations|密度反差=density contrast,线性增长因子=linear growth factor,增长率=growth rate,膨胀背景=expanding background,冷物质=cold matter
+zjeans|Jeans Instability|金斯不稳定性=Jeans instability,金斯长度=Jeans length,临界波数=critical wavenumber,引力不稳定性=gravitational instability
+zdark|Evidence for Dark Matter|暗物质=dark matter,引力质量=gravitational mass,透镜偏折=lensing deflection,普通物质=ordinary matter,结构增长=growth of structure
+zqg|Characteristic Scales of Quantum Gravity|量子引力=quantum gravity,普朗克长度=Planck length,普朗克质量=Planck mass,低能展开=low-energy expansion,强曲率=strong curvature
+aeq|Hydrostatic Equilibrium in Stars|流体静力平衡=hydrostatic equilibrium,压强梯度=pressure gradient,质量连续性=mass continuity,物态方程=equation of state,能量输运=energy transport
+alim|The Chandrasekhar Limit|钱德拉塞卡极限=Chandrasekhar limit,超相对论简并=ultrarelativistic degeneracy,质量上限=upper mass limit,电子丰度=electron fraction
+fx1_1|Luminosity and the Inverse-Square Law for Flux|光度=luminosity,流量=flux,平方反比定律=inverse-square law,各向同性辐射=isotropic radiation
+fx1_3|Temperature Dependence of Balmer Lines|巴耳末线=Balmer lines,第二能级=second energy level,能级布居=level population,中性氢=neutral hydrogen,电离=ionization
+fx3_2|Color Indices and Flux Ratios|颜色指数=color index,流量比=flux ratio,滤光片=filter,测光零点=photometric zero point
+fx5_2|Surface Brightness and Integrated Magnitude|积分星等=integrated magnitude,角面积=angular area,每平方角秒=per square arcsecond,面亮度=surface brightness
+fx6_2|Distance Bias from Peculiar Velocities|本动速度=peculiar velocity,哈勃流=Hubble flow,退行分量=recessional component,距离偏差=distance bias
+fx7_1|The Deuterium Bottleneck|氘瓶颈=deuterium bottleneck,氘结合能=deuterium binding energy,光致解离=photodissociation,氘核=deuteron,重子=baryon
+fx9_1|Trigonometric Parallax and Distance|三角视差=trigonometric parallax,视差零点=parallax zero point,毫角秒=milliarcsecond,秒差距=parsec,信噪比=signal-to-noise ratio
+fx9_2|Accessible-Volume Weighting|可见体积=accessible volume,最大可见体积=maximum accessible volume,通量限=flux limit,体积加权=volume weighting
+fx10_1|Proper Motion and Tangential Velocity|自行=proper motion,切向速度=tangential velocity,角秒=arcsecond,横向运动=transverse motion
+fx12_2|The Tangent-Point Method in the Milky Way|切点法=tangent-point method,太阳银心距=Sun–Galactic center distance,银心距=Galactocentric radius,银面=Galactic plane,终端速度=terminal velocity
+fx13_3|Inferring Galactic Rotation from the Oort Constants|奥尔特常数=Oort constants,局部角速度=local angular velocity,旋转曲线斜率=rotation curve slope,银经=Galactic longitude
+fx15_2|Newton's Shell Theorem|球壳定理=shell theorem,薄球壳=thin spherical shell,引力势=gravitational potential,球对称质量分布=spherically symmetric mass distribution
+fx15_3|Escape Speed and Exterior Mass|逃逸速度=escape speed,外部质量=exterior mass,势阱=potential well,圆速度=circular speed
+fx16_1|Measurement Errors in Velocity Dispersion|观测弥散=observed dispersion,内禀弥散=intrinsic dispersion,测量误差=measurement error,成员混杂=membership contamination
+fx17_2|The Two-Body Relaxation Time|双体弛豫时间=two-body relaxation time,偏转角=deflection angle,小角散射=small-angle scattering,均方根=root mean square
+fx18_1|Guiding-Center Radius|导引中心半径=guiding-center radius,导引半径=guiding radius,比角动量=specific angular momentum,平坦旋转曲线=flat rotation curve
+fx19_2|The Collisionless Boltzmann Equation|无碰撞玻尔兹曼方程=collisionless Boltzmann equation,相流=phase flow,细粒度相空间密度=fine-grained phase-space density,空间密度=spatial density
+fx21_3|Zero Point of the Period–Luminosity Relation|周光关系零点=period–luminosity zero point,标准烛光=standard candle,绝对星等=absolute magnitude,距离模数=distance modulus
+fx22_2|Tidal Radius|潮汐半径=tidal radius,雅可比半径=Jacobi radius,点质量=point mass,宿主星系=host galaxy,卫星质量=satellite mass
+fx24_2|Angular Momentum and Dissipative Disk Formation|轨道角动量=orbital angular momentum,比角动量=specific angular momentum,耗散成盘=dissipative disk formation,切向动能=tangential kinetic energy
+fx25_1|Chemical Evolution in a Closed Box|封闭盒模型=closed-box model,瞬时回收近似=instantaneous recycling approximation,有效产额=effective yield,气体比例=gas fraction,金属丰度=metallicity
+fx27_3|Transverse Velocity and Pericenter Distance|横向速度=transverse velocity,近心距离=pericenter distance,近心点=pericenter,接近速度=approach speed
+fx28_3|Systematic Errors in Sky Subtraction|天空背景=sky background,天光扣除=sky subtraction,系统误差=systematic error,曝光时间=exposure time
+fx29_2|Exponential Disk Scale Length|指数盘标长=exponential disk scale length,中心面亮度=central surface brightness,径向剖面=radial profile,标长=scale length
+fx30_1|Interferometric Baselines and Angular Resolution|投影基线=projected baseline,干涉基线=interferometric baseline,角分辨率=angular resolution,点扩散函数=point spread function,基线采样=baseline sampling
+fx31_1|Inclination Corrections and Dynamical Mass|倾角改正=inclination correction,盘倾角=disk inclination,视向转速=line-of-sight rotation speed,主轴=major axis,动力学质量=dynamical mass
+fx33_1|The Spiral-Arm Winding Timescale|缠绕时间=winding timescale,缠绕问题=winding problem,相位差=phase difference,角速度差=angular velocity difference
+fx34_3|Local Axisymmetric Stability of Disks|轴对称稳定性=axisymmetric stability,图姆雷参数=Toomre parameter,极薄盘=razor-thin disk,单组分模型=single-component model,面密度=surface density
+fx37_1|Effective Radius|有效半径=effective radius,半光半径=half-light radius,质光比=mass-to-light ratio,投影总光度=total projected luminosity
+fx38_3|The Fundamental Plane of Elliptical Galaxies|基本平面=fundamental plane,同源性=structural homology,平均面亮度=mean surface brightness,质光比=mass-to-light ratio,中心速度弥散=central velocity dispersion
+fx39_2|Elemental Abundances and Formation Timescales|镁铁比=magnesium-to-iron ratio,形成时标=formation timescale,初始质量函数=initial mass function,核合成通道=nucleosynthesis channel,产额模型=yield model
+fx41_2|Dynamical Friction|动力摩擦=dynamical friction,引力尾迹=gravitational wake,背景粒子=background particle,轨道能量=orbital energy
+fx42_2|Virial Temperature of Galaxy Clusters|维里温度=virial temperature,速度尺度=velocity scale,维里平衡=virial equilibrium,热气体=hot gas
+fx43_2|Ram-Pressure Stripping|冲压剥离=ram-pressure stripping,冲压=ram pressure,团内气体=intracluster gas,回复力=restoring force
+fx44_1|Einstein Rings|爱因斯坦环=Einstein ring,爱因斯坦角半径=angular Einstein radius,点透镜=point lens,透镜方程=lens equation,撞击参数=impact parameter
+fx44_3|Shape Noise in Weak Lensing|形状噪声=shape noise,内禀对齐=intrinsic alignment,背景星系=background galaxy,引力剪切=gravitational shear,标准误差=standard error
+fx45_2|Fingers of God in Redshift Space|指状结构=Fingers of God,红移空间=redshift space,视线方向=line-of-sight direction,速度弥散=velocity dispersion,哈勃流=Hubble flow
+fx45_3|The Galaxy Two-Point Correlation Function|二点关联函数=two-point correlation function,配对数=pair count,随机目录=random catalog,随机样本=random sample,选择函数=selection function
+fx47_3|Photometric K-Corrections|K 改正=K-correction,静止波段=rest-frame passband,滤光片响应=filter response,光谱能量分布=spectral energy distribution
+fx48_3|The Angular Acoustic Scale|声学角尺度=angular acoustic scale,横向共动距离=transverse comoving distance,声视界=sound horizon,首峰=first peak,相移=phase shift
+fx49_3|Tidal Torques and Angular Momentum|潮汐力矩=tidal torque,潮汐张量=tidal tensor,惯量主轴=principal axis of inertia,净力矩=net torque,非对角项=off-diagonal term
+fx50_2|Dark Matter Potential Wells|暗物质势阱=dark matter potential well,光子重子耦合=photon–baryon coupling,冷暗物质=cold dark matter,增长速率=growth rate
+fx52_1|Variability and Causal Limits on Source Size|因果尺寸=causal size,光行时=light travel time,源系时间=source-frame time,喷流增强=jet boosting,源尺度=source size
+fx53_3|Lower Mass Bounds from the Eddington Limit|各向同性光度=isotropic luminosity,爱丁顿极限=Eddington limit,电子散射=electron scattering,太阳质量=solar mass,束射=beaming
+fx55_1|Light-Travel Delays and Apparent Superluminal Motion|到达时差=arrival-time difference,表观横向速度=apparent transverse speed,视线夹角=viewing angle,路程差=path length difference
+fx56_1|Absorption-Line Redshifts|吸收线红移=absorption-line redshift,莱曼 α 线=Lyman-alpha line,吸收体=absorber,静止波长=rest wavelength,谱线识别=line identification
+fx59_2|The Kelvin–Helmholtz Timescale|开尔文–亥姆霍兹时标=Kelvin–Helmholtz timescale,热时标=thermal timescale,引力收缩=gravitational contraction,引力势能=gravitational potential energy
+fx61_3|Color Excess and Extinction|色余=color excess,总选择消光比=total-to-selective extinction ratio,消光曲线=extinction curve,距离模数=distance modulus
+fx62_3|Zeeman Splitting and Magnetic Fields|塞曼分裂=Zeeman splitting,塞曼效应=Zeeman effect,朗德因子=Landé factor,塞曼频移=Zeeman shift,角动量耦合=angular momentum coupling
+fx63_2|Inferring Stellar Radius from Luminosity and Temperature|恒星半径=stellar radius,太阳半径=solar radius,有效温度=effective temperature,斯特藩–玻尔兹曼定律=Stefan–Boltzmann law
+fx64_2|The Binary Mass Function|单线光谱双星=single-lined spectroscopic binary,质量函数=mass function,伴星质量=companion mass,主星质量=primary mass,边缘朝向=edge-on orientation
+fx66_2|Mean Molecular Weight|平均分子量=mean molecular weight,完全电离=fully ionized,质子质量=proton mass,自由粒子=free particle
+fx68_2|The Criterion for Electron Degeneracy|简并判据=degeneracy criterion,电子数密度=electron number density,费米温度=Fermi temperature,非相对论=nonrelativistic
+fx71_2|Atmospheric Pressure Scale Height|压强标高=pressure scale height,局部等温=locally isothermal,重力加速度=gravitational acceleration,等温大气=isothermal atmosphere
+fx73_1|Photon Random Walks|随机游走=random walk,平均自由程=mean free path,扩散时间=diffusion time,光子扩散=photon diffusion
+fx74_2|The Photosphere and Optical Depth|光球=photosphere,光学深度=optical depth,透射率=transmittance,吸收介质=absorbing medium,本地发射=local emission
+fx76_1|The Schwarzschild Criterion for Convection|施瓦西判据=Schwarzschild criterion,施瓦西对流判据=Schwarzschild criterion for convection,绝热温度梯度=adiabatic temperature gradient,气团=fluid parcel,浮力=buoyancy
+fx77_2|The Mixing-Length Approximation|混合长度=mixing length,混合长度理论=mixing-length theory,混合时间=mixing time,扩散系数=diffusion coefficient
+fx82_1|The Proton–Proton Chain|质子–质子链=proton–proton chain,电子中微子=electron neutrino,氦四核=helium-4 nucleus,弱相互作用=weak interaction
+fx82_2|The Catalytic CNO Cycle|碳氮氧循环=CNO cycle,催化剂=catalyst,净反应=net reaction,分支泄漏=branch leakage
+fx83_1|The Beryllium-8 Bottleneck|铍八=beryllium-8,三氦过程=triple-alpha process,氦核=helium nucleus,单位体积反应率=reaction rate per unit volume
+fx85_3|Boundary Conditions in Stellar Models|边界条件=boundary conditions,表面条件=surface boundary conditions,包围质量=enclosed mass,单位质量产能=energy generation per unit mass
+fx86_2|The Shooting Method for Stellar Structure|打靶法=shooting method,表面残差=surface residual,括区间法=bracketing method,松弛法=relaxation method,牛顿步=Newton step
+fx87_2|Jeans Mass|金斯质量=Jeans mass,等温气体=isothermal gas,金斯长度=Jeans length,声速=sound speed
+fx93_1|Helioseismic Inference of the Solar Sound Speed|声速反演=sound-speed inversion,日震学=helioseismology,第一绝热指数=first adiabatic exponent,平均分子量=mean molecular weight
+fx99_3|Turnoff Mass and Cluster Age|转折质量=turnoff mass,质光关系=mass–luminosity relation,星团年龄=cluster age,等龄线=isochrone
+fx100_2|The Equal-Mass Binary Sequence|等质量双星=equal-mass binary,未分辨双星=unresolved binary,双星序列=binary sequence,总流量=total flux
+fx104_1|Electron Capture and Core Instability|电子俘获=electron capture,电子分数=electron fraction,相对论简并=relativistic degeneracy,强相互作用=strong interaction
+fx106_2|Competition Between Neutron Capture and Beta Decay|中子俘获=neutron capture,β 衰变=beta decay,衰变平均寿命=mean decay lifetime,俘获截面=capture cross section
+fx109_3|Lower Mass Limits for Compact Companions|致密伴星=compact companion,暗伴星=unseen companion,质量下限=lower mass limit,未分辨多星=unresolved multiple system
+fx114_2|Joint Inference of Age and Metallicity|谱线指标=spectral line index,响应向量=response vector,联合反演=joint inversion,矩阵缺秩=rank deficiency,信噪比=signal-to-noise ratio
