@@ -1,0 +1,5 @@
+breheat|暴胀后的再加热机制|https://arxiv.org/abs/hep-th/9405187
+bnudec|粒子数据组·大爆炸宇宙学与粒子退耦|https://pdg.lbl.gov/2024/reviews/rpp2024-rev-bbang-cosmology.pdf
+bfree|大质量中微子与宇宙结构|https://arxiv.org/abs/astro-ph/0603494
+bdirect|粒子数据组·暗物质候选与观测|https://pdg.lbl.gov/2024/reviews/rpp2024-rev-dark-matter.pdf
+bgzk|粒子数据组·宇宙射线与多信使|https://pdg.lbl.gov/2024/reviews/rpp2024-rev-cosmic-rays.pdf

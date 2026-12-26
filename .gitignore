@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+*.log
+.env*
+qa/
+*学习进度*.json
+*.local.*
+progress.json

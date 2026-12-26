@@ -1,0 +1,17 @@
+{
+  "name": "math-physics-atlas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "可离线使用的数学与现代物理交互知识网络",
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node build.cjs --check"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "katex": "0.16.47",
+    "marked": "17.0.5"
+  }
+}
