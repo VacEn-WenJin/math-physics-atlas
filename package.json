@@ -1,6 +1,6 @@
 {
   "name": "math-physics-atlas",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "private": true,
   "description": "可离线使用的数学与现代物理交互知识网络",
   "scripts": {

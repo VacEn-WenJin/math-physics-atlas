@@ -118,7 +118,24 @@ for(let n of data){
 for(let [k,s] of Object.entries(table)){verify(k,s.en.body);verify(k+' title',s.en.name)}
 for(let [i,l] of labs.entries())for(let k of ['title','hist','derive','calc','cite'])verify(i+' '+k,l.en[k]);
 if(noTranslation.length&&!process.argv.includes('--draft'))throw Error(noTranslation.slice(0,20).join(' / '));
-let out=read('frame.html').replace('/*CSS*/',()=>style+'\n'+read('atlas.css')).replace('/*DATA*/',()=>'const TRANSLATIONS='+embed(prep)+',LABS='+embed(labs)+',DATA='+embed(data)+',BOOK='+embed(book)+',SECTIONS='+embed(table)+',STATS='+embed(stats)+';\n').replace('/*CODE*/',()=>read('map.js')+'\n'+read('atlas.js')+'\n'+read('context.js')+'\n'+read('reader-v2.js'));
+// Check both languages at the ends, default and several interior settings.
+const figFiles=fs.readdirSync('diagrams').filter(k=>k.endsWith('.js')&&!['engine.js','view.js'].includes(k)).sort();
+const figScripts=['engine.js',...figFiles].map(k=>read('diagrams/'+k)).join('\n;\n');
+const {figBank,figAt,chartSVG}=require('node:vm').runInNewContext(figScripts+'\n;({figBank,figAt,chartSVG})');
+for(const f of figBank){
+ for(let key of f.ids)if(!by.has(key))throw Error('Unknown concept '+key+' in '+f.id);
+ const [lo,hi,step,def]=f.range;
+ for(let value of new Set([lo,def,hi,...[.2,.4,.6,.8].map(u=>lo+Math.floor((hi-lo)*u/step)*step)])){
+  for(let lang of [0,1]){
+   let result=chartSVG(f,value,lang);
+   if(!result.reading||!result.svg.includes('viewBox')||/<script|<foreignObject|<image\b|\bonload=/i.test(result.svg))throw Error(f.id+' unsafe or empty figure');
+   if(lang===1&&/[\u3400-\u9fff]/.test(result.svg+f.control[1]))throw Error(f.id+' missing English labels');
+  }
+ }
+}
+stats.figures=figBank.length;stats.illustrated=figAt.size;
+console.log('Diagrams:',stats.figures,'directly attached to',stats.illustrated,'concepts');
+let out=read('frame.html').replace('/*CSS*/',()=>style+'\n'+read('atlas.css')+'\n'+read('diagrams/view.css')).replace('/*DATA*/',()=>'const TRANSLATIONS='+embed(prep)+',LABS='+embed(labs)+',DATA='+embed(data)+',BOOK='+embed(book)+',SECTIONS='+embed(table)+',STATS='+embed(stats)+';\n').replace('/*CODE*/',()=>read('map.js')+'\n'+read('atlas.js')+'\n'+read('context.js')+'\n'+figScripts+'\n;\n'+read('diagrams/view.js')+'\n'+read('reader-v2.js'));
 
 for(let x of data){
  if(!x.en.name||!x.en.text||!x.en.q[1]||!x.labs.length)throw Error('Missing bilingual content '+x.id);

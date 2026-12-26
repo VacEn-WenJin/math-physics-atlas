@@ -50,7 +50,7 @@ function studyText(n){
  const extra=ids.slice(1).filter(k=>+k.split('.')[0]>50&&+k.split('.')[0]<54&&!k.startsWith('r'));
  let linked=extra.map(k=>'<section class="sectionHead"><span class="unit">'+say('历史与实验','History & experiments')+' · '+k+'</span><h2>'+SECTIONS[k].name+'</h2>'+SECTIONS[k].body+'</section>').join('');
  return '<div id="at-study" class="prose">'+
- '<p class="topicIntro">'+n.text+'</p>'+(n.id==='zred'?spectrum():'')+
+ '<p class="topicIntro">'+n.text+'</p>'+(figAt.has(n.id)?'<div id="at-figure"></div>':'')+(n.id==='zred'?spectrum():'')+
  '<div id="at-case">'+historyLink(n)+caseStudies(n)+'</div><section id="at-source" class="sectionHead"><span class="unit">'+(astro?say('星系与恒星 · 问答 ','Stars & galaxies · ')+first.slice(1):say('关联讲义 · ','Lecture · ')+first)+'</span><h2>'+h.name+'</h2>'+h.body+'</section>'+linked+
  '<div id="at-test" class="sectionHead"><span class="unit">'+say('自测与复算','Check your understanding')+'</span><div class="qbox">'+n.q[0]+'<details><summary>'+say('查看解答','Reveal solution')+'</summary><p>'+n.q[1]+'</p></details></div></div></div>'
 }
@@ -65,10 +65,10 @@ function panel(preserve=false){
  d.innerHTML=goalbox()+'<div class="row"><div class="bread">'+button('domain',dot(n.color)+n.dn.name,String(n.d))+'<span class="muted">/</span>'+button('browseGroup',n.g,n.id)+'</div><div class="end row">'+icb('star',fav?'saved':'save',fav?say('取消收藏','Remove bookmark'):say('收藏知识点','Bookmark'),active,'flag '+(fav?'on':''))+icb('closepanel','side',say('收起详情','Hide reading pane'))+'</div></div>'+
  '<h1 class="name">'+esc(n.name)+(!EN?'<small lang="en">（'+esc(n.en.name)+'）</small>':'')+'</h1>'+crossHtml+mark+
  '<div class="pathbar"><span class="'+(!left?'ready':'')+'">'+(left?say('还需补足 '+left+' 项前置',left+' prerequisites remaining'):n.pre.length?say('前置已齐','Prerequisites complete'):say('可直接开始','Ready to start'))+'</span>'+button('jump',say('查看关系','Connections')+icon('right',13),'links')+'</div>'+
- '<div class="sticky">'+jump('study',say('导读','Overview'))+(n.labs?.length?jump('case',say('推导与计算','Derivation')):'')+jump('source',say('讲义','Lecture'))+jump('test',say('自测','Quiz'))+button('path',icon('path',15)+say('学习路径','Study path'),active,'navpath')+'</div>'+
+ '<div class="sticky">'+jump('study',say('导读','Overview'))+(figAt.has(n.id)?jump('figure',say('图解','Figure')):'')+(n.labs?.length?jump('case',say('推导与计算','Derivation')):'')+jump('source',say('讲义','Lecture'))+jump('test',say('自测','Quiz'))+button('path',icon('path',15)+say('学习路径','Study path'),active,'navpath')+'</div>'+
  studyText(n)+signal(n)+block(say('精读原节与参考资料','Full sections & references'),refList(n))+'<p class="note" style="margin-top:18px">'+say('中文术语在本页首次出现时附英文。英文为辅助译文，涉及符号定义请对照同一节点的中文原文。','Machine-assisted translation with a curated glossary. Check the Chinese source at this node for notation and wording.')+'</p>';
  if(!EN)gloss($('#at-study'),new Set([n.name]));
- if(preserve&&answerOpen)$('.qbox details').open=true;updateRed();addCalculator(n);mountLabs(n.refs[0],$('#at-source'));d.scrollTop=preserve?old:0;refresh();uiEN(d)
+ if(preserve&&answerOpen)$('.qbox details').open=true;showNodeDiagram(n);updateRed();addCalculator(n);mountLabs(n.refs[0],$('#at-source'));d.scrollTop=preserve?old:0;refresh();uiEN(d)
 }
 function englishLab(box,id,knob){
  const m={'09':['Pluck point and harmonics','The plucked shape and the first nine harmonic amplitudes. Move the pluck point along a string of unit length.','Fraction from the left end'],'16':['Equilibrium branches','Zero external field, unit quartic coefficient. The markers show the minima of the free energy.','Quadratic coefficient r'],'35':['Probe count and precision','At fixed total budget, the gain over noiseless independent probes is √N ηᴺ. Compare integer group sizes.','Single-probe coherence η'],'36':['Changing the neutrino baseline','Two-flavour vacuum model with mass-squared splitting 0.0025 eV² and amplitude 0.8. The vertical line marks the first maximum.','Baseline L (km)']}[id];
@@ -80,7 +80,7 @@ function englishLab(box,id,knob){
  box.querySelector('output').textContent=out
 }
 function switchLang(en,initial=false){
- let d=$('#detail'),ratio=d.scrollTop/Math.max(1,d.scrollHeight-d.clientHeight),current=$$('.sticky~[id],#at-case,#at-source,#at-test,#at-links').filter(k=>k.offsetTop<=d.scrollTop+68).at(-1),diff=current?d.scrollTop-current.offsetTop:0;
+ let d=$('#detail'),ratio=d.scrollTop/Math.max(1,d.scrollHeight-d.clientHeight),current=$$('.sticky~[id],#at-figure,#at-case,#at-source,#at-test,#at-links').filter(k=>k.offsetTop<=d.scrollTop+68).at(-1),diff=current?d.scrollTop-current.offsetTop:0;
  EN=en;document.documentElement.lang=EN?'en':'zh-CN';document.title=say('数理星图 · 数学与现代物理','Math & Physics Atlas');
  if(!initial)try{localStorage.setItem('atlas.language',en?'en':'zh')}catch(e){}
  for(let n of DATA)Object.assign(n,EN?n.en:n.cn);
@@ -92,7 +92,7 @@ function switchLang(en,initial=false){
  $$('#langs button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.id===(EN?'en':'zh'))));
  $('#brand span').textContent=say('数理星图','Math Atlas');$('#search').placeholder=mobile()?say('搜索知识点','Search'):say('搜索中英文知识点或公式','Search concepts in either language');
  $('#allMode').textContent=say('全图','Map');$('#nearMode').textContent=say('局部关系','Local');$('#custom .tool span').textContent=say('布局','Layout');
- $('#top [data-act=library] span').textContent=say('资料库','Library');$('#top [data-act=records] span').textContent=say('学习记录','Progress');
+ $('#galleryBtn span').textContent=say('图解','Figures');$('#galleryBtn').setAttribute('aria-label',say('图解目录','Figure gallery'));$('#top [data-act=library] span').textContent=say('资料库','Library');$('#top [data-act=records] span').textContent=say('学习记录','Progress');
  $('#arrange h3').textContent=say('调整知识云','Map layout');let opts=$$('#arrange .row span');opts[0].textContent=say('内容相似','Similarity');opts[1].textContent=say('前置关系','Prerequisites');opts[2].textContent=say('作用半径','Radius');
  $('#arrange label').lastChild.textContent=say('拖动节点与邻域','Move neighbourhoods');$('#warpNote').textContent=say('开启后拖动圆点调整形状，拖动空白处仍可平移。','Drag a node to reshape the cloud. Drag empty space to pan.');
  $('[data-act=unwarp]').textContent=say('撤销拖动','Undo move');$('[data-act=resetLayout]').textContent=say('还原布局','Restore');

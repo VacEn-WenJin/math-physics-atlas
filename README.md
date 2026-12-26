@@ -1,10 +1,20 @@
 # 数理星图 · Math & Physics Atlas
 
-[下载离线版 · Download the offline atlas](https://github.com/VacEn-WenJin/math-physics-atlas/raw/refs/heads/main/index.html)　|　[English guide](#english-guide)
+[直接下载 HTML · Offline HTML](https://github.com/VacEn-WenJin/math-physics-atlas/releases/latest/download/Math-Physics-Atlas.html)　|　[压缩包 · ZIP](https://github.com/VacEn-WenJin/math-physics-atlas/releases/latest/download/Math-Physics-Atlas.zip)　|　[版本说明 · Releases](https://github.com/VacEn-WenJin/math-physics-atlas/releases/latest)　|　[English guide](#english-guide)
 
-先选一个想弄懂的问题。沿箭头补上前置条件，或沿双向连线看同一数学结构怎样出现在不同物理系统里。下载并用浏览器打开 `index.html`，不需要登录、开发服务器或在线翻译。点外部文献链接时才会访问网络。
+先选一个想弄懂的问题。沿箭头补上前置条件，或沿双向连线看同一数学结构怎样出现在不同物理系统里。在 Releases 的 Assets 中下载 `Math-Physics-Atlas.html`，直接用浏览器打开。压缩包中是同一个文件，解压后即可使用，不需要登录、开发服务器或在线翻译。点外部文献链接时才会访问网络。
 
-![从宇宙学红移进入双语知识网络](preview.png)
+![数理星图中的向量投影图解](preview.png)
+
+## 交互图解
+
+点击顶部「图解」进入目录，按中英文名称搜索或按领域筛选。131 幅交互图直接关联 716 个知识点。进入知识点后，滑动参数可以同时观察图形、数值和解释的变化。若一个知识点有多幅图，用图上方的数字切换。
+
+- **内积、正交与投影**　把夹角从锐角拖到钝角，观察投影变号与垂直残差。
+- **开普勒轨道**　改变偏心率，比较相等时间内扫过的两块面积。
+- **宇宙学距离**　改变红移，对照同一源的共动距离、角直径距离和光度距离。
+
+点图可放大，左右键可以翻图，再点下方知识点返回相应讲解。浏览器位置改变时可能要重新导入进度。更新前请先在「学习记录」中导出 JSON 备份。
 
 ## 怎样学习
 
@@ -34,7 +44,6 @@
 
 - 「布局」滑杆调整内容相似度和前置边的相对影响。开启「拖动节点与邻域」，拖动一个点会按高斯衰减带动附近节点。作用半径、撤销和还原均可使用。调整布局不更改学术连线。
 - 节点位置与学科配色分开计算。颜色沿 OKLCH 色轮按细分方向和邻接关系偏移，跨领域连线在端点颜色之间过渡。领域目录用来筛选和查找。
-- 设计借鉴 [StarGO 的近邻思想](https://arxiv.org/abs/1806.06341)、[StarGO Universal Kit Workflow 的网格训练](https://github.com/VacEn-WenJin/StarGO-Universal-Kit-Workflow/blob/main/src/sukw/field.py) 和 [ISAPC 星系团图的连续量着色](https://github.com/VacEn-WenJin/ISAPC/blob/main/create_virgo_cluster_map_with_vectors.py)。本图使用图嵌入，未训练固定神经元网格，也没有载入恒星目录数据。
 
 ## 内容与来源
 
@@ -43,6 +52,8 @@
 历史与专题附有论文和课程链接。校读和延伸资料见第 49、54 章。天文问答所标页码对应 Sparke 与 Gallagher 的 *Galaxies in the Universe: An Introduction* 第 2 版，及 J. Christensen-Dalsgaard 的 *Lecture Notes on Stellar Structure and Evolution* 第 6 版。图解按讲义内容绘制，英文图解使用对应的英文坐标和说明。公式用 [KaTeX](https://katex.org/) 排版，[许可说明](KATEX-LICENSE.txt)随附。Markdown 使用 [Marked](https://marked.js.org/) 解析。
 
 ## English guide
+
+Download **Math-Physics-Atlas.html** from the [latest release](https://github.com/VacEn-WenJin/math-physics-atlas/releases/latest), or unzip **Math-Physics-Atlas.zip**. Both contain the same offline edition. Open **Figures** to browse 131 interactive diagrams linked to 716 concepts. Move the sliders to test the models. Click a figure to enlarge it, then use the arrow keys to step between diagrams and the concept links to return to the map.
 
 Explore 853 concepts through 1,290 prerequisite links and 996 reciprocal connections. Open the single-file edition locally, switch to **EN**, and search by a Chinese or English term. Start with *Generalized coordinates and constraints*, *Cosmological Redshift*, or *Best-matching units in a SOM*. The reading pane opens on selection. It includes context, derivations, numerical examples, lecture sections and self-checks. Each concept has a dedicated introduction and exercise. Closely related concepts share worked studies.
 
@@ -62,5 +73,6 @@ npm test
 
 - `nodes/` contains concepts, multilingual terminology, cross-references and worked studies. Standard concept records have nine pipe-separated fields in the order ID, group, title, aliases, prerequisites, related concepts, reading references, introduction, and question → answer. Keep stable IDs when editing.
 - `textbook/`, `astronomy/` and `english-plots.cjs` provide readings and diagrams. `lessons.cjs` renders the Markdown. `language.cjs` recombines the translations in `english.json` with the original mathematical expressions and citations. The markers in square brackets stand for protected content.
+- The `diagrams/` directory contains the bilingual figure definitions, shared SVG primitives, interactive controls and gallery. Builds check the node references and render both languages across sample slider settings.
 - `layout.cjs` builds the similarity embedding. `map.js` handles drawing, zoom and deformation. `atlas.js`, `reader-v2.js` and `context.js` provide navigation, bilingual reading, history and calculators.
 - Build checks cover graph connectivity, prerequisites, symmetric edges, section references, mathematical rendering, translation markers, worked-study coverage and the reproducibility of `index.html`. The published repository excludes progress backups and model files.

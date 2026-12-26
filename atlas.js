@@ -130,6 +130,7 @@ function help(){if(EN){goModal('Using the atlas','<div class="tips"><h3>Explore 
 function execute(btn){
  let {act,id,value}=btn.dataset;
  switch(act){
+ case'gallery':case'backGallery':case'largeFig':case'nextFig':case'prevFig':case'figNode':case'zoomArt':case'swapFig':case'resetFig':chartClick(btn);break;
  case'lang':switchLang(id==='en');return;
  case'jump':{const target=document.getElementById('at-'+id);if(target)$('#detail').scrollTo({top:target.offsetTop-65,behavior:'instant'});break}
  case'settings':{let h=$('#arrange').hidden;closePop();$('#arrange').hidden=!h;return}
